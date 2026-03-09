@@ -1,0 +1,91 @@
+---
+title: "Referensi"
+subtitle: "Daftar Pustaka Mata Kuliah Manajemen Investasi dan Portofolio"
+number-sections: false
+---
+
+## Referensi Utama
+
+### Adnyana (2020)
+
+> Adnyana, I M. (2020). *Manajemen Investasi dan Portofolio*. Lembaga Penerbitan Universitas Nasional (LPU-UNAS). Jakarta. ISBN: 978-623-7376-46-0.
+
+Buku ini merupakan **rujukan utama** untuk seluruh materi perkuliahan. Buku ini membahas secara mendalam proses manajemen investasi, mulai dari gambaran umum investasi, analisis fundamental dan teknikal, teori portofolio Markowitz, CAPM, pasar modal yang efisien, penilaian saham dan obligasi, risiko dan return, model tunggal dan multifaktor, teori arbitrase, evaluasi kinerja portofolio, hingga waran dan sekuritas konvertibel.
+
+---
+
+## Referensi Pendukung
+
+### Bodie, Kane & Marcus (2014)
+
+> Bodie, Z., Kane, A., & Marcus, A. J. (2014). *Investments* (9th ed.). McGraw-Hill. Terjemahan: Haratarto, R. B., & Dalimunthe, Z. (2014). *Manajemen Portofolio dan Investasi*. Salemba Empat. Jakarta.
+
+Buku teks klasik yang menyajikan teori investasi secara komprehensif dengan pendekatan yang modern.
+
+---
+
+### Brigham & Houston (2011)
+
+> Brigham, E. F., & Houston, J. F. (2011). *Dasar-dasar Manajemen Keuangan*. Salemba Empat. Jakarta.
+
+Referensi untuk konsep dasar manajemen keuangan yang menjadi fondasi dalam manajemen investasi.
+
+---
+
+### Jones, Utama, Frensidy, Ekaputra & Budiman (2009)
+
+> Jones, C. P., Utama, S., Frensidy, B., Ekaputra, I. A., & Budiman, R. U. (2009). *Investment: Analysis and Management (An Indonesian Adaptation)*. 
+
+Adaptasi Indonesia dari buku investasi internasional yang relevan dengan konteks pasar modal Indonesia.
+
+---
+
+### Fabozzi (2011)
+
+> Fabozzi, F. J. (2011). *Investment Management*. Prentice-Hall, Inc. Englewood Cliffs, New Jersey.
+
+Buku komprehensif tentang manajemen investasi dari perspektif praktisi dan akademisi.
+
+---
+
+### Gitman & Zutter (2015)
+
+> Gitman, L. J., & Zutter, C. J. (2015). *Principles of Managerial Finance* (Global ed., 14th ed.).
+
+Referensi tambahan untuk prinsip-prinsip keuangan manajerial.
+
+---
+
+### Husnan (2009)
+
+> Husnan, S. (2009). *Dasar-Dasar Teori Portofolio dan Analisis Sekuritas*. UPP STIM YKPN. Yogyakarta.
+
+Buku berbahasa Indonesia yang membahas teori portofolio dan analisis sekuritas secara mendalam.
+
+---
+
+### Miller & Jordan (2009)
+
+> Miller Jr., W. T., & Jordan, B. D. (2009). *Fundamentals of Investment: Valuation and Management*. McGraw-Hill Irwin.
+
+Referensi untuk dasar-dasar investasi termasuk valuasi dan manajemen portofolio.
+
+---
+
+## Peta Referensi per Pertemuan
+
+| Pertemuan | Topik | Referensi |
+|:---------:|-------|-----------|
+| 1 | Gambaran Umum Investasi | Adnyana, BAB I |
+| 2 | Analisis Makro, Fundamental & Teknikal | Adnyana, BAB II |
+| 3 | Teori Portofolio Markowitz | Adnyana, BAB III |
+| 4 | CAPM | Adnyana, BAB IV |
+| 5 | Pasar Modal yang Efisien | Adnyana, BAB V |
+| 6 | Penilaian Saham Biasa | Adnyana, BAB VI |
+| 7 | Penilaian Obligasi | Adnyana, BAB VII |
+| 9 | Risiko dan Return | Adnyana, BAB VIII |
+| 10 | Model Tunggal (Single Model) | Adnyana, BAB IX |
+| 11 | Model Multifaktor | Adnyana, BAB X |
+| 12 | Teori Arbitrase (APT) | Adnyana, BAB XI |
+| 13 | Evaluasi Kinerja Portofolio | Adnyana, BAB XII |
+| 14 | Waran dan Sekuritas Konvertibel | Adnyana, BAB XIII |

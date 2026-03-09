@@ -1,0 +1,112 @@
+---
+title: "Capital Asset Pricing Model (CAPM)"
+subtitle: "Pertemuan 04 — BAB IV"
+description: "Memahami model penetapan harga aset kapital, asumsi-asumsi CAPM, Capital Market Line, Security Market Line, serta pengujian dan perluasan CAPM."
+---
+
+## Pengertian dan Konsep CAPM {#pengertian-capm}
+
+*Capital Asset Pricing Model* (CAPM) adalah model keseimbangan yang menggambarkan hubungan risiko dan return secara lebih sederhana. Model ini dikembangkan secara terpisah oleh **William Sharpe** (1964), **John Lintner** (1965), dan **Jan Mossin** (1966).
+
+CAPM menyatakan bahwa return yang diharapkan dari suatu sekuritas adalah fungsi linier dari risiko sistematisnya (*beta*).
+
+### Istilah-Istilah Penting dalam CAPM
+
+| Istilah | Penjelasan |
+|---|---|
+| **Risiko Sistematis** | Risiko berkaitan dengan pergerakan pasar secara keseluruhan; tidak dapat didiversifikasi |
+| **Risiko Tidak Sistematis** | Risiko spesifik perusahaan; dapat diminimalkan melalui diversifikasi |
+| **Risiko Pasar** | Sering disebut *interest rate risk*; nilai investasi turun ketika suku bunga meningkat |
+| **Default Risk** | Risiko penerbit aset gagal membayar bunga atau pokok |
+| **Risiko Inflasi** | Risiko menurunnya nilai riil aset karena inflasi |
+| **Risiko Mata Uang** | Risiko menurunnya nilai aset karena penurunan nilai tukar |
+| **Risiko Politik** | Risiko menurunnya nilai aset karena perubahan kebijakan pemerintah |
+
+## Asumsi-Asumsi CAPM {#asumsi-capm}
+
+1. Semua investor mempunyai cakrawala waktu **satu periode yang sama**
+2. Keputusan investasi berdasarkan pertimbangan **expected return** dan **standar deviasi**
+3. Semua investor mempunyai **harapan yang seragam** (*homogeneous expectations*)
+4. Semua investor dapat meminjam dan meminjamkan uang pada **tingkat bunga bebas risiko**
+5. Penjualan pendek (*short selling*) **diperbolehkan**
+6. **Tidak ada biaya transaksi** maupun pajak atas pendapatan
+7. Aktiva dapat **dibagi-bagi secara sempurna** (*perfectly divisible*)
+8. Terdapat **persaingan sempurna** di pasar modal
+
+## Beta Sekuritas {#beta}
+
+Beta ($\beta$) mengukur sensitivitas return sekuritas terhadap return pasar:
+
+$$\beta_i = \frac{\text{Cov}(R_i, R_m)}{\text{Var}(R_m)} = \frac{\sigma_{im}}{\sigma_m^2}$$
+
+::: {.callout-note}
+## Interpretasi Beta
+- $\beta = 1$ → sekuritas bergerak searah dan sebesar pergerakan pasar
+- $\beta > 1$ → sekuritas lebih volatil dari pasar (*aggressive stock*)
+- $\beta < 1$ → sekuritas kurang volatil dari pasar (*defensive stock*)
+- $\beta = 0$ → sekuritas tidak terpengaruh pergerakan pasar
+:::
+
+## Capital Market Line (CML) {#cml}
+
+CML menggambarkan hubungan antara **return yang diharapkan** dan **risiko total** (standar deviasi) untuk portofolio efisien:
+
+$$E(R_p) = R_f + \left[\frac{E(R_m) - R_f}{\sigma_m}\right] \sigma_p$$
+
+di mana:
+
+- $E(R_p)$ = return yang diharapkan portofolio
+- $R_f$ = return aset bebas risiko
+- $E(R_m)$ = return yang diharapkan portofolio pasar
+- $\sigma_m$ = standar deviasi return pasar
+- $\sigma_p$ = standar deviasi return portofolio
+
+## Security Market Line (SML) {#sml}
+
+SML menggambarkan hubungan antara **return yang diharapkan** dan **risiko sistematis** (beta) untuk semua sekuritas:
+
+$$E(R_i) = R_f + \beta_i [E(R_m) - R_f]$$
+
+::: {.callout-tip}
+## Contoh Perhitungan SML
+Jika $R_f = 6\%$, $E(R_m) = 14\%$, dan $\beta_i = 1{,}2$, maka:
+
+$E(R_i) = 6\% + 1{,}2 \times (14\% - 6\%) = 6\% + 9{,}6\% = 15{,}6\%$
+:::
+
+### Perbedaan CML dan SML
+
+| Aspek | CML | SML |
+|---|---|---|
+| **Ukuran risiko** | Risiko total ($\sigma$) | Risiko sistematis ($\beta$) |
+| **Berlaku untuk** | Portofolio efisien saja | Semua sekuritas dan portofolio |
+| **Fungsi** | Menentukan alokasi portofolio | Menentukan harga sekuritas |
+
+## Perluasan CAPM {#perluasan-capm}
+
+1. **Zero-Beta CAPM** (Black, 1972) — menggantikan aset bebas risiko dengan portofolio *zero-beta*
+2. **Multi-Period CAPM** (Merton, 1973) — CAPM untuk multi-periode (*ICAPM*)
+3. **Consumption CAPM** (Breeden, 1979) — beta diukur terhadap perubahan konsumsi agregat
+4. **International CAPM** — mempertimbangkan risiko nilai tukar
+
+## Pengujian terhadap CAPM {#pengujian-capm}
+
+Pengujian empiris terhadap CAPM menghasilkan beberapa temuan:
+
+- Hubungan positif antara beta dan return rata-rata secara umum terkonfirmasi
+- Namun hubungannya tidak sekuat yang diprediksi teori
+- Ditemukan anomali pasar yang tidak dapat dijelaskan oleh CAPM
+
+## Pelonggaran CAPM {#pelonggaran-capm}
+
+Jika asumsi-asumsi CAPM dilonggarkan:
+
+1. **Tidak ada aset bebas risiko** → menggunakan *zero-beta portfolio*
+2. **Ada biaya transaksi** → investor lebih jarang melakukan rebalancing
+3. **Tidak ada homogeneous expectations** → setiap investor memiliki *efficient frontier* berbeda
+4. **Investor multi-periode** → harus mempertimbangkan perubahan set kesempatan investasi
+
+::: {.callout-warning}
+## Kritik terhadap CAPM
+Roll (1977) berargumen bahwa CAPM tidak dapat diuji secara definitif karena portofolio pasar sebenarnya (*true market portfolio*) tidak dapat diamati. Portofolio pasar seharusnya mencakup semua aset, termasuk *real estate*, *human capital*, dan aset lainnya.
+:::

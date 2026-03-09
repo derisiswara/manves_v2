@@ -1,0 +1,157 @@
+---
+title: "Latihan Soal — Persiapan UAS"
+subtitle: "Manajemen Investasi dan Portofolio"
+number-sections: true
+---
+
+Halaman ini berisi kompilasi latihan soal dari Pertemuan 9–14 untuk persiapan Ujian Akhir Semester (UAS). Materi UAS mencakup:
+
+| Pertemuan | Topik |
+|:---------:|-------|
+| 9 | Risiko dan Return |
+| 10 | Model Tunggal (*Single Model*) |
+| 11 | Model Multifaktor |
+| 12 | Teori Pembentukan Harga Arbitrase (APT) |
+| 13 | Evaluasi Kinerja Portofolio |
+| 14 | Waran dan Sekuritas Konvertibel |
+
+::: {.callout-note}
+## Catatan
+UAS bersifat **komprehensif** — materi UTS (Pertemuan 1–7) juga bisa diujikan. Pastikan untuk me-review [Latihan UTS](../latihan/latihan-uts.qmd) juga.
+:::
+
+---
+
+## Pertemuan 9 — Risiko dan Return
+
+**Soal 9.1** Jelaskan perbedaan antara risiko sistematis dan risiko tidak sistematis. Berikan masing-masing tiga contoh faktor yang memengaruhinya.
+
+**Soal 9.2** Return saham selama 5 bulan terakhir: 8%, −3%, 12%, 5%, −2%. Hitung: (a) rata-rata return, (b) varians, (c) standar deviasi.
+
+**Soal 9.3** Suatu saham memiliki $\beta = 1{,}3$. $R_f = 5\%$, $E(R_m) = 14\%$. (a) Hitung expected return saham menggunakan CAPM. (b) Jika return aktual saham 16%, apakah saham tersebut *undervalued* atau *overvalued*? Jelaskan.
+
+**Soal 9.4** Portofolio terdiri dari 3 aset:
+
+| Aset | Bobot | $\beta$ |
+|:----:|:-----:|:------:|
+| A | 40% | 0,80 |
+| B | 35% | 1,20 |
+| C | 25% | 1,50 |
+
+Hitung beta portofolio. Jika $R_f = 4\%$ dan $E(R_m) = 12\%$, berapa expected return portofolio?
+
+**Soal 9.5** Jelaskan perbedaan antara CML (*Capital Market Line*) dan SML (*Security Market Line*). Kapan masing-masing digunakan? Apa ukuran risiko yang dipakai pada masing-masing?
+
+**Soal 9.6** Return suatu saham berdistribusi normal dengan $E(R) = 15\%$ dan $\sigma = 20\%$. Berapa probabilitas return: (a) negatif, (b) di atas 35%, (c) antara −5% dan 35%?
+
+---
+
+## Pertemuan 10 — Model Tunggal (*Single Model*)
+
+**Soal 10.1** Jelaskan perbedaan antara *single market model* dan *single factor model*. Apa kegunaan masing-masing?
+
+**Soal 10.2** Hasil regresi return saham terhadap return pasar:
+$R_i = 2\% + 1{,}2 R_m + \epsilon_i$
+dengan $\sigma_m = 18\%$, $\sigma_\epsilon = 10\%$.
+(a) Hitung total variance saham.
+(b) Hitung *systematic risk* dan *unsystematic risk*.
+(c) Berapa proporsi risiko yang dijelaskan oleh pasar ($R^2$)?
+
+**Soal 10.3** Dua saham dalam *single factor model*:
+
+| Saham | $\alpha$ | $\beta$ | $\sigma_\epsilon$ |
+|:-----:|:-------:|:------:|:-----------------:|
+| X | 1,5% | 0,9 | 12% |
+| Y | 2,0% | 1,3 | 15% |
+
+$\sigma_m = 16\%$. Portofolio 50% X dan 50% Y.
+(a) Hitung expected return portofolio jika $E(R_m) = 10\%$.
+(b) Hitung variance portofolio.
+(c) Apakah diversifikasi mengurangi risiko? Tunjukkan secara kuantitatif.
+
+**Soal 10.4** Jelaskan bagaimana model tunggal dapat digunakan untuk membuat keputusan investasi. Apa kelebihan dan keterbatasan model ini dibandingkan model Markowitz?
+
+---
+
+## Pertemuan 11 — Model Multifaktor
+
+**Soal 11.1** Jelaskan perbedaan antara model satu faktor dan model multifaktor. Mengapa model multifaktor dianggap lebih realistis?
+
+**Soal 11.2** Model dua faktor: $E(R_i) = R_f + \beta_{i1} \lambda_1 + \beta_{i2} \lambda_2$. Suatu saham memiliki $\beta_1 = 1{,}2$ (faktor pertumbuhan GDP) dan $\beta_2 = 0{,}8$ (faktor inflasi). Premium faktor: $\lambda_1 = 6\%$, $\lambda_2 = 3\%$. $R_f = 4\%$. Hitung expected return saham.
+
+**Soal 11.3** Model Fama-French tiga faktor: $E(R_i) - R_f = \beta_m \cdot MRP + \beta_s \cdot SMB + \beta_v \cdot HML$. Saham dengan $\beta_m = 1{,}1$, $\beta_s = 0{,}6$, $\beta_v = 0{,}4$. Premium: $MRP = 7\%$, $SMB = 3{,}5\%$, $HML = 4\%$. $R_f = 5\%$. (a) Hitung expected return. (b) Jika menggunakan CAPM saja dengan $\beta = 1{,}1$ dan $E(R_m) = 12\%$, berapa expected return? (c) Bandingkan hasil (a) dan (b).
+
+**Soal 11.4** Jelaskan faktor-faktor makroekonomi yang biasa digunakan dalam model multifaktor (model Chen-Roll-Ross). Untuk setiap faktor, jelaskan mengapa faktor tersebut relevan terhadap return saham.
+
+**Soal 11.5** Apa yang dimaksud dengan *Security Characteristic Line* (SCL)? Bagaimana SCL diestimasi dan informasi apa yang diperoleh dari SCL?
+
+---
+
+## Pertemuan 12 — Teori Pembentukan Harga Arbitrase (APT)
+
+**Soal 12.1** Jelaskan konsep dasar APT. Apa perbedaan utama antara APT dan CAPM dalam hal: (a) jumlah faktor, (b) asumsi, (c) identifikasi faktor?
+
+**Soal 12.2** Dua portofolio *well-diversified*:
+
+| Portofolio | $b_1$ | $b_2$ | $E(R)$ |
+|:----------:|:-----:|:-----:|:------:|
+| A | 1,0 | 0,5 | 13% |
+| B | 0,5 | 1,0 | 12% |
+
+$R_f = 5\%$. (a) Hitung risk premium ($\lambda$) untuk masing-masing faktor menggunakan APT. (b) Berapa expected return portofolio C dengan $b_1 = 0{,}8$ dan $b_2 = 0{,}7$?
+
+**Soal 12.3** Jelaskan apa yang dimaksud dengan *arbitrage portfolio*. Sebutkan tiga syarat yang harus dipenuhi oleh portofolio arbitrase.
+
+**Soal 12.4** Suatu saham memiliki expected return 15% menurut model APT. Return aktual saham tersebut 18%. (a) Apakah terdapat peluang arbitrase? Jelaskan. (b) Bagaimana investor dapat memanfaatkan situasi ini? (c) Apa yang akan terjadi pada harga saham setelah arbitrase dilakukan?
+
+**Soal 12.5** Model satu faktor APT: Portofolio A ($b = 1{,}5$, $E(R) = 16\%$), Portofolio B ($b = 0{,}5$, $E(R) = 8\%$), Portofolio C ($b = 1{,}0$, $E(R) = 14\%$). $R_f = 4\%$. (a) Tentukan apakah salah satu portofolio *mispriced*. (b) Konstruksi portofolio arbitrase untuk memanfaatkan *mispricing*.
+
+---
+
+## Pertemuan 13 — Evaluasi Kinerja Portofolio
+
+**Soal 13.1** Portofolio manajer A dan B:
+
+| Manajer | Return | $\beta$ | $\sigma$ |
+|---------|:------:|:------:|:-------:|
+| A | 18% | 1,20 | 22% |
+| B | 14% | 0,80 | 15% |
+
+$R_f = 5\%$, $R_m = 12\%$, $\sigma_m = 16\%$. Hitung: (a) Indeks Sharpe, (b) Indeks Treynor, (c) Jensen's Alpha. (d) Berdasarkan ketiga ukuran, manajer mana yang lebih baik? Apakah hasilnya konsisten?
+
+**Soal 13.2** Investor membeli reksa dana di NAV Rp 1.000 pada awal tahun. Pada akhir tahun 1 NAV = Rp 1.200, akhir tahun 2 NAV = Rp 1.050, akhir tahun 3 NAV = Rp 1.400. (a) Hitung HPR masing-masing tahun. (b) Hitung *Time-Weighted Return* (TWR). (c) Jika investor menambah investasi Rp 10 juta di awal tahun 2, hitung *Money-Weighted Return* (MWR).
+
+**Soal 13.3** Jelaskan perbedaan antara Indeks Sharpe dan Indeks Treynor. Kapan keduanya memberikan ranking yang berbeda?
+
+**Soal 13.4** Portofolio memiliki Jensen's Alpha positif sebesar 2%. Apakah dapat disimpulkan bahwa manajer memiliki kemampuan *stock picking* yang superior? Jelaskan faktor-faktor lain yang perlu dipertimbangkan.
+
+**Soal 13.5** Dua reksa dana: Fund X (return 16%, $\sigma = 24\%$) dan Fund Y (return 13%, $\sigma = 12\%$). $R_f = 5\%$, $\sigma_m = 16\%$, $R_m = 11\%$. (a) Hitung Indeks Sharpe masing-masing. (b) Reksa dana mana yang lebih baik untuk menjadi *satu-satunya* investasi investor? (c) Reksa dana mana yang lebih baik sebagai *tambahan* pada portofolio yang sudah ada?
+
+---
+
+## Pertemuan 14 — Waran dan Sekuritas Konvertibel
+
+**Soal 14.1** Jelaskan apa yang dimaksud dengan waran (*warrant*). Sebutkan karakteristik utama waran dan perbedaannya dengan opsi saham.
+
+**Soal 14.2** Waran memberikan hak membeli saham pada harga Rp 3.000. Harga pasar saham saat ini Rp 4.200. (a) Hitung nilai intrinsik waran. (b) Jika waran dijual Rp 1.500 di pasar, berapa *time premium*-nya? (c) Mengapa waran bisa dijual di atas nilai intrinsiknya?
+
+**Soal 14.3** Obligasi konvertibel dengan nilai nominal Rp 1.000.000 dapat dikonversi menjadi 200 lembar saham. (a) Hitung rasio konversi dan harga konversi. (b) Jika harga saham saat ini Rp 4.500, berapa *conversion value*? (c) Apakah konversi menguntungkan? Jelaskan.
+
+**Soal 14.4** Jelaskan keuntungan dan kerugian sekuritas konvertibel bagi: (a) penerbit (emiten), dan (b) investor.
+
+**Soal 14.5** *Covered warrant* pada saham BBCA: exercise price Rp 8.000, rasio 5:1, harga covered warrant Rp 350. Harga saham BBCA saat ini Rp 9.500. (a) Hitung *break-even price*. (b) Jika harga BBCA naik ke Rp 11.000 saat jatuh tempo, berapa profit per covered warrant? (c) Hitung return investasi.
+
+**Soal 14.6** Bandingkan waran, sekuritas konvertibel, dan covered warrant berdasarkan: (a) penerbit, (b) efek dilusi, (c) jangka waktu, (d) underlying asset.
+
+---
+
+## Tips Persiapan UAS
+
+::: {.callout-tip}
+## Strategi Belajar
+1. **Formula kunci UAS**: Variance decomposition (systematic + unsystematic), $R^2$, model multifaktor, APT, Indeks Sharpe, Treynor, Jensen's Alpha, TWR, MWR, nilai intrinsik waran, rasio/harga konversi.
+2. **Pahami hubungan antar konsep**: Model Tunggal (Pert. 10) → Model Multifaktor (Pert. 11) → APT (Pert. 12) adalah pengembangan berturut-turut. Evaluasi Kinerja (Pert. 13) menggunakan konsep dari CAPM dan beta.
+3. **Latih perhitungan**: Variance decomposition, APT pricing, Sharpe/Treynor/Jensen, dan penilaian waran/konvertibel.
+4. **Review juga materi UTS** — UAS bersifat komprehensif.
+5. **Perhatikan asumsi model**: Setiap model memiliki asumsi — pertanyaan konseptual sering menguji pemahaman tentang kapan model berlaku dan kapan tidak.
+:::

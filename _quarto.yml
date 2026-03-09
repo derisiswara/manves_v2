@@ -1,0 +1,71 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Manajemen Investasi dan Portofolio"
+  navbar:
+    background: primary
+    left:
+      - text: "Beranda"
+        href: index.qmd
+      - text: "Materi"
+        menu:
+          - text: "01 — Gambaran Umum Investasi"
+            href: pertemuan/01-gambaran-umum.qmd
+          - text: "02 — Analisis Makro, Fundamental & Teknikal"
+            href: pertemuan/02-analisis-makro-fundamental.qmd
+          - text: "03 — Teori Portofolio Markowitz"
+            href: pertemuan/03-teori-portofolio-markowitz.qmd
+          - text: "04 — Capital Asset Pricing Model (CAPM)"
+            href: pertemuan/04-capm.qmd
+          - text: "05 — Pasar Modal yang Efisien"
+            href: pertemuan/05-pasar-modal-efisien.qmd
+          - text: "06 — Penilaian Saham Biasa"
+            href: pertemuan/06-penilaian-saham.qmd
+          - text: "07 — Penilaian Obligasi"
+            href: pertemuan/07-penilaian-obligasi.qmd
+          - text: "---"
+          - text: "09 — Risiko dan Return"
+            href: pertemuan/09-risiko-return.qmd
+          - text: "10 — Model Tunggal (Single Model)"
+            href: pertemuan/10-model-tunggal.qmd
+          - text: "11 — Model Multifaktor"
+            href: pertemuan/11-model-multifaktor.qmd
+          - text: "12 — Teori Arbitrage Pricing (APT)"
+            href: pertemuan/12-arbitrage-pricing.qmd
+          - text: "13 — Evaluasi Kinerja Portofolio"
+            href: pertemuan/13-evaluasi-kinerja.qmd
+          - text: "14 — Waran dan Sekuritas Konvertibel"
+            href: pertemuan/14-waran.qmd
+      - text: "Latihan"
+        menu:
+          - text: "Latihan UTS"
+            href: latihan/latihan-uts.qmd
+          - text: "Latihan UAS"
+            href: latihan/latihan-uas.qmd
+      - text: "Referensi"
+        href: referensi.qmd
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    code-copy: true
+    highlight-style: github
+    mainfont: "Inter, sans-serif"
+    monofont: "Fira Code, monospace"
+
+execute:
+  freeze: auto
+  warning: false
+  message: false
+
+lang: id

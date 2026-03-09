@@ -1,0 +1,153 @@
+---
+title: "Latihan Soal — Persiapan UTS"
+subtitle: "Manajemen Investasi dan Portofolio"
+number-sections: true
+---
+
+Halaman ini berisi kompilasi latihan soal dari Pertemuan 1–7 untuk persiapan Ujian Tengah Semester (UTS). Materi UTS mencakup:
+
+| Pertemuan | Topik |
+|:---------:|-------|
+| 1 | Gambaran Umum Investasi |
+| 2 | Analisis Makroekonomi, Fundamental & Teknikal |
+| 3 | Teori Portofolio dengan Pendekatan Markowitz |
+| 4 | Capital Asset Pricing Model (CAPM) |
+| 5 | Pasar Modal yang Efisien |
+| 6 | Penilaian Saham Biasa |
+| 7 | Penilaian Obligasi |
+
+---
+
+## Pertemuan 1 — Gambaran Umum Investasi
+
+**Soal 1.1** Jelaskan perbedaan antara *real asset* dan *financial asset* sebagai sarana investasi. Berikan masing-masing tiga contoh.
+
+**Soal 1.2** Jelaskan perbedaan antara bentuk investasi aktif (*active investment style*) dan investasi pasif (*passive investment style*). Kapan masing-masing pendekatan sebaiknya digunakan?
+
+**Soal 1.3** Sebutkan dan jelaskan tiga tipe investor berdasarkan sikapnya terhadap risiko (*risk seeker*, *risk averter*, *risk indifference*). Berikan contoh profil investor untuk masing-masing tipe.
+
+**Soal 1.4** Jelaskan lima langkah dalam proses investasi menurut materi yang telah dipelajari. Untuk setiap langkah, berikan contoh kegiatan yang dilakukan.
+
+**Soal 1.5** Seorang investor membeli saham di harga Rp 5.000 dan menjualnya setahun kemudian di Rp 5.800. Selama itu ia menerima dividen Rp 200. Hitung *Holding Period Return* (HPR).
+
+**Soal 1.6** Jelaskan perbedaan antara pasar reguler, pasar negosiasi, dan pasar tunai dalam pasar sekunder. Sebutkan ciri-ciri utama masing-masing.
+
+**Soal 1.7** Apa yang dimaksud dengan *Initial Public Offering* (IPO)? Jelaskan mekanisme penawaran publik perdana dan peran *underwriter* di dalamnya.
+
+---
+
+## Pertemuan 2 — Analisis Makro, Fundamental & Teknikal
+
+**Soal 2.1** Sebutkan dan jelaskan minimal lima faktor makroekonomi yang dapat mempengaruhi kinerja saham maupun kinerja perusahaan.
+
+**Soal 2.2** Jelaskan perbedaan antara pendekatan *top-down* dan *bottom-up* dalam analisis fundamental.
+
+**Soal 2.3** Perusahaan XYZ memiliki data: Laba bersih Rp 500 miliar, jumlah saham beredar 1 miliar lembar, harga pasar saham Rp 2.500, total ekuitas Rp 2 triliun. Hitung: (a) EPS, (b) PER, (c) PBV, dan (d) ROE.
+
+**Soal 2.4** Jelaskan apa yang dimaksud dengan *support* dan *resistance* dalam analisis teknikal. Mengapa level-level ini penting bagi investor?
+
+**Soal 2.5** Bandingkan analisis fundamental dan analisis teknikal berdasarkan: (a) data yang digunakan, (b) tujuan analisis, (c) horison waktu, dan (d) asumsi dasar.
+
+**Soal 2.6** Jelaskan istilah-istilah berikut dalam analisis teknikal: *bullish*, *bearish*, *overbought*, *oversold*, *breakout*, dan *reversal*.
+
+---
+
+## Pertemuan 3 — Teori Portofolio Markowitz
+
+**Soal 3.1** Dua aset: Saham X ($E(R) = 14\%$, $\sigma = 25\%$) dan Obligasi Y ($E(R) = 7\%$, $\sigma = 10\%$). Korelasi $\rho = 0{,}20$. (a) Hitung $E(R_p)$ dan $\sigma_p$ untuk portofolio 60% X dan 40% Y. (b) Apakah diversifikasi mengurangi risiko dibandingkan aset individual? Tunjukkan secara kuantitatif.
+
+**Soal 3.2** Jelaskan apa yang dimaksud dengan portofolio efisien dan portofolio optimal. Apa perbedaan antara keduanya?
+
+**Soal 3.3** Jelaskan apa yang terjadi pada *efficient frontier* ketika korelasi antar aset berubah dari $\rho = +1$ ke $\rho = -1$.
+
+**Soal 3.4** Return bulanan 6 bulan terakhir untuk dua saham:
+
+| Bulan | Saham A | Saham B |
+|:-----:|:------:|:------:|
+| 1 | 3% | 5% |
+| 2 | −2% | −1% |
+| 3 | 5% | 4% |
+| 4 | 1% | 2% |
+| 5 | −3% | 0% |
+| 6 | 4% | 2% |
+
+Hitung: (a) Rata-rata return, (b) Standar deviasi, (c) Kovarians, (d) Korelasi antara A dan B.
+
+**Soal 3.5** Jelaskan mengapa diversifikasi dapat mengurangi risiko portofolio. Jenis risiko apa yang dapat dihilangkan melalui diversifikasi dan jenis risiko apa yang tidak?
+
+---
+
+## Pertemuan 4 — CAPM
+
+**Soal 4.1** $R_f = 5\%$, $E(R_m) = 13\%$, $\sigma_m = 16\%$. (a) Tulis persamaan CML. (b) Hitung expected return dan risiko portofolio yang mengalokasikan 70% di portofolio pasar dan 30% di aset bebas risiko.
+
+**Soal 4.2** Empat saham dengan data berikut:
+
+| Saham | $\beta$ | Expected Return |
+|:-----:|:------:|:--------------:|
+| P | 0,80 | 11% |
+| Q | 1,20 | 14% |
+| R | 1,50 | 18% |
+| S | 0,60 | 8% |
+
+$R_f = 4\%$, $E(R_m) = 12\%$. (a) Hitung required return (SML) untuk setiap saham. (b) Tentukan alpha masing-masing. (c) Saham mana yang *undervalued* dan *overvalued*?
+
+**Soal 4.3** Jelaskan perbedaan antara CML dan SML. Kapan masing-masing digunakan?
+
+**Soal 4.4** Sebutkan dan jelaskan minimal empat asumsi yang mendasari CAPM. Apa implikasi jika asumsi-asumsi tersebut dilonggarkan?
+
+**Soal 4.5** Jelaskan apa yang dimaksud dengan beta ($\beta$) sekuritas. Apa interpretasi dari beta = 1, beta > 1, dan beta < 1?
+
+---
+
+## Pertemuan 5 — Pasar Modal yang Efisien
+
+**Soal 5.1** Jelaskan tiga bentuk efisiensi pasar (lemah, semi-kuat, kuat) beserta implikasinya terhadap: (a) analisis teknikal, (b) analisis fundamental, (c) *insider trading*.
+
+**Soal 5.2** Jelaskan perbedaan antara pasar perdana (primer) dan pasar sekunder. Sebutkan ciri-ciri utama masing-masing.
+
+**Soal 5.3** Apa yang dimaksud dengan *oversubscribed* dan *undersubscribed* dalam konteks IPO? Apa konsekuensi dari masing-masing situasi?
+
+**Soal 5.4** Sebutkan dan jelaskan beberapa anomali pasar yang menantang hipotesis pasar efisien (*January effect*, *size effect*, dll.).
+
+**Soal 5.5** Jelaskan peran lembaga-lembaga berikut dalam pasar modal Indonesia: OJK, BEI, KPEI, dan KSEI.
+
+---
+
+## Pertemuan 6 — Penilaian Saham Biasa
+
+**Soal 6.1** Jelaskan perbedaan antara nilai buku, nilai pasar, dan nilai intrinsik saham. Bagaimana nilai intrinsik digunakan dalam pengambilan keputusan investasi?
+
+**Soal 6.2** Perusahaan ABC membayar dividen tetap Rp 500 per saham per tahun. Tingkat pengembalian yang disyaratkan 10%. Hitung harga wajar saham menggunakan *zero growth model*.
+
+**Soal 6.3** PT Dividen Jaya: $D_0 = \text{Rp 1.000}$, pertumbuhan dividen konstan 5% per tahun, tingkat pengembalian disyaratkan 12%. (a) Hitung nilai intrinsik saham menggunakan *Gordon Growth Model*. (b) Jika harga pasar Rp 14.000, apakah layak dibeli?
+
+**Soal 6.4** PT Startup Indo: $D_0 = \text{Rp 200}$. Pertumbuhan 25% selama 3 tahun, kemudian 6% selamanya. $k = 15\%$. Hitung nilai intrinsik menggunakan *two-stage DDM*.
+
+**Soal 6.5** Saham preferen membayar dividen Rp 800 per tahun. Tingkat pengembalian disyaratkan 8%. Hitung harga wajar saham preferen.
+
+---
+
+## Pertemuan 7 — Penilaian Obligasi
+
+**Soal 7.1** Obligasi dengan nilai nominal Rp 1.000.000, kupon 10% per tahun, jatuh tempo 5 tahun, *required yield* 12%. Hitung nilai obligasi.
+
+**Soal 7.2** Jelaskan hubungan terbalik antara yield dan harga obligasi. Mengapa hubungan ini terjadi?
+
+**Soal 7.3** Obligasi dijual pada harga Rp 950.000 dengan nilai nominal Rp 1.000.000 dan kupon 8% per tahun. Hitung: (a) *nominal yield*, (b) *current yield*, dan (c) estimasi YTM (jatuh tempo 10 tahun).
+
+**Soal 7.4** Jelaskan hubungan antara harga obligasi dan: (a) jatuh tempo, (b) tingkat kupon. Obligasi mana yang lebih sensitif terhadap perubahan suku bunga — obligasi jangka panjang atau jangka pendek? Obligasi kupon tinggi atau kupon rendah?
+
+**Soal 7.5** Apa yang dimaksud dengan obligasi yang dijual pada *par*, *premium*, dan *discount*? Jelaskan hubungan antara *nominal yield*, *current yield*, dan YTM untuk masing-masing kondisi.
+
+---
+
+## Tips Persiapan UTS
+
+::: {.callout-tip}
+## Strategi Belajar
+1. **Kuasai formula kunci**: HPR, expected return portofolio, variance portofolio (2 aset), CAPM/SML, beta, CML, Gordon Growth Model, penilaian obligasi, dan yield.
+2. **Latih perhitungan**: UTS kemungkinan berisi soal hitungan — pastikan bisa menghitung secara manual.
+3. **Pahami konsep**: Pertanyaan teori biasanya meminta penjelasan *mengapa* bukan hanya *apa*.
+4. **Perhatikan hubungan antar topik**: CAPM (Pertemuan 4) dibangun di atas teori Markowitz (Pertemuan 3), dan pasar modal efisien (Pertemuan 5) berkaitan dengan keputusan investasi.
+:::

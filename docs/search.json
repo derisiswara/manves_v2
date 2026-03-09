@@ -1,0 +1,870 @@
+[
+  {
+    "objectID": "referensi.html",
+    "href": "referensi.html",
+    "title": "Referensi",
+    "section": "",
+    "text": "Adnyana, I M. (2020). Manajemen Investasi dan Portofolio. Lembaga Penerbitan Universitas Nasional (LPU-UNAS). Jakarta. ISBN: 978-623-7376-46-0.\n\nBuku ini merupakan rujukan utama untuk seluruh materi perkuliahan. Buku ini membahas secara mendalam proses manajemen investasi, mulai dari gambaran umum investasi, analisis fundamental dan teknikal, teori portofolio Markowitz, CAPM, pasar modal yang efisien, penilaian saham dan obligasi, risiko dan return, model tunggal dan multifaktor, teori arbitrase, evaluasi kinerja portofolio, hingga waran dan sekuritas konvertibel."
+  },
+  {
+    "objectID": "referensi.html#referensi-utama",
+    "href": "referensi.html#referensi-utama",
+    "title": "Referensi",
+    "section": "",
+    "text": "Adnyana, I M. (2020). Manajemen Investasi dan Portofolio. Lembaga Penerbitan Universitas Nasional (LPU-UNAS). Jakarta. ISBN: 978-623-7376-46-0.\n\nBuku ini merupakan rujukan utama untuk seluruh materi perkuliahan. Buku ini membahas secara mendalam proses manajemen investasi, mulai dari gambaran umum investasi, analisis fundamental dan teknikal, teori portofolio Markowitz, CAPM, pasar modal yang efisien, penilaian saham dan obligasi, risiko dan return, model tunggal dan multifaktor, teori arbitrase, evaluasi kinerja portofolio, hingga waran dan sekuritas konvertibel."
+  },
+  {
+    "objectID": "referensi.html#referensi-pendukung",
+    "href": "referensi.html#referensi-pendukung",
+    "title": "Referensi",
+    "section": "Referensi Pendukung",
+    "text": "Referensi Pendukung\n\nBodie, Kane & Marcus (2014)\n\nBodie, Z., Kane, A., & Marcus, A. J. (2014). Investments (9th ed.). McGraw-Hill. Terjemahan: Haratarto, R. B., & Dalimunthe, Z. (2014). Manajemen Portofolio dan Investasi. Salemba Empat. Jakarta.\n\nBuku teks klasik yang menyajikan teori investasi secara komprehensif dengan pendekatan yang modern.\n\n\n\nBrigham & Houston (2011)\n\nBrigham, E. F., & Houston, J. F. (2011). Dasar-dasar Manajemen Keuangan. Salemba Empat. Jakarta.\n\nReferensi untuk konsep dasar manajemen keuangan yang menjadi fondasi dalam manajemen investasi.\n\n\n\nJones, Utama, Frensidy, Ekaputra & Budiman (2009)\n\nJones, C. P., Utama, S., Frensidy, B., Ekaputra, I. A., & Budiman, R. U. (2009). Investment: Analysis and Management (An Indonesian Adaptation).\n\nAdaptasi Indonesia dari buku investasi internasional yang relevan dengan konteks pasar modal Indonesia.\n\n\n\nFabozzi (2011)\n\nFabozzi, F. J. (2011). Investment Management. Prentice-Hall, Inc. Englewood Cliffs, New Jersey.\n\nBuku komprehensif tentang manajemen investasi dari perspektif praktisi dan akademisi.\n\n\n\nGitman & Zutter (2015)\n\nGitman, L. J., & Zutter, C. J. (2015). Principles of Managerial Finance (Global ed., 14th ed.).\n\nReferensi tambahan untuk prinsip-prinsip keuangan manajerial.\n\n\n\nHusnan (2009)\n\nHusnan, S. (2009). Dasar-Dasar Teori Portofolio dan Analisis Sekuritas. UPP STIM YKPN. Yogyakarta.\n\nBuku berbahasa Indonesia yang membahas teori portofolio dan analisis sekuritas secara mendalam.\n\n\n\nMiller & Jordan (2009)\n\nMiller Jr., W. T., & Jordan, B. D. (2009). Fundamentals of Investment: Valuation and Management. McGraw-Hill Irwin.\n\nReferensi untuk dasar-dasar investasi termasuk valuasi dan manajemen portofolio."
+  },
+  {
+    "objectID": "referensi.html#peta-referensi-per-pertemuan",
+    "href": "referensi.html#peta-referensi-per-pertemuan",
+    "title": "Referensi",
+    "section": "Peta Referensi per Pertemuan",
+    "text": "Peta Referensi per Pertemuan\n\n\n\nPertemuan\nTopik\nReferensi\n\n\n\n\n1\nGambaran Umum Investasi\nAdnyana, BAB I\n\n\n2\nAnalisis Makro, Fundamental & Teknikal\nAdnyana, BAB II\n\n\n3\nTeori Portofolio Markowitz\nAdnyana, BAB III\n\n\n4\nCAPM\nAdnyana, BAB IV\n\n\n5\nPasar Modal yang Efisien\nAdnyana, BAB V\n\n\n6\nPenilaian Saham Biasa\nAdnyana, BAB VI\n\n\n7\nPenilaian Obligasi\nAdnyana, BAB VII\n\n\n9\nRisiko dan Return\nAdnyana, BAB VIII\n\n\n10\nModel Tunggal (Single Model)\nAdnyana, BAB IX\n\n\n11\nModel Multifaktor\nAdnyana, BAB X\n\n\n12\nTeori Arbitrase (APT)\nAdnyana, BAB XI\n\n\n13\nEvaluasi Kinerja Portofolio\nAdnyana, BAB XII\n\n\n14\nWaran dan Sekuritas Konvertibel\nAdnyana, BAB XIII"
+  },
+  {
+    "objectID": "pertemuan/13-evaluasi-kinerja.html",
+    "href": "pertemuan/13-evaluasi-kinerja.html",
+    "title": "Evaluasi Kinerja Portofolio",
+    "section": "",
+    "text": "Evaluasi kinerja portofolio merupakan proses mengukur dan membandingkan return yang diperoleh portofolio dengan return yang diharapkan. Evaluasi ini tidak hanya memperhatikan return yang dihasilkan, tetapi juga risiko yang dihadapi dalam memperoleh return tersebut.\n\n\n\n\n\n\nPentingTujuan Evaluasi\n\n\n\n\nMenentukan apakah kinerja portofolio sudah sesuai dengan tujuan investasi\nMembandingkan kinerja portofolio dengan benchmark\nMenilai kemampuan manajer investasi\nMemberikan dasar untuk perbaikan strategi investasi"
+  },
+  {
+    "objectID": "pertemuan/13-evaluasi-kinerja.html#pengertian",
+    "href": "pertemuan/13-evaluasi-kinerja.html#pengertian",
+    "title": "Evaluasi Kinerja Portofolio",
+    "section": "",
+    "text": "Evaluasi kinerja portofolio merupakan proses mengukur dan membandingkan return yang diperoleh portofolio dengan return yang diharapkan. Evaluasi ini tidak hanya memperhatikan return yang dihasilkan, tetapi juga risiko yang dihadapi dalam memperoleh return tersebut.\n\n\n\n\n\n\nPentingTujuan Evaluasi\n\n\n\n\nMenentukan apakah kinerja portofolio sudah sesuai dengan tujuan investasi\nMembandingkan kinerja portofolio dengan benchmark\nMenilai kemampuan manajer investasi\nMemberikan dasar untuk perbaikan strategi investasi"
+  },
+  {
+    "objectID": "pertemuan/13-evaluasi-kinerja.html#kerangka-pikir",
+    "href": "pertemuan/13-evaluasi-kinerja.html#kerangka-pikir",
+    "title": "Evaluasi Kinerja Portofolio",
+    "section": "2 Kerangka Pikir Evaluasi Kinerja Portofolio",
+    "text": "2 Kerangka Pikir Evaluasi Kinerja Portofolio\nEvaluasi kinerja portofolio harus mempertimbangkan:\n\nTingkat return — berapa return yang dihasilkan?\nTingkat risiko — berapa besar risiko yang diambil?\nBenchmark — apa standar pembandingnya? (misalnya IHSG, indeks sektoral)\nPeriode evaluasi — seberapa lama kinerja dievaluasi?\n\n\n2.1 Pendekatan Evaluasi\n\nEvaluasi absolut — menilai return portofolio secara mandiri\nEvaluasi relatif — membandingkan dengan benchmark atau portofolio lain\nRisk-adjusted evaluation — menyesuaikan return dengan risiko yang ditanggung"
+  },
+  {
+    "objectID": "pertemuan/13-evaluasi-kinerja.html#return-portofolio",
+    "href": "pertemuan/13-evaluasi-kinerja.html#return-portofolio",
+    "title": "Evaluasi Kinerja Portofolio",
+    "section": "3 Mengukur Tingkat Return Portofolio",
+    "text": "3 Mengukur Tingkat Return Portofolio\n\n3.1 Holding Period Return (HPR)\n\\[HPR = \\frac{V_1 - V_0 + D}{V_0}\\]\ndi mana:\n\n\\(V_1\\) = nilai portofolio akhir periode\n\\(V_0\\) = nilai portofolio awal periode\n\\(D\\) = distribusi (dividen, bunga) selama periode\n\n\n\n3.2 Time-Weighted Rate of Return (TWR)\nTWR mengukur return yang independen dari aliran dana masuk/keluar:\n\\[TWR = \\left[\\prod_{t=1}^{n}(1 + R_t)\\right]^{1/n} - 1\\]\nMetode ini lebih tepat untuk mengevaluasi kinerja manajer investasi karena tidak terpengaruh oleh keputusan investor untuk menambah atau menarik dana.\n\n\n3.3 Money-Weighted Rate of Return (MWR)\nMWR memperhitungkan waktu dan besarnya arus kas, setara dengan Internal Rate of Return (IRR) dari portofolio."
+  },
+  {
+    "objectID": "pertemuan/13-evaluasi-kinerja.html#risk-adjusted",
+    "href": "pertemuan/13-evaluasi-kinerja.html#risk-adjusted",
+    "title": "Evaluasi Kinerja Portofolio",
+    "section": "4 Ukuran Kinerja Risk-Adjusted Performance",
+    "text": "4 Ukuran Kinerja Risk-Adjusted Performance\n\n4.1 Indeks Sharpe\nIndeks Sharpe mengukur excess return per unit risiko total (standar deviasi):\n\\[S_p = \\frac{R_p - R_f}{\\sigma_p}\\]\ndi mana:\n\n\\(S_p\\) = Indeks Sharpe portofolio\n\\(R_p\\) = rata-rata return portofolio\n\\(R_f\\) = rata-rata return aset bebas risiko\n\\(\\sigma_p\\) = standar deviasi return portofolio\n\n\n\n\n\n\n\nCatatanInterpretasi Indeks Sharpe\n\n\n\n\nSemakin tinggi nilai Sharpe → semakin baik kinerja portofolio\nSharpe mengukur reward per unit of total risk\nCocok untuk investor yang belum terdiversifikasi (total risiko relevan)\n\n\n\n\n\n\n\n\n\nTipContoh Perhitungan Sharpe\n\n\n\n\n\n\n\nPortofolio A\nPortofolio B\n\n\n\n\nReturn rata-rata\n15%\n12%\n\n\nStandar deviasi\n20%\n10%\n\n\nRisk-free rate\n5%\n5%\n\n\nIndeks Sharpe\n(15−5)/20 = 0,50\n(12−5)/10 = 0,70\n\n\n\nPortofolio B memiliki kinerja lebih baik menurut Indeks Sharpe karena memberikan return per unit risiko yang lebih tinggi.\n\n\n\n\n4.2 Indeks Treynor\nIndeks Treynor mengukur excess return per unit risiko sistematis (beta):\n\\[T_p = \\frac{R_p - R_f}{\\beta_p}\\]\ndi mana:\n\n\\(T_p\\) = Indeks Treynor portofolio\n\\(\\beta_p\\) = beta portofolio\n\n\n\n\n\n\n\nCatatanInterpretasi Indeks Treynor\n\n\n\n\nSemakin tinggi nilai Treynor → semakin baik kinerja portofolio\nTreynor mengukur reward per unit of systematic risk\nCocok untuk investor yang sudah terdiversifikasi (hanya risiko sistematis yang relevan)\n\n\n\n\n\n4.3 Indeks Jensen (Jensen’s Alpha)\nJensen’s Alpha mengukur selisih antara return aktual portofolio dengan return yang diharapkan menurut CAPM:\n\\[\\alpha_p = R_p - [R_f + \\beta_p(R_m - R_f)]\\]\ndi mana:\n\n\\(\\alpha_p\\) = Jensen’s Alpha\n\\(R_p\\) = return aktual portofolio\n\\(R_f + \\beta_p(R_m - R_f)\\) = return yang diharapkan menurut CAPM\n\n\n\n\n\n\n\nCatatanInterpretasi Jensen’s Alpha\n\n\n\n\n\\(\\alpha_p &gt; 0\\) → portofolio outperform benchmark (kinerja di atas yang diharapkan)\n\\(\\alpha_p = 0\\) → portofolio sesuai dengan yang diharapkan\n\\(\\alpha_p &lt; 0\\) → portofolio underperform benchmark (kinerja di bawah yang diharapkan)"
+  },
+  {
+    "objectID": "pertemuan/13-evaluasi-kinerja.html#perbandingan",
+    "href": "pertemuan/13-evaluasi-kinerja.html#perbandingan",
+    "title": "Evaluasi Kinerja Portofolio",
+    "section": "5 Perbandingan Tiga Ukuran Kinerja",
+    "text": "5 Perbandingan Tiga Ukuran Kinerja\n\n\n\n\n\n\n\n\n\nAspek\nSharpe\nTreynor\nJensen\n\n\n\n\nUkuran risiko\nRisiko total (\\(\\sigma\\))\nRisiko sistematis (\\(\\beta\\))\nRisiko sistematis (\\(\\beta\\))\n\n\nCocok untuk\nPortofolio tunggal / belum diversifikasi\nPortofolio terdiversifikasi\nPortofolio terdiversifikasi\n\n\nHasil\nRasio\nRasio\nSelisih return (%)\n\n\nBenchmark\nBandingkan antar portofolio\nBandingkan antar portofolio\nBandingkan dengan nol\n\n\nDasar teori\nCML\nSML\nSML / CAPM"
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html",
+    "href": "pertemuan/11-model-multifaktor.html",
+    "title": "Model Multifaktor",
+    "section": "",
+    "text": "Model multifaktor merupakan pengembangan dari single factor model di mana return sekuritas dipengaruhi oleh lebih dari satu faktor. Model ini lebih realistis karena return sekuritas di dunia nyata dipengaruhi oleh berbagai faktor ekonomi secara bersamaan.\n\\[R_i = a_i + b_{i1}F_1 + b_{i2}F_2 + \\ldots + b_{ik}F_k + e_i\\]\ndi mana:\n\n\\(R_i\\) = return sekuritas \\(i\\)\n\\(a_i\\) = expected return jika semua faktor bernilai nol\n\\(b_{ij}\\) = sensitivitas sekuritas \\(i\\) terhadap faktor \\(j\\)\n\\(F_j\\) = faktor ke-\\(j\\) yang mempengaruhi return\n\\(e_i\\) = risiko spesifik (residual error)\n\n\n\n\n\n\n\nCatatanKeunggulan Model Multifaktor\n\n\n\nModel multifaktor menangkap lebih banyak sumber risiko sistematis dibandingkan single factor model, sehingga dapat menjelaskan variasi return dengan lebih baik."
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html#pengertian",
+    "href": "pertemuan/11-model-multifaktor.html#pengertian",
+    "title": "Model Multifaktor",
+    "section": "",
+    "text": "Model multifaktor merupakan pengembangan dari single factor model di mana return sekuritas dipengaruhi oleh lebih dari satu faktor. Model ini lebih realistis karena return sekuritas di dunia nyata dipengaruhi oleh berbagai faktor ekonomi secara bersamaan.\n\\[R_i = a_i + b_{i1}F_1 + b_{i2}F_2 + \\ldots + b_{ik}F_k + e_i\\]\ndi mana:\n\n\\(R_i\\) = return sekuritas \\(i\\)\n\\(a_i\\) = expected return jika semua faktor bernilai nol\n\\(b_{ij}\\) = sensitivitas sekuritas \\(i\\) terhadap faktor \\(j\\)\n\\(F_j\\) = faktor ke-\\(j\\) yang mempengaruhi return\n\\(e_i\\) = risiko spesifik (residual error)\n\n\n\n\n\n\n\nCatatanKeunggulan Model Multifaktor\n\n\n\nModel multifaktor menangkap lebih banyak sumber risiko sistematis dibandingkan single factor model, sehingga dapat menjelaskan variasi return dengan lebih baik."
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html#sml-multifaktor",
+    "href": "pertemuan/11-model-multifaktor.html#sml-multifaktor",
+    "title": "Model Multifaktor",
+    "section": "2 Garis Pasar Sekuritas (SML) Multifaktor",
+    "text": "2 Garis Pasar Sekuritas (SML) Multifaktor\nDalam kerangka multifaktor, SML menjadi:\n\\[E(R_i) = R_f + \\beta_{i1}\\lambda_1 + \\beta_{i2}\\lambda_2 + \\ldots + \\beta_{ik}\\lambda_k\\]\ndi mana:\n\n\\(R_f\\) = return aset bebas risiko\n\\(\\beta_{ij}\\) = sensitivitas sekuritas \\(i\\) terhadap faktor \\(j\\)\n\\(\\lambda_j\\) = premi risiko untuk faktor \\(j\\) (kompensasi per unit risiko faktor)\n\n\n\n\n\n\n\nTipContoh Model Dua Faktor\n\n\n\nMisalkan dua faktor: pertumbuhan GDP (\\(F_1\\)) dan inflasi (\\(F_2\\)).\n\\(E(R_i) = 5\\% + 1{,}2 \\times 4\\% + 0{,}8 \\times 2\\% = 5\\% + 4{,}8\\% + 1{,}6\\% = 11{,}4\\%\\)"
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html#apt-multifaktor",
+    "href": "pertemuan/11-model-multifaktor.html#apt-multifaktor",
+    "title": "Model Multifaktor",
+    "section": "3 APT Multifaktor",
+    "text": "3 APT Multifaktor\nArbitrage Pricing Theory (APT) dengan pendekatan multifaktor mengasumsikan:\n\nReturn sekuritas dapat dijelaskan oleh model faktor\nTerdapat cukup banyak sekuritas untuk mendiversifikasi risiko spesifik\nPasar yang berfungsi baik tidak memungkinkan arbitrase secara terus-menerus\n\n\n3.1 Kondisi Tanpa Arbitrase\nJika terdapat peluang arbitrase (profit tanpa risiko dan tanpa modal), maka investor akan mengeksploitasinya sampai peluang tersebut hilang. Dalam keseimbangan, return yang diharapkan harus konsisten dengan model faktor."
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html#faktor",
+    "href": "pertemuan/11-model-multifaktor.html#faktor",
+    "title": "Model Multifaktor",
+    "section": "4 Faktor-Faktor dalam Model Multifaktor",
+    "text": "4 Faktor-Faktor dalam Model Multifaktor\nBeberapa faktor yang sering digunakan dalam model multifaktor:\n\n4.1 Faktor Makroekonomi\n\n\n\n\n\n\n\nFaktor\nPenjelasan\n\n\n\n\nPertumbuhan GDP\nTingkat pertumbuhan produk domestik bruto\n\n\nInflasi\nPerubahan tingkat harga umum (diharapkan dan tak diharapkan)\n\n\nSuku Bunga\nPerubahan tingkat suku bunga dan term structure\n\n\nNilai Tukar\nPerubahan kurs mata uang\n\n\nHarga Minyak\nPerubahan harga komoditas energi\n\n\n\n\n\n4.2 Faktor Fundamental Perusahaan\n\nSize (kapitalisasi pasar)\nBook-to-Market ratio\nEarnings yield\nMomentum\nDividend yield\n\n\n\n\n\n\n\nCatatanModel Fama-French\n\n\n\nFama dan French (1993) mengidentifikasi tiga faktor utama:\n\nMarket Factor (Rm − Rf) — premi risiko pasar\nSMB (Small Minus Big) — premi ukuran perusahaan\nHML (High Minus Low) — premi nilai (value premium)"
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html#scl-multifaktor",
+    "href": "pertemuan/11-model-multifaktor.html#scl-multifaktor",
+    "title": "Model Multifaktor",
+    "section": "5 Garis Karakteristik Sekuritas (SCL) Multifaktor",
+    "text": "5 Garis Karakteristik Sekuritas (SCL) Multifaktor\nSecurity Characteristic Line dalam model multifaktor menghubungkan return sekuritas dengan beberapa faktor secara simultan:\n\\[R_i - R_f = \\alpha_i + \\beta_{i1}(R_{F1} - R_f) + \\beta_{i2}(R_{F2} - R_f) + \\ldots + e_i\\]\nEstimasi dilakukan dengan regresi berganda (multiple regression)."
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html#multifaktor-individu",
+    "href": "pertemuan/11-model-multifaktor.html#multifaktor-individu",
+    "title": "Model Multifaktor",
+    "section": "6 Multifaktor Saham Individu",
+    "text": "6 Multifaktor Saham Individu\n\n6.1 Risiko dalam Model Multifaktor\nTotal risiko sekuritas dalam model multifaktor:\n\\[\\sigma_i^2 = \\sum_{j=1}^{k} \\sum_{l=1}^{k} b_{ij} b_{il} \\sigma_{F_j F_l} + \\sigma_{e_i}^2\\]\nJika faktor-faktor tidak berkorelasi:\n\\[\\sigma_i^2 = \\sum_{j=1}^{k} b_{ij}^2 \\sigma_{F_j}^2 + \\sigma_{e_i}^2\\]\n\n\n6.2 Kovarians antar Sekuritas\n\\[\\text{Cov}(R_i, R_j) = \\sum_{l=1}^{k} \\sum_{m=1}^{k} b_{il} b_{jm} \\sigma_{F_l F_m}\\]"
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html#estimasi",
+    "href": "pertemuan/11-model-multifaktor.html#estimasi",
+    "title": "Model Multifaktor",
+    "section": "7 Estimasi Nilai Variabel Bebas",
+    "text": "7 Estimasi Nilai Variabel Bebas\nLangkah-langkah estimasi model multifaktor:\n\nIdentifikasi faktor — tentukan faktor-faktor yang relevan\nKumpulkan data — data historis return sekuritas dan faktor-faktor\nLakukan regresi berganda — estimasi \\(a_i\\), \\(b_{i1}\\), \\(b_{i2}\\), …, \\(b_{ik}\\)\nEvaluasi model — periksa \\(R^2\\), signifikansi statistik, dan asumsi regresi"
+  },
+  {
+    "objectID": "pertemuan/11-model-multifaktor.html#keputusan",
+    "href": "pertemuan/11-model-multifaktor.html#keputusan",
+    "title": "Model Multifaktor",
+    "section": "8 Model Keputusan Investasi",
+    "text": "8 Model Keputusan Investasi\nDengan model multifaktor, keputusan investasi mempertimbangkan:\n\nAlpha — memilih sekuritas dengan alpha positif (undervalued)\nEksposur faktor — menyesuaikan portofolio sesuai pandangan terhadap faktor\nHedging — menetralisir eksposur terhadap faktor tertentu\n\n\n\n\n\n\n\nPentingPortofolio Faktor Murni\n\n\n\nInvestor dapat membentuk factor-mimicking portfolio — portofolio yang memiliki eksposur hanya terhadap satu faktor dan beta nol terhadap faktor lainnya. Ini memungkinkan investor untuk “bertaruh” pada faktor tertentu tanpa terpengaruh faktor lain."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html",
+    "href": "pertemuan/09-risiko-return.html",
+    "title": "Risiko dan Return",
+    "section": "",
+    "text": "Risiko didefinisikan sebagai kemungkinan terjadinya hasil yang tidak diinginkan atau perbedaan antara return aktual dengan return yang diharapkan. Dalam investasi, risiko menunjukkan variabilitas return dari suatu sekuritas.\n\n\n\n\nRisiko Sistematis (Systematic Risk / Market Risk)\n\nRisiko yang mempengaruhi seluruh sekuritas di pasar\nTidak dapat dihilangkan melalui diversifikasi\nContoh: perubahan suku bunga, inflasi, resesi ekonomi\n\nRisiko Tidak Sistematis (Unsystematic Risk / Unique Risk)\n\nRisiko yang spesifik pada perusahaan/industri tertentu\nDapat dihilangkan melalui diversifikasi\nContoh: pemogokan, tuntutan hukum, kehilangan kontrak\n\n\n\n\n\n\n\n\nPentingTotal Risiko\n\n\n\n\\[\\text{Total Risiko} = \\text{Risiko Sistematis} + \\text{Risiko Tidak Sistematis}\\] Dengan diversifikasi, risiko tidak sistematis dapat diminimalkan sehingga yang tersisa hanya risiko sistematis."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#risiko",
+    "href": "pertemuan/09-risiko-return.html#risiko",
+    "title": "Risiko dan Return",
+    "section": "",
+    "text": "Risiko didefinisikan sebagai kemungkinan terjadinya hasil yang tidak diinginkan atau perbedaan antara return aktual dengan return yang diharapkan. Dalam investasi, risiko menunjukkan variabilitas return dari suatu sekuritas.\n\n\n\n\nRisiko Sistematis (Systematic Risk / Market Risk)\n\nRisiko yang mempengaruhi seluruh sekuritas di pasar\nTidak dapat dihilangkan melalui diversifikasi\nContoh: perubahan suku bunga, inflasi, resesi ekonomi\n\nRisiko Tidak Sistematis (Unsystematic Risk / Unique Risk)\n\nRisiko yang spesifik pada perusahaan/industri tertentu\nDapat dihilangkan melalui diversifikasi\nContoh: pemogokan, tuntutan hukum, kehilangan kontrak\n\n\n\n\n\n\n\n\nPentingTotal Risiko\n\n\n\n\\[\\text{Total Risiko} = \\text{Risiko Sistematis} + \\text{Risiko Tidak Sistematis}\\] Dengan diversifikasi, risiko tidak sistematis dapat diminimalkan sehingga yang tersisa hanya risiko sistematis."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#return",
+    "href": "pertemuan/09-risiko-return.html#return",
+    "title": "Risiko dan Return",
+    "section": "2 Return",
+    "text": "2 Return\n\n2.1 Pengertian Return\nReturn adalah hasil yang diperoleh dari investasi. Return terdiri dari:\n\nReturn Realisasi (Realized Return) — return yang sudah terjadi, dihitung dari data historis\nReturn Ekspektasi (Expected Return) — return yang diharapkan di masa mendatang\n\n\n\n2.2 Komponen Return\n\\[\\text{Total Return} = \\text{Yield} + \\text{Capital Gain (Loss)}\\]\ndi mana:\n\nYield — pendapatan periodik (dividen, kupon)\nCapital Gain/Loss — selisih harga jual dan harga beli\n\n\n\n2.3 Menghitung Return Realisasi\n\\[R_i = \\frac{P_t - P_{t-1} + D_t}{P_{t-1}}\\]\ndi mana:\n\n\\(R_i\\) = return saham\n\\(P_t\\) = harga saham pada periode \\(t\\)\n\\(P_{t-1}\\) = harga saham pada periode \\(t-1\\)\n\\(D_t\\) = dividen yang dibayarkan pada periode \\(t\\)\n\n\n\n2.4 Menghitung Expected Return\n\\[E(R) = \\sum_{i=1}^{n} p_i \\cdot R_i\\]\ndi mana \\(p_i\\) adalah probabilitas terjadinya return \\(R_i\\)."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#mengukur-risiko",
+    "href": "pertemuan/09-risiko-return.html#mengukur-risiko",
+    "title": "Risiko dan Return",
+    "section": "3 Mengukur Risiko",
+    "text": "3 Mengukur Risiko\n\n3.1 Varians dan Standar Deviasi\nVarians: \\[\\sigma^2 = \\sum_{i=1}^{n} p_i [R_i - E(R)]^2\\]\nStandar Deviasi: \\[\\sigma = \\sqrt{\\sigma^2}\\]\n\n\n3.2 Koefisien Variasi\nKoefisien variasi (Coefficient of Variation / CV) mengukur risiko per unit return:\n\\[CV = \\frac{\\sigma}{E(R)}\\]\n\n\n\n\n\n\nCatatanPenggunaan CV\n\n\n\nCV berguna untuk membandingkan risiko investasi yang memiliki expected return berbeda. Semakin kecil CV, semakin baik investasi tersebut (risiko per unit return lebih rendah)."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#distribusi",
+    "href": "pertemuan/09-risiko-return.html#distribusi",
+    "title": "Risiko dan Return",
+    "section": "4 Distribusi Probabilitas dan Distribusi Normal",
+    "text": "4 Distribusi Probabilitas dan Distribusi Normal\n\n4.1 Distribusi Probabilitas\nDistribusi probabilitas menggambarkan semua kemungkinan hasil (outcomes) beserta probabilitasnya. Dalam investasi, distribusi return menunjukkan kisaran return yang mungkin terjadi.\n\n\n4.2 Karakteristik Kurva Normal\nDistribusi normal memiliki karakteristik:\n\nBerbentuk lonceng (bell-shaped), simetris terhadap rata-rata\nRata-rata, median, dan modus berada pada titik yang sama\nSekitar 68,26% data berada dalam ±1σ dari rata-rata\nSekitar 95,44% data berada dalam ±2σ dari rata-rata\nSekitar 99,74% data berada dalam ±3σ dari rata-rata\n\n\n\n4.3 Penggunaan Tabel Distribusi Normal Standar\nNilai \\(Z\\) (standar) dihitung dengan:\n\\[Z = \\frac{X - \\mu}{\\sigma}\\]\ndi mana \\(X\\) adalah nilai yang dicari, \\(\\mu\\) adalah rata-rata, dan \\(\\sigma\\) adalah standar deviasi."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#capm-sml-cml",
+    "href": "pertemuan/09-risiko-return.html#capm-sml-cml",
+    "title": "Risiko dan Return",
+    "section": "5 CAPM, SML, dan CML",
+    "text": "5 CAPM, SML, dan CML\n\n5.1 Capital Market Line (CML)\n\\[E(R_p) = R_f + \\left[\\frac{E(R_m) - R_f}{\\sigma_m}\\right] \\sigma_p\\]\nCML menunjukkan hubungan return-risiko untuk portofolio efisien menggunakan risiko total (\\(\\sigma\\)).\n\n\n5.2 Security Market Line (SML)\n\\[E(R_i) = R_f + \\beta_i [E(R_m) - R_f]\\]\nSML menunjukkan hubungan return-risiko untuk semua sekuritas menggunakan risiko sistematis (\\(\\beta\\))."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#apm",
+    "href": "pertemuan/09-risiko-return.html#apm",
+    "title": "Risiko dan Return",
+    "section": "6 Model Penetapan Harga Arbitrase (APM)",
+    "text": "6 Model Penetapan Harga Arbitrase (APM)\nArbitrage Pricing Model (APM) mengasumsikan return sekuritas dipengaruhi oleh beberapa faktor risiko:\n\\[E(R_i) = R_f + \\beta_{i1}\\lambda_1 + \\beta_{i2}\\lambda_2 + \\ldots + \\beta_{ik}\\lambda_k\\]\ndi mana \\(\\lambda_k\\) adalah premi risiko untuk faktor ke-\\(k\\) dan \\(\\beta_{ik}\\) adalah sensitivitas sekuritas \\(i\\) terhadap faktor \\(k\\)."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#risiko-return-portofolio",
+    "href": "pertemuan/09-risiko-return.html#risiko-return-portofolio",
+    "title": "Risiko dan Return",
+    "section": "7 Risiko dan Return Portofolio",
+    "text": "7 Risiko dan Return Portofolio\n\n7.1 Beta Saham Individu\n\\[\\beta_i = \\frac{\\text{Cov}(R_i, R_m)}{\\text{Var}(R_m)}\\]\n\n\n7.2 Beta Portofolio\nBeta portofolio adalah rata-rata tertimbang dari beta individual:\n\\[\\beta_p = \\sum_{i=1}^{n} w_i \\beta_i\\]"
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#hubungan",
+    "href": "pertemuan/09-risiko-return.html#hubungan",
+    "title": "Risiko dan Return",
+    "section": "8 Hubungan antara Risiko dan Return",
+    "text": "8 Hubungan antara Risiko dan Return\n\n\n\n\n\n\nPentingPrinsip Risk-Return Trade-Off\n\n\n\nSemakin tinggi risiko suatu investasi, semakin tinggi pula return yang diharapkan. Hubungan ini bersifat positif dan linier dalam kerangka CAPM."
+  },
+  {
+    "objectID": "pertemuan/09-risiko-return.html#inflasi-bunga",
+    "href": "pertemuan/09-risiko-return.html#inflasi-bunga",
+    "title": "Risiko dan Return",
+    "section": "9 Dampak Inflasi dan Suku Bunga",
+    "text": "9 Dampak Inflasi dan Suku Bunga\n\nKenaikan inflasi → meningkatkan tingkat pengembalian yang disyaratkan → menurunkan harga sekuritas\nKenaikan suku bunga → meningkatkan biaya modal → menurunkan harga sekuritas\nPerubahan ini menggeser SML ke atas, sehingga required return untuk semua tingkat risiko meningkat"
+  },
+  {
+    "objectID": "pertemuan/06-penilaian-saham.html",
+    "href": "pertemuan/06-penilaian-saham.html",
+    "title": "Penilaian Saham Biasa",
+    "section": "",
+    "text": "Saham biasa (common stock) adalah sertifikat yang menunjukkan bukti kepemilikan suatu perusahaan. Pemegang saham biasa memiliki klaim residual atas pendapatan dan aset perusahaan setelah semua kewajiban dipenuhi.\n\n\n\n\nHak suara (voting rights) — setiap lembar saham biasa memberikan hak suara dalam RUPS\nHak atas dividen — menerima dividen jika perusahaan membagikan keuntungan\nHak preemptif — hak untuk membeli saham baru terlebih dahulu sebelum ditawarkan ke publik\nKewajiban terbatas (limited liability) — kerugian maksimum sebesar investasi\n\n\n\n\n\nHak kontrol — berpartisipasi dalam pemilihan direksi dan keputusan penting perusahaan\nHak menerima pembagian keuntungan — dalam bentuk dividen\nHak preemptif — menjaga proporsi kepemilikan\nHak atas aset perusahaan saat likuidasi — setelah semua kewajiban dibayar"
+  },
+  {
+    "objectID": "pertemuan/06-penilaian-saham.html#saham-biasa",
+    "href": "pertemuan/06-penilaian-saham.html#saham-biasa",
+    "title": "Penilaian Saham Biasa",
+    "section": "",
+    "text": "Saham biasa (common stock) adalah sertifikat yang menunjukkan bukti kepemilikan suatu perusahaan. Pemegang saham biasa memiliki klaim residual atas pendapatan dan aset perusahaan setelah semua kewajiban dipenuhi.\n\n\n\n\nHak suara (voting rights) — setiap lembar saham biasa memberikan hak suara dalam RUPS\nHak atas dividen — menerima dividen jika perusahaan membagikan keuntungan\nHak preemptif — hak untuk membeli saham baru terlebih dahulu sebelum ditawarkan ke publik\nKewajiban terbatas (limited liability) — kerugian maksimum sebesar investasi\n\n\n\n\n\nHak kontrol — berpartisipasi dalam pemilihan direksi dan keputusan penting perusahaan\nHak menerima pembagian keuntungan — dalam bentuk dividen\nHak preemptif — menjaga proporsi kepemilikan\nHak atas aset perusahaan saat likuidasi — setelah semua kewajiban dibayar"
+  },
+  {
+    "objectID": "pertemuan/06-penilaian-saham.html#analisis-saham",
+    "href": "pertemuan/06-penilaian-saham.html#analisis-saham",
+    "title": "Penilaian Saham Biasa",
+    "section": "2 Analisis Saham Biasa",
+    "text": "2 Analisis Saham Biasa\n\n2.1 Nilai Buku, Nilai Pasar, dan Nilai Intrinsik\n\n\n\n\n\n\n\nJenis Nilai\nPenjelasan\n\n\n\n\nNilai Buku (Book Value)\nNilai saham berdasarkan catatan akuntansi = (Total Aset − Total Kewajiban) / Jumlah Saham\n\n\nNilai Pasar (Market Value)\nHarga saham yang terbentuk di pasar\n\n\nNilai Intrinsik (Intrinsic Value)\nNilai sebenarnya dari saham berdasarkan analisis fundamental\n\n\n\n\n\n\n\n\n\nPentingKeputusan Investasi\n\n\n\n\nJika Nilai Intrinsik &gt; Harga Pasar → saham undervalued → BELI\nJika Nilai Intrinsik &lt; Harga Pasar → saham overvalued → JUAL\nJika Nilai Intrinsik = Harga Pasar → saham fairly valued → TAHAN"
+  },
+  {
+    "objectID": "pertemuan/06-penilaian-saham.html#model-dividen",
+    "href": "pertemuan/06-penilaian-saham.html#model-dividen",
+    "title": "Penilaian Saham Biasa",
+    "section": "3 Model Penilaian Dividen",
+    "text": "3 Model Penilaian Dividen\n\n3.1 Dividen Konstan Tidak Bertumbuh\nJika dividen perusahaan diharapkan tetap konstan selamanya (tidak bertumbuh):\n\\[P_0 = \\frac{D}{k_s}\\]\ndi mana:\n\n\\(P_0\\) = harga saham saat ini\n\\(D\\) = dividen per saham\n\\(k_s\\) = tingkat pengembalian yang disyaratkan\n\n\n\n3.2 Dividen dengan Pertumbuhan Konstan\nModel pertumbuhan konstan (Gordon Growth Model):\n\\[P_0 = \\frac{D_1}{k_s - g} = \\frac{D_0(1+g)}{k_s - g}\\]\ndi mana:\n\n\\(D_1\\) = dividen yang diharapkan tahun depan\n\\(D_0\\) = dividen tahun terakhir\n\\(g\\) = tingkat pertumbuhan dividen konstan\n\\(k_s\\) = tingkat pengembalian yang disyaratkan\n\n\n\n\n\n\n\nPeringatanSyarat Gordon Growth Model\n\n\n\nModel ini hanya berlaku jika \\(k_s &gt; g\\). Jika \\(g \\geq k_s\\), model tidak dapat digunakan."
+  },
+  {
+    "objectID": "pertemuan/06-penilaian-saham.html#pendekatan-penilaian",
+    "href": "pertemuan/06-penilaian-saham.html#pendekatan-penilaian",
+    "title": "Penilaian Saham Biasa",
+    "section": "4 Pendekatan Penilaian Saham Biasa",
+    "text": "4 Pendekatan Penilaian Saham Biasa\n\n4.1 Pendekatan Zero Growth\nMengasumsikan dividen tidak bertumbuh (g = 0):\n\\[P_0 = \\frac{D}{k_s}\\]\n\n\n\n\n\n\nTipContoh\n\n\n\nPerusahaan ABC membayar dividen tetap Rp500 per saham. Tingkat pengembalian yang disyaratkan 10%.\n\\(P_0 = \\frac{500}{0{,}10} = \\text{Rp}5.000\\)\n\n\n\n\n4.2 Pendekatan Constant Growth\nMengasumsikan dividen bertumbuh dengan tingkat pertumbuhan konstan \\(g\\):\n\\[P_0 = \\frac{D_0(1+g)}{k_s - g}\\]\n\n\n\n\n\n\nTipContoh\n\n\n\nDividen tahun ini Rp1.000. Pertumbuhan dividen 5% per tahun. Tingkat pengembalian disyaratkan 12%.\n\\(P_0 = \\frac{1.000 \\times (1 + 0{,}05)}{0{,}12 - 0{,}05} = \\frac{1.050}{0{,}07} = \\text{Rp}15.000\\)\n\n\n\n\n4.3 Pendekatan Nonconstant Growth\nDigunakan ketika pertumbuhan dividen tidak konstan (misalnya tinggi di awal kemudian menurun ke tingkat konstan):\nLangkah-langkah:\n\nHitung dividen selama periode pertumbuhan tidak konstan\nHitung harga saham pada akhir periode pertumbuhan tidak konstan menggunakan model constant growth\nDiskonto semua arus kas ke nilai sekarang\n\n\\[P_0 = \\sum_{t=1}^{n} \\frac{D_t}{(1+k_s)^t} + \\frac{P_n}{(1+k_s)^n}\\]\ndi mana \\(P_n = \\frac{D_{n+1}}{k_s - g}\\)"
+  },
+  {
+    "objectID": "pertemuan/06-penilaian-saham.html#saham-preferen",
+    "href": "pertemuan/06-penilaian-saham.html#saham-preferen",
+    "title": "Penilaian Saham Biasa",
+    "section": "5 Penilaian Saham Preferen",
+    "text": "5 Penilaian Saham Preferen\nSaham preferen (preferred stock) memiliki karakteristik gabungan antara obligasi dan saham biasa:\n\nMembayar dividen tetap (seperti bunga obligasi)\nTidak memiliki tanggal jatuh tempo (seperti saham biasa)\nDividen saham preferen dibayar sebelum dividen saham biasa\n\nPenilaian saham preferen:\n\\[P_0 = \\frac{D_p}{k_p}\\]\ndi mana:\n\n\\(P_0\\) = harga saham preferen\n\\(D_p\\) = dividen saham preferen per tahun\n\\(k_p\\) = tingkat pengembalian yang disyaratkan untuk saham preferen\n\n\n\n\n\n\n\nTipContoh\n\n\n\nSaham preferen membayar dividen Rp800 per tahun. Tingkat pengembalian disyaratkan 8%.\n\\(P_0 = \\frac{800}{0{,}08} = \\text{Rp}10.000\\)"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html",
+    "href": "pertemuan/04-capm.html",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "",
+    "text": "Capital Asset Pricing Model (CAPM) adalah model keseimbangan yang menggambarkan hubungan risiko dan return secara lebih sederhana. Model ini dikembangkan secara terpisah oleh William Sharpe (1964), John Lintner (1965), dan Jan Mossin (1966).\nCAPM menyatakan bahwa return yang diharapkan dari suatu sekuritas adalah fungsi linier dari risiko sistematisnya (beta).\n\n\n\n\n\n\n\n\n\nIstilah\nPenjelasan\n\n\n\n\nRisiko Sistematis\nRisiko berkaitan dengan pergerakan pasar secara keseluruhan; tidak dapat didiversifikasi\n\n\nRisiko Tidak Sistematis\nRisiko spesifik perusahaan; dapat diminimalkan melalui diversifikasi\n\n\nRisiko Pasar\nSering disebut interest rate risk; nilai investasi turun ketika suku bunga meningkat\n\n\nDefault Risk\nRisiko penerbit aset gagal membayar bunga atau pokok\n\n\nRisiko Inflasi\nRisiko menurunnya nilai riil aset karena inflasi\n\n\nRisiko Mata Uang\nRisiko menurunnya nilai aset karena penurunan nilai tukar\n\n\nRisiko Politik\nRisiko menurunnya nilai aset karena perubahan kebijakan pemerintah"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html#pengertian-capm",
+    "href": "pertemuan/04-capm.html#pengertian-capm",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "",
+    "text": "Capital Asset Pricing Model (CAPM) adalah model keseimbangan yang menggambarkan hubungan risiko dan return secara lebih sederhana. Model ini dikembangkan secara terpisah oleh William Sharpe (1964), John Lintner (1965), dan Jan Mossin (1966).\nCAPM menyatakan bahwa return yang diharapkan dari suatu sekuritas adalah fungsi linier dari risiko sistematisnya (beta).\n\n\n\n\n\n\n\n\n\nIstilah\nPenjelasan\n\n\n\n\nRisiko Sistematis\nRisiko berkaitan dengan pergerakan pasar secara keseluruhan; tidak dapat didiversifikasi\n\n\nRisiko Tidak Sistematis\nRisiko spesifik perusahaan; dapat diminimalkan melalui diversifikasi\n\n\nRisiko Pasar\nSering disebut interest rate risk; nilai investasi turun ketika suku bunga meningkat\n\n\nDefault Risk\nRisiko penerbit aset gagal membayar bunga atau pokok\n\n\nRisiko Inflasi\nRisiko menurunnya nilai riil aset karena inflasi\n\n\nRisiko Mata Uang\nRisiko menurunnya nilai aset karena penurunan nilai tukar\n\n\nRisiko Politik\nRisiko menurunnya nilai aset karena perubahan kebijakan pemerintah"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html#asumsi-capm",
+    "href": "pertemuan/04-capm.html#asumsi-capm",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "2 Asumsi-Asumsi CAPM",
+    "text": "2 Asumsi-Asumsi CAPM\n\nSemua investor mempunyai cakrawala waktu satu periode yang sama\nKeputusan investasi berdasarkan pertimbangan expected return dan standar deviasi\nSemua investor mempunyai harapan yang seragam (homogeneous expectations)\nSemua investor dapat meminjam dan meminjamkan uang pada tingkat bunga bebas risiko\nPenjualan pendek (short selling) diperbolehkan\nTidak ada biaya transaksi maupun pajak atas pendapatan\nAktiva dapat dibagi-bagi secara sempurna (perfectly divisible)\nTerdapat persaingan sempurna di pasar modal"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html#beta",
+    "href": "pertemuan/04-capm.html#beta",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "3 Beta Sekuritas",
+    "text": "3 Beta Sekuritas\nBeta (\\(\\beta\\)) mengukur sensitivitas return sekuritas terhadap return pasar:\n\\[\\beta_i = \\frac{\\text{Cov}(R_i, R_m)}{\\text{Var}(R_m)} = \\frac{\\sigma_{im}}{\\sigma_m^2}\\]\n\n\n\n\n\n\nCatatanInterpretasi Beta\n\n\n\n\n\\(\\beta = 1\\) → sekuritas bergerak searah dan sebesar pergerakan pasar\n\\(\\beta &gt; 1\\) → sekuritas lebih volatil dari pasar (aggressive stock)\n\\(\\beta &lt; 1\\) → sekuritas kurang volatil dari pasar (defensive stock)\n\\(\\beta = 0\\) → sekuritas tidak terpengaruh pergerakan pasar"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html#cml",
+    "href": "pertemuan/04-capm.html#cml",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "4 Capital Market Line (CML)",
+    "text": "4 Capital Market Line (CML)\nCML menggambarkan hubungan antara return yang diharapkan dan risiko total (standar deviasi) untuk portofolio efisien:\n\\[E(R_p) = R_f + \\left[\\frac{E(R_m) - R_f}{\\sigma_m}\\right] \\sigma_p\\]\ndi mana:\n\n\\(E(R_p)\\) = return yang diharapkan portofolio\n\\(R_f\\) = return aset bebas risiko\n\\(E(R_m)\\) = return yang diharapkan portofolio pasar\n\\(\\sigma_m\\) = standar deviasi return pasar\n\\(\\sigma_p\\) = standar deviasi return portofolio"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html#sml",
+    "href": "pertemuan/04-capm.html#sml",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "5 Security Market Line (SML)",
+    "text": "5 Security Market Line (SML)\nSML menggambarkan hubungan antara return yang diharapkan dan risiko sistematis (beta) untuk semua sekuritas:\n\\[E(R_i) = R_f + \\beta_i [E(R_m) - R_f]\\]\n\n\n\n\n\n\nTipContoh Perhitungan SML\n\n\n\nJika \\(R_f = 6\\%\\), \\(E(R_m) = 14\\%\\), dan \\(\\beta_i = 1{,}2\\), maka:\n\\(E(R_i) = 6\\% + 1{,}2 \\times (14\\% - 6\\%) = 6\\% + 9{,}6\\% = 15{,}6\\%\\)\n\n\n\n5.1 Perbedaan CML dan SML\n\n\n\n\n\n\n\n\nAspek\nCML\nSML\n\n\n\n\nUkuran risiko\nRisiko total (\\(\\sigma\\))\nRisiko sistematis (\\(\\beta\\))\n\n\nBerlaku untuk\nPortofolio efisien saja\nSemua sekuritas dan portofolio\n\n\nFungsi\nMenentukan alokasi portofolio\nMenentukan harga sekuritas"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html#perluasan-capm",
+    "href": "pertemuan/04-capm.html#perluasan-capm",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "6 Perluasan CAPM",
+    "text": "6 Perluasan CAPM\n\nZero-Beta CAPM (Black, 1972) — menggantikan aset bebas risiko dengan portofolio zero-beta\nMulti-Period CAPM (Merton, 1973) — CAPM untuk multi-periode (ICAPM)\nConsumption CAPM (Breeden, 1979) — beta diukur terhadap perubahan konsumsi agregat\nInternational CAPM — mempertimbangkan risiko nilai tukar"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html#pengujian-capm",
+    "href": "pertemuan/04-capm.html#pengujian-capm",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "7 Pengujian terhadap CAPM",
+    "text": "7 Pengujian terhadap CAPM\nPengujian empiris terhadap CAPM menghasilkan beberapa temuan:\n\nHubungan positif antara beta dan return rata-rata secara umum terkonfirmasi\nNamun hubungannya tidak sekuat yang diprediksi teori\nDitemukan anomali pasar yang tidak dapat dijelaskan oleh CAPM"
+  },
+  {
+    "objectID": "pertemuan/04-capm.html#pelonggaran-capm",
+    "href": "pertemuan/04-capm.html#pelonggaran-capm",
+    "title": "Capital Asset Pricing Model (CAPM)",
+    "section": "8 Pelonggaran CAPM",
+    "text": "8 Pelonggaran CAPM\nJika asumsi-asumsi CAPM dilonggarkan:\n\nTidak ada aset bebas risiko → menggunakan zero-beta portfolio\nAda biaya transaksi → investor lebih jarang melakukan rebalancing\nTidak ada homogeneous expectations → setiap investor memiliki efficient frontier berbeda\nInvestor multi-periode → harus mempertimbangkan perubahan set kesempatan investasi\n\n\n\n\n\n\n\nPeringatanKritik terhadap CAPM\n\n\n\nRoll (1977) berargumen bahwa CAPM tidak dapat diuji secara definitif karena portofolio pasar sebenarnya (true market portfolio) tidak dapat diamati. Portofolio pasar seharusnya mencakup semua aset, termasuk real estate, human capital, dan aset lainnya."
+  },
+  {
+    "objectID": "pertemuan/02-analisis-makro-fundamental.html",
+    "href": "pertemuan/02-analisis-makro-fundamental.html",
+    "title": "Analisis Makroekonomi, Fundamental, dan Teknikal",
+    "section": "",
+    "text": "Makroekonomi berfokus pada perilaku dan kebijakan ekonomi yang dapat mempengaruhi tingkat konsumsi dan investasi, neraca perdagangan, faktor-faktor perubahan harga dan upah, kebijakan fiskal dan moneter, jumlah uang beredar, tingkat suku bunga, dan jumlah utang negara.\nKondisi makro perekonomian suatu negara merupakan salah satu faktor yang dapat mempengaruhi kinerja perusahaan-perusahaan yang ada di negara tersebut (Samsul, 2008).\n\n\n\nFaktor makroekonomi yang secara langsung mempengaruhi kinerja saham maupun perusahaan:\n\nTingkat bunga umum domestik\nTingkat inflasi\nPeraturan perpajakan\nKebijakan khusus pemerintah terkait perusahaan tertentu\nKurs valuta asing\nTingkat bunga pinjaman luar negeri\nKondisi perekonomian internasional\nSiklus ekonomi\nFaham ekonomi\nPeredaran uang\n\n\n\n\n\n\n\nTipPeran Pasar Modal\n\n\n\nPasar modal menjalankan dua fungsi: (1) sarana bagi pendanaan usaha, dan (2) sarana bagi perusahaan untuk mendapatkan dana dari masyarakat pemodal. Pasar modal merupakan indikator kemajuan perekonomian suatu negara."
+  },
+  {
+    "objectID": "pertemuan/02-analisis-makro-fundamental.html#analisis-makro",
+    "href": "pertemuan/02-analisis-makro-fundamental.html#analisis-makro",
+    "title": "Analisis Makroekonomi, Fundamental, dan Teknikal",
+    "section": "",
+    "text": "Makroekonomi berfokus pada perilaku dan kebijakan ekonomi yang dapat mempengaruhi tingkat konsumsi dan investasi, neraca perdagangan, faktor-faktor perubahan harga dan upah, kebijakan fiskal dan moneter, jumlah uang beredar, tingkat suku bunga, dan jumlah utang negara.\nKondisi makro perekonomian suatu negara merupakan salah satu faktor yang dapat mempengaruhi kinerja perusahaan-perusahaan yang ada di negara tersebut (Samsul, 2008).\n\n\n\nFaktor makroekonomi yang secara langsung mempengaruhi kinerja saham maupun perusahaan:\n\nTingkat bunga umum domestik\nTingkat inflasi\nPeraturan perpajakan\nKebijakan khusus pemerintah terkait perusahaan tertentu\nKurs valuta asing\nTingkat bunga pinjaman luar negeri\nKondisi perekonomian internasional\nSiklus ekonomi\nFaham ekonomi\nPeredaran uang\n\n\n\n\n\n\n\nTipPeran Pasar Modal\n\n\n\nPasar modal menjalankan dua fungsi: (1) sarana bagi pendanaan usaha, dan (2) sarana bagi perusahaan untuk mendapatkan dana dari masyarakat pemodal. Pasar modal merupakan indikator kemajuan perekonomian suatu negara."
+  },
+  {
+    "objectID": "pertemuan/02-analisis-makro-fundamental.html#analisis-fundamental",
+    "href": "pertemuan/02-analisis-makro-fundamental.html#analisis-fundamental",
+    "title": "Analisis Makroekonomi, Fundamental, dan Teknikal",
+    "section": "2 Analisis Fundamental",
+    "text": "2 Analisis Fundamental\n\n2.1 Pengertian dan Konsep Analisis Fundamental\nAnalisis fundamental mikro melakukan analisis historis atas kekuatan suatu perusahaan (company analysis). Data historis mencerminkan keadaan keuangan yang telah lalu dan digunakan sebagai dasar memproyeksikan keadaan keuangan di masa depan.\nTujuan analisis fundamental:\n\nMenganalisis kinerja perusahaan (kekuatan dan kelemahan)\nMengidentifikasi kecenderungan dan mengevaluasi efisiensi operasional\nMemahami sifat dasar dan karakter operasional perusahaan\n\n\n\n2.2 Karakteristik dan Prinsip Analisis Fundamental\nAnalisis fundamental menggunakan data-data fundamental dan faktor-faktor eksternal yang berhubungan dengan perusahaan. Data fundamental meliputi data keuangan, data pangsa pasar, siklus bisnis, dan sejenisnya.\n\n\n2.3 Rasio-Rasio Keuangan Penting\nDalam analisis fundamental, beberapa rasio keuangan yang sering digunakan:\n\n\n\n\n\n\n\nRasio\nFungsi\n\n\n\n\nEPS (Earnings Per Share)\nMengukur laba bersih per lembar saham\n\n\nPER (Price Earnings Ratio)\nPerbandingan harga pasar saham terhadap laba per saham\n\n\nPBV (Price to Book Value)\nPerbandingan harga pasar terhadap nilai buku\n\n\nROE (Return on Equity)\nMengukur kemampuan perusahaan menghasilkan laba dari ekuitas\n\n\nDER (Debt to Equity Ratio)\nMengukur proporsi utang terhadap ekuitas\n\n\n\n\n\n2.4 Pendekatan dalam Analisis Fundamental\n\nPendekatan Top-Down — dimulai dari analisis ekonomi makro → analisis industri → analisis perusahaan\nPendekatan Bottom-Up — dimulai dari analisis perusahaan → industri → makro"
+  },
+  {
+    "objectID": "pertemuan/02-analisis-makro-fundamental.html#analisis-teknikal",
+    "href": "pertemuan/02-analisis-makro-fundamental.html#analisis-teknikal",
+    "title": "Analisis Makroekonomi, Fundamental, dan Teknikal",
+    "section": "3 Analisis Teknikal",
+    "text": "3 Analisis Teknikal\n\n3.1 Pengertian dan Konsep Analisis Teknikal\nAnalisis teknikal merupakan suatu teknik analisis yang menggunakan data atau catatan mengenai pasar itu sendiri untuk berusaha mengakses permintaan dan penawaran suatu saham tertentu atau pasar secara keseluruhan.\nPendekatan analisis teknikal didasarkan pada data perubahan harga saham di masa lalu sebagai upaya untuk memperkirakan harga saham di masa mendatang.\n\n\n\n\n\n\nCatatanPerbedaan Fundamental vs Teknikal\n\n\n\n\nAnalisis Fundamental → menganalisis apa yang seharusnya terjadi (nilai intrinsik)\nAnalisis Teknikal → menganalisis apa yang sedang terjadi (pola harga dan volume)\n\n\n\n\n\n3.2 Fungsi Analisis Teknikal\n\nMengidentifikasi tren harga pasar (trend identification)\nMenentukan waktu yang tepat untuk membeli/menjual (timing)\nMengukur kekuatan pergerakan harga (momentum)\n\n\n\n3.3 Indikator Teknis\nBeberapa indikator teknis yang umum digunakan:\n\nMoving Average (MA) — rata-rata bergerak harga dalam periode tertentu\nRelative Strength Index (RSI) — mengukur kecepatan dan perubahan pergerakan harga\nMoving Average Convergence Divergence (MACD) — menunjukkan hubungan antara dua moving average\nBollinger Bands — mengukur volatilitas harga\nVolume — jumlah saham yang diperdagangkan\n\n\n\n3.4 Tipe Analisis Teknikal\n\nChart Analysis — analisis berdasarkan grafik harga (line chart, bar chart, candlestick)\nTechnical Indicator Analysis — analisis menggunakan indikator-indikator teknis\nPattern Recognition — pengenalan pola-pola pergerakan harga\n\n\n\n3.5 Hal-Hal Penting dalam Analisis Teknikal\n\nSupport — level harga di mana permintaan cukup kuat untuk menghentikan penurunan harga\nResistance — level harga di mana penawaran cukup kuat untuk menghentikan kenaikan harga\nTrend — arah pergerakan harga (uptrend, downtrend, sideways)\nVolume — konfirmasi kekuatan pergerakan harga\n\n\n\n3.6 Istilah-Istilah dalam Analisis Teknikal\n\n\n\nIstilah\nPenjelasan\n\n\n\n\nBullish\nKondisi pasar yang cenderung naik\n\n\nBearish\nKondisi pasar yang cenderung turun\n\n\nOverbought\nHarga sudah terlalu tinggi dan berpotensi turun\n\n\nOversold\nHarga sudah terlalu rendah dan berpotensi naik\n\n\nBreakout\nHarga menembus level support atau resistance\n\n\nReversal\nPembalikan arah tren\n\n\nConsolidation\nPergerakan harga dalam range yang sempit"
+  },
+  {
+    "objectID": "latihan/latihan-uts.html",
+    "href": "latihan/latihan-uts.html",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "",
+    "text": "Halaman ini berisi kompilasi latihan soal dari Pertemuan 1–7 untuk persiapan Ujian Tengah Semester (UTS). Materi UTS mencakup:"
+  },
+  {
+    "objectID": "latihan/latihan-uts.html#pertemuan-1-gambaran-umum-investasi",
+    "href": "latihan/latihan-uts.html#pertemuan-1-gambaran-umum-investasi",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "1 Pertemuan 1 — Gambaran Umum Investasi",
+    "text": "1 Pertemuan 1 — Gambaran Umum Investasi\nSoal 1.1 Jelaskan perbedaan antara real asset dan financial asset sebagai sarana investasi. Berikan masing-masing tiga contoh.\nSoal 1.2 Jelaskan perbedaan antara bentuk investasi aktif (active investment style) dan investasi pasif (passive investment style). Kapan masing-masing pendekatan sebaiknya digunakan?\nSoal 1.3 Sebutkan dan jelaskan tiga tipe investor berdasarkan sikapnya terhadap risiko (risk seeker, risk averter, risk indifference). Berikan contoh profil investor untuk masing-masing tipe.\nSoal 1.4 Jelaskan lima langkah dalam proses investasi menurut materi yang telah dipelajari. Untuk setiap langkah, berikan contoh kegiatan yang dilakukan.\nSoal 1.5 Seorang investor membeli saham di harga Rp 5.000 dan menjualnya setahun kemudian di Rp 5.800. Selama itu ia menerima dividen Rp 200. Hitung Holding Period Return (HPR).\nSoal 1.6 Jelaskan perbedaan antara pasar reguler, pasar negosiasi, dan pasar tunai dalam pasar sekunder. Sebutkan ciri-ciri utama masing-masing.\nSoal 1.7 Apa yang dimaksud dengan Initial Public Offering (IPO)? Jelaskan mekanisme penawaran publik perdana dan peran underwriter di dalamnya."
+  },
+  {
+    "objectID": "latihan/latihan-uts.html#pertemuan-2-analisis-makro-fundamental-teknikal",
+    "href": "latihan/latihan-uts.html#pertemuan-2-analisis-makro-fundamental-teknikal",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "2 Pertemuan 2 — Analisis Makro, Fundamental & Teknikal",
+    "text": "2 Pertemuan 2 — Analisis Makro, Fundamental & Teknikal\nSoal 2.1 Sebutkan dan jelaskan minimal lima faktor makroekonomi yang dapat mempengaruhi kinerja saham maupun kinerja perusahaan.\nSoal 2.2 Jelaskan perbedaan antara pendekatan top-down dan bottom-up dalam analisis fundamental.\nSoal 2.3 Perusahaan XYZ memiliki data: Laba bersih Rp 500 miliar, jumlah saham beredar 1 miliar lembar, harga pasar saham Rp 2.500, total ekuitas Rp 2 triliun. Hitung: (a) EPS, (b) PER, (c) PBV, dan (d) ROE.\nSoal 2.4 Jelaskan apa yang dimaksud dengan support dan resistance dalam analisis teknikal. Mengapa level-level ini penting bagi investor?\nSoal 2.5 Bandingkan analisis fundamental dan analisis teknikal berdasarkan: (a) data yang digunakan, (b) tujuan analisis, (c) horison waktu, dan (d) asumsi dasar.\nSoal 2.6 Jelaskan istilah-istilah berikut dalam analisis teknikal: bullish, bearish, overbought, oversold, breakout, dan reversal."
+  },
+  {
+    "objectID": "latihan/latihan-uts.html#pertemuan-3-teori-portofolio-markowitz",
+    "href": "latihan/latihan-uts.html#pertemuan-3-teori-portofolio-markowitz",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "3 Pertemuan 3 — Teori Portofolio Markowitz",
+    "text": "3 Pertemuan 3 — Teori Portofolio Markowitz\nSoal 3.1 Dua aset: Saham X (\\(E(R) = 14\\%\\), \\(\\sigma = 25\\%\\)) dan Obligasi Y (\\(E(R) = 7\\%\\), \\(\\sigma = 10\\%\\)). Korelasi \\(\\rho = 0{,}20\\). (a) Hitung \\(E(R_p)\\) dan \\(\\sigma_p\\) untuk portofolio 60% X dan 40% Y. (b) Apakah diversifikasi mengurangi risiko dibandingkan aset individual? Tunjukkan secara kuantitatif.\nSoal 3.2 Jelaskan apa yang dimaksud dengan portofolio efisien dan portofolio optimal. Apa perbedaan antara keduanya?\nSoal 3.3 Jelaskan apa yang terjadi pada efficient frontier ketika korelasi antar aset berubah dari \\(\\rho = +1\\) ke \\(\\rho = -1\\).\nSoal 3.4 Return bulanan 6 bulan terakhir untuk dua saham:\n\n\n\nBulan\nSaham A\nSaham B\n\n\n\n\n1\n3%\n5%\n\n\n2\n−2%\n−1%\n\n\n3\n5%\n4%\n\n\n4\n1%\n2%\n\n\n5\n−3%\n0%\n\n\n6\n4%\n2%\n\n\n\nHitung: (a) Rata-rata return, (b) Standar deviasi, (c) Kovarians, (d) Korelasi antara A dan B.\nSoal 3.5 Jelaskan mengapa diversifikasi dapat mengurangi risiko portofolio. Jenis risiko apa yang dapat dihilangkan melalui diversifikasi dan jenis risiko apa yang tidak?"
+  },
+  {
+    "objectID": "latihan/latihan-uts.html#pertemuan-4-capm",
+    "href": "latihan/latihan-uts.html#pertemuan-4-capm",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "4 Pertemuan 4 — CAPM",
+    "text": "4 Pertemuan 4 — CAPM\nSoal 4.1 \\(R_f = 5\\%\\), \\(E(R_m) = 13\\%\\), \\(\\sigma_m = 16\\%\\). (a) Tulis persamaan CML. (b) Hitung expected return dan risiko portofolio yang mengalokasikan 70% di portofolio pasar dan 30% di aset bebas risiko.\nSoal 4.2 Empat saham dengan data berikut:\n\n\n\nSaham\n\\(\\beta\\)\nExpected Return\n\n\n\n\nP\n0,80\n11%\n\n\nQ\n1,20\n14%\n\n\nR\n1,50\n18%\n\n\nS\n0,60\n8%\n\n\n\n\\(R_f = 4\\%\\), \\(E(R_m) = 12\\%\\). (a) Hitung required return (SML) untuk setiap saham. (b) Tentukan alpha masing-masing. (c) Saham mana yang undervalued dan overvalued?\nSoal 4.3 Jelaskan perbedaan antara CML dan SML. Kapan masing-masing digunakan?\nSoal 4.4 Sebutkan dan jelaskan minimal empat asumsi yang mendasari CAPM. Apa implikasi jika asumsi-asumsi tersebut dilonggarkan?\nSoal 4.5 Jelaskan apa yang dimaksud dengan beta (\\(\\beta\\)) sekuritas. Apa interpretasi dari beta = 1, beta &gt; 1, dan beta &lt; 1?"
+  },
+  {
+    "objectID": "latihan/latihan-uts.html#pertemuan-5-pasar-modal-yang-efisien",
+    "href": "latihan/latihan-uts.html#pertemuan-5-pasar-modal-yang-efisien",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "5 Pertemuan 5 — Pasar Modal yang Efisien",
+    "text": "5 Pertemuan 5 — Pasar Modal yang Efisien\nSoal 5.1 Jelaskan tiga bentuk efisiensi pasar (lemah, semi-kuat, kuat) beserta implikasinya terhadap: (a) analisis teknikal, (b) analisis fundamental, (c) insider trading.\nSoal 5.2 Jelaskan perbedaan antara pasar perdana (primer) dan pasar sekunder. Sebutkan ciri-ciri utama masing-masing.\nSoal 5.3 Apa yang dimaksud dengan oversubscribed dan undersubscribed dalam konteks IPO? Apa konsekuensi dari masing-masing situasi?\nSoal 5.4 Sebutkan dan jelaskan beberapa anomali pasar yang menantang hipotesis pasar efisien (January effect, size effect, dll.).\nSoal 5.5 Jelaskan peran lembaga-lembaga berikut dalam pasar modal Indonesia: OJK, BEI, KPEI, dan KSEI."
+  },
+  {
+    "objectID": "latihan/latihan-uts.html#pertemuan-6-penilaian-saham-biasa",
+    "href": "latihan/latihan-uts.html#pertemuan-6-penilaian-saham-biasa",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "6 Pertemuan 6 — Penilaian Saham Biasa",
+    "text": "6 Pertemuan 6 — Penilaian Saham Biasa\nSoal 6.1 Jelaskan perbedaan antara nilai buku, nilai pasar, dan nilai intrinsik saham. Bagaimana nilai intrinsik digunakan dalam pengambilan keputusan investasi?\nSoal 6.2 Perusahaan ABC membayar dividen tetap Rp 500 per saham per tahun. Tingkat pengembalian yang disyaratkan 10%. Hitung harga wajar saham menggunakan zero growth model.\nSoal 6.3 PT Dividen Jaya: \\(D_0 = \\text{Rp 1.000}\\), pertumbuhan dividen konstan 5% per tahun, tingkat pengembalian disyaratkan 12%. (a) Hitung nilai intrinsik saham menggunakan Gordon Growth Model. (b) Jika harga pasar Rp 14.000, apakah layak dibeli?\nSoal 6.4 PT Startup Indo: \\(D_0 = \\text{Rp 200}\\). Pertumbuhan 25% selama 3 tahun, kemudian 6% selamanya. \\(k = 15\\%\\). Hitung nilai intrinsik menggunakan two-stage DDM.\nSoal 6.5 Saham preferen membayar dividen Rp 800 per tahun. Tingkat pengembalian disyaratkan 8%. Hitung harga wajar saham preferen."
+  },
+  {
+    "objectID": "latihan/latihan-uts.html#pertemuan-7-penilaian-obligasi",
+    "href": "latihan/latihan-uts.html#pertemuan-7-penilaian-obligasi",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "7 Pertemuan 7 — Penilaian Obligasi",
+    "text": "7 Pertemuan 7 — Penilaian Obligasi\nSoal 7.1 Obligasi dengan nilai nominal Rp 1.000.000, kupon 10% per tahun, jatuh tempo 5 tahun, required yield 12%. Hitung nilai obligasi.\nSoal 7.2 Jelaskan hubungan terbalik antara yield dan harga obligasi. Mengapa hubungan ini terjadi?\nSoal 7.3 Obligasi dijual pada harga Rp 950.000 dengan nilai nominal Rp 1.000.000 dan kupon 8% per tahun. Hitung: (a) nominal yield, (b) current yield, dan (c) estimasi YTM (jatuh tempo 10 tahun).\nSoal 7.4 Jelaskan hubungan antara harga obligasi dan: (a) jatuh tempo, (b) tingkat kupon. Obligasi mana yang lebih sensitif terhadap perubahan suku bunga — obligasi jangka panjang atau jangka pendek? Obligasi kupon tinggi atau kupon rendah?\nSoal 7.5 Apa yang dimaksud dengan obligasi yang dijual pada par, premium, dan discount? Jelaskan hubungan antara nominal yield, current yield, dan YTM untuk masing-masing kondisi."
+  },
+  {
+    "objectID": "latihan/latihan-uts.html#tips-persiapan-uts",
+    "href": "latihan/latihan-uts.html#tips-persiapan-uts",
+    "title": "Latihan Soal — Persiapan UTS",
+    "section": "8 Tips Persiapan UTS",
+    "text": "8 Tips Persiapan UTS\n\n\n\n\n\n\nTipStrategi Belajar\n\n\n\n\nKuasai formula kunci: HPR, expected return portofolio, variance portofolio (2 aset), CAPM/SML, beta, CML, Gordon Growth Model, penilaian obligasi, dan yield.\nLatih perhitungan: UTS kemungkinan berisi soal hitungan — pastikan bisa menghitung secara manual.\nPahami konsep: Pertanyaan teori biasanya meminta penjelasan mengapa bukan hanya apa.\nPerhatikan hubungan antar topik: CAPM (Pertemuan 4) dibangun di atas teori Markowitz (Pertemuan 3), dan pasar modal efisien (Pertemuan 5) berkaitan dengan keputusan investasi."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Manajemen Investasi dan Portofolio",
+    "section": "",
+    "text": "Mata kuliah Manajemen Investasi dan Portofolio membahas teori dan praktik pengelolaan investasi secara menyeluruh — mulai dari gambaran umum investasi, analisis makroekonomi, teori portofolio Markowitz, CAPM, hingga evaluasi kinerja portofolio dan instrumen derivatif.\nReferensi Utama: Adnyana, I M. (2020). Manajemen Investasi dan Portofolio. LPU-UNAS."
+  },
+  {
+    "objectID": "index.html#selamat-datang",
+    "href": "index.html#selamat-datang",
+    "title": "Manajemen Investasi dan Portofolio",
+    "section": "",
+    "text": "Mata kuliah Manajemen Investasi dan Portofolio membahas teori dan praktik pengelolaan investasi secara menyeluruh — mulai dari gambaran umum investasi, analisis makroekonomi, teori portofolio Markowitz, CAPM, hingga evaluasi kinerja portofolio dan instrumen derivatif.\nReferensi Utama: Adnyana, I M. (2020). Manajemen Investasi dan Portofolio. LPU-UNAS."
+  },
+  {
+    "objectID": "index.html#deskripsi-mata-kuliah",
+    "href": "index.html#deskripsi-mata-kuliah",
+    "title": "Manajemen Investasi dan Portofolio",
+    "section": "Deskripsi Mata Kuliah",
+    "text": "Deskripsi Mata Kuliah\nMata kuliah ini dirancang untuk memberikan pemahaman komprehensif tentang manajemen investasi dan portofolio. Mahasiswa akan mempelajari proses keputusan investasi, analisis fundamental dan teknikal, pembentukan portofolio yang efisien dan optimal, serta evaluasi kinerja portofolio.\nPembahasan dimulai dari gambaran umum investasi, berlanjut ke analisis makroekonomi dan fundamental, teori portofolio Markowitz, CAPM, pasar modal yang efisien, penilaian saham dan obligasi, risiko dan return, model tunggal dan multifaktor, teori arbitrase, evaluasi kinerja portofolio, hingga waran dan sekuritas konvertibel.\nSeluruh materi disajikan dengan pendekatan teori + perhitungan, di mana setiap konsep dijelaskan secara naratif dan setiap formula disertai contoh perhitungan."
+  },
+  {
+    "objectID": "index.html#capaian-pembelajaran-lulusan-cpl",
+    "href": "index.html#capaian-pembelajaran-lulusan-cpl",
+    "title": "Manajemen Investasi dan Portofolio",
+    "section": "Capaian Pembelajaran Lulusan (CPL)",
+    "text": "Capaian Pembelajaran Lulusan (CPL)\nSetelah menyelesaikan mata kuliah ini, mahasiswa diharapkan mampu:\n\nMemahami gambaran umum investasi, lingkungan investasi, dan proses investasi.\nMenganalisis kondisi makroekonomi serta menerapkan analisis fundamental dan teknikal.\nMenerapkan teori portofolio Markowitz untuk membentuk portofolio yang efisien dan optimal.\nMenganalisis hubungan risiko dan return menggunakan CAPM, model tunggal, dan model multifaktor.\nMenghitung nilai intrinsik saham biasa dan obligasi menggunakan berbagai model penilaian.\nMengevaluasi kinerja portofolio menggunakan Indeks Sharpe, Treynor, dan Jensen.\nMemahami konsep waran, sekuritas konvertibel, dan teori arbitrase."
+  },
+  {
+    "objectID": "index.html#jadwal-pertemuan",
+    "href": "index.html#jadwal-pertemuan",
+    "title": "Manajemen Investasi dan Portofolio",
+    "section": "Jadwal Pertemuan",
+    "text": "Jadwal Pertemuan\n\n\n\n\nPertemuan\nTopik\nReferensi\n\n\n\n\n1\nGambaran Umum Investasi\nAdnyana, BAB I\n\n\n2\nAnalisis Makroekonomi, Fundamental & Teknikal\nAdnyana, BAB II\n\n\n3\nTeori Portofolio dengan Pendekatan Markowitz\nAdnyana, BAB III\n\n\n4\nCapital Asset Pricing Model (CAPM)\nAdnyana, BAB IV\n\n\n5\nPasar Modal yang Efisien\nAdnyana, BAB V\n\n\n6\nPenilaian Saham Biasa\nAdnyana, BAB VI\n\n\n7\nPenilaian Obligasi\nAdnyana, BAB VII\n\n\n8\nUjian Tengah Semester (UTS)\nMateri Pertemuan 1–7\n\n\n9\nRisiko dan Return\nAdnyana, BAB VIII\n\n\n10\nModel Tunggal (Single Model)\nAdnyana, BAB IX\n\n\n11\nModel Multifaktor\nAdnyana, BAB X\n\n\n12\nTeori Pembentukan Harga Arbitrase (APT)\nAdnyana, BAB XI\n\n\n13\nEvaluasi Kinerja Portofolio\nAdnyana, BAB XII\n\n\n14\nWaran dan Sekuritas Konvertibel\nAdnyana, BAB XIII\n\n\n15\nMinggu Tenang\n—\n\n\n16\nUjian Akhir Semester (UAS)\nMateri Pertemuan 9–14"
+  },
+  {
+    "objectID": "index.html#sistem-penilaian",
+    "href": "index.html#sistem-penilaian",
+    "title": "Manajemen Investasi dan Portofolio",
+    "section": "Sistem Penilaian",
+    "text": "Sistem Penilaian\n\n\n\nKomponen\nBobot\n\n\n\n\nUjian Tengah Semester (UTS)\n30%\n\n\nTugas & Partisipasi\n25%\n\n\nUjian Akhir Semester (UAS)\n45%\n\n\nTotal\n100%\n\n\n\n\nKetentuan Tambahan\n\nUTS mencakup materi Pertemuan 1–7 (gambaran umum, analisis makro/fundamental/teknikal, teori portofolio Markowitz, CAPM, pasar modal efisien, penilaian saham, penilaian obligasi).\nUAS mencakup materi Pertemuan 9–14 (risiko & return, model tunggal, multifaktor, APT, evaluasi kinerja, waran).\nTugas terdiri dari latihan perhitungan dan studi kasus yang dikumpulkan secara berkala.\nKehadiran minimal 75% dari total pertemuan merupakan syarat mengikuti UAS."
+  },
+  {
+    "objectID": "index.html#prasyarat",
+    "href": "index.html#prasyarat",
+    "title": "Manajemen Investasi dan Portofolio",
+    "section": "Prasyarat",
+    "text": "Prasyarat\nMahasiswa disarankan telah menempuh mata kuliah:\n\nPengantar Manajemen Keuangan\nStatistika Bisnis\nMatematika Ekonomi"
+  },
+  {
+    "objectID": "index.html#navigasi-materi",
+    "href": "index.html#navigasi-materi",
+    "title": "Manajemen Investasi dan Portofolio",
+    "section": "Navigasi Materi",
+    "text": "Navigasi Materi\nGunakan menu Materi di navbar atas untuk mengakses materi setiap pertemuan. Menu Latihan menyediakan kompilasi soal latihan untuk persiapan UTS dan UAS. Halaman Referensi memuat daftar pustaka lengkap yang digunakan."
+  },
+  {
+    "objectID": "latihan/latihan-uas.html",
+    "href": "latihan/latihan-uas.html",
+    "title": "Latihan Soal — Persiapan UAS",
+    "section": "",
+    "text": "Halaman ini berisi kompilasi latihan soal dari Pertemuan 9–14 untuk persiapan Ujian Akhir Semester (UAS). Materi UAS mencakup:"
+  },
+  {
+    "objectID": "latihan/latihan-uas.html#pertemuan-9-risiko-dan-return",
+    "href": "latihan/latihan-uas.html#pertemuan-9-risiko-dan-return",
+    "title": "Latihan Soal — Persiapan UAS",
+    "section": "1 Pertemuan 9 — Risiko dan Return",
+    "text": "1 Pertemuan 9 — Risiko dan Return\nSoal 9.1 Jelaskan perbedaan antara risiko sistematis dan risiko tidak sistematis. Berikan masing-masing tiga contoh faktor yang memengaruhinya.\nSoal 9.2 Return saham selama 5 bulan terakhir: 8%, −3%, 12%, 5%, −2%. Hitung: (a) rata-rata return, (b) varians, (c) standar deviasi.\nSoal 9.3 Suatu saham memiliki \\(\\beta = 1{,}3\\). \\(R_f = 5\\%\\), \\(E(R_m) = 14\\%\\). (a) Hitung expected return saham menggunakan CAPM. (b) Jika return aktual saham 16%, apakah saham tersebut undervalued atau overvalued? Jelaskan.\nSoal 9.4 Portofolio terdiri dari 3 aset:\n\n\n\nAset\nBobot\n\\(\\beta\\)\n\n\n\n\nA\n40%\n0,80\n\n\nB\n35%\n1,20\n\n\nC\n25%\n1,50\n\n\n\nHitung beta portofolio. Jika \\(R_f = 4\\%\\) dan \\(E(R_m) = 12\\%\\), berapa expected return portofolio?\nSoal 9.5 Jelaskan perbedaan antara CML (Capital Market Line) dan SML (Security Market Line). Kapan masing-masing digunakan? Apa ukuran risiko yang dipakai pada masing-masing?\nSoal 9.6 Return suatu saham berdistribusi normal dengan \\(E(R) = 15\\%\\) dan \\(\\sigma = 20\\%\\). Berapa probabilitas return: (a) negatif, (b) di atas 35%, (c) antara −5% dan 35%?"
+  },
+  {
+    "objectID": "latihan/latihan-uas.html#pertemuan-10-model-tunggal-single-model",
+    "href": "latihan/latihan-uas.html#pertemuan-10-model-tunggal-single-model",
+    "title": "Latihan Soal — Persiapan UAS",
+    "section": "2 Pertemuan 10 — Model Tunggal (Single Model)",
+    "text": "2 Pertemuan 10 — Model Tunggal (Single Model)\nSoal 10.1 Jelaskan perbedaan antara single market model dan single factor model. Apa kegunaan masing-masing?\nSoal 10.2 Hasil regresi return saham terhadap return pasar: \\(R_i = 2\\% + 1{,}2 R_m + \\epsilon_i\\) dengan \\(\\sigma_m = 18\\%\\), \\(\\sigma_\\epsilon = 10\\%\\). (a) Hitung total variance saham. (b) Hitung systematic risk dan unsystematic risk. (c) Berapa proporsi risiko yang dijelaskan oleh pasar (\\(R^2\\))?\nSoal 10.3 Dua saham dalam single factor model:\n\n\n\nSaham\n\\(\\alpha\\)\n\\(\\beta\\)\n\\(\\sigma_\\epsilon\\)\n\n\n\n\nX\n1,5%\n0,9\n12%\n\n\nY\n2,0%\n1,3\n15%\n\n\n\n\\(\\sigma_m = 16\\%\\). Portofolio 50% X dan 50% Y. (a) Hitung expected return portofolio jika \\(E(R_m) = 10\\%\\). (b) Hitung variance portofolio. (c) Apakah diversifikasi mengurangi risiko? Tunjukkan secara kuantitatif.\nSoal 10.4 Jelaskan bagaimana model tunggal dapat digunakan untuk membuat keputusan investasi. Apa kelebihan dan keterbatasan model ini dibandingkan model Markowitz?"
+  },
+  {
+    "objectID": "latihan/latihan-uas.html#pertemuan-11-model-multifaktor",
+    "href": "latihan/latihan-uas.html#pertemuan-11-model-multifaktor",
+    "title": "Latihan Soal — Persiapan UAS",
+    "section": "3 Pertemuan 11 — Model Multifaktor",
+    "text": "3 Pertemuan 11 — Model Multifaktor\nSoal 11.1 Jelaskan perbedaan antara model satu faktor dan model multifaktor. Mengapa model multifaktor dianggap lebih realistis?\nSoal 11.2 Model dua faktor: \\(E(R_i) = R_f + \\beta_{i1} \\lambda_1 + \\beta_{i2} \\lambda_2\\). Suatu saham memiliki \\(\\beta_1 = 1{,}2\\) (faktor pertumbuhan GDP) dan \\(\\beta_2 = 0{,}8\\) (faktor inflasi). Premium faktor: \\(\\lambda_1 = 6\\%\\), \\(\\lambda_2 = 3\\%\\). \\(R_f = 4\\%\\). Hitung expected return saham.\nSoal 11.3 Model Fama-French tiga faktor: \\(E(R_i) - R_f = \\beta_m \\cdot MRP + \\beta_s \\cdot SMB + \\beta_v \\cdot HML\\). Saham dengan \\(\\beta_m = 1{,}1\\), \\(\\beta_s = 0{,}6\\), \\(\\beta_v = 0{,}4\\). Premium: \\(MRP = 7\\%\\), \\(SMB = 3{,}5\\%\\), \\(HML = 4\\%\\). \\(R_f = 5\\%\\). (a) Hitung expected return. (b) Jika menggunakan CAPM saja dengan \\(\\beta = 1{,}1\\) dan \\(E(R_m) = 12\\%\\), berapa expected return? (c) Bandingkan hasil (a) dan (b).\nSoal 11.4 Jelaskan faktor-faktor makroekonomi yang biasa digunakan dalam model multifaktor (model Chen-Roll-Ross). Untuk setiap faktor, jelaskan mengapa faktor tersebut relevan terhadap return saham.\nSoal 11.5 Apa yang dimaksud dengan Security Characteristic Line (SCL)? Bagaimana SCL diestimasi dan informasi apa yang diperoleh dari SCL?"
+  },
+  {
+    "objectID": "latihan/latihan-uas.html#pertemuan-12-teori-pembentukan-harga-arbitrase-apt",
+    "href": "latihan/latihan-uas.html#pertemuan-12-teori-pembentukan-harga-arbitrase-apt",
+    "title": "Latihan Soal — Persiapan UAS",
+    "section": "4 Pertemuan 12 — Teori Pembentukan Harga Arbitrase (APT)",
+    "text": "4 Pertemuan 12 — Teori Pembentukan Harga Arbitrase (APT)\nSoal 12.1 Jelaskan konsep dasar APT. Apa perbedaan utama antara APT dan CAPM dalam hal: (a) jumlah faktor, (b) asumsi, (c) identifikasi faktor?\nSoal 12.2 Dua portofolio well-diversified:\n\n\n\nPortofolio\n\\(b_1\\)\n\\(b_2\\)\n\\(E(R)\\)\n\n\n\n\nA\n1,0\n0,5\n13%\n\n\nB\n0,5\n1,0\n12%\n\n\n\n\\(R_f = 5\\%\\). (a) Hitung risk premium (\\(\\lambda\\)) untuk masing-masing faktor menggunakan APT. (b) Berapa expected return portofolio C dengan \\(b_1 = 0{,}8\\) dan \\(b_2 = 0{,}7\\)?\nSoal 12.3 Jelaskan apa yang dimaksud dengan arbitrage portfolio. Sebutkan tiga syarat yang harus dipenuhi oleh portofolio arbitrase.\nSoal 12.4 Suatu saham memiliki expected return 15% menurut model APT. Return aktual saham tersebut 18%. (a) Apakah terdapat peluang arbitrase? Jelaskan. (b) Bagaimana investor dapat memanfaatkan situasi ini? (c) Apa yang akan terjadi pada harga saham setelah arbitrase dilakukan?\nSoal 12.5 Model satu faktor APT: Portofolio A (\\(b = 1{,}5\\), \\(E(R) = 16\\%\\)), Portofolio B (\\(b = 0{,}5\\), \\(E(R) = 8\\%\\)), Portofolio C (\\(b = 1{,}0\\), \\(E(R) = 14\\%\\)). \\(R_f = 4\\%\\). (a) Tentukan apakah salah satu portofolio mispriced. (b) Konstruksi portofolio arbitrase untuk memanfaatkan mispricing."
+  },
+  {
+    "objectID": "latihan/latihan-uas.html#pertemuan-13-evaluasi-kinerja-portofolio",
+    "href": "latihan/latihan-uas.html#pertemuan-13-evaluasi-kinerja-portofolio",
+    "title": "Latihan Soal — Persiapan UAS",
+    "section": "5 Pertemuan 13 — Evaluasi Kinerja Portofolio",
+    "text": "5 Pertemuan 13 — Evaluasi Kinerja Portofolio\nSoal 13.1 Portofolio manajer A dan B:\n\n\n\nManajer\nReturn\n\\(\\beta\\)\n\\(\\sigma\\)\n\n\n\n\nA\n18%\n1,20\n22%\n\n\nB\n14%\n0,80\n15%\n\n\n\n\\(R_f = 5\\%\\), \\(R_m = 12\\%\\), \\(\\sigma_m = 16\\%\\). Hitung: (a) Indeks Sharpe, (b) Indeks Treynor, (c) Jensen’s Alpha. (d) Berdasarkan ketiga ukuran, manajer mana yang lebih baik? Apakah hasilnya konsisten?\nSoal 13.2 Investor membeli reksa dana di NAV Rp 1.000 pada awal tahun. Pada akhir tahun 1 NAV = Rp 1.200, akhir tahun 2 NAV = Rp 1.050, akhir tahun 3 NAV = Rp 1.400. (a) Hitung HPR masing-masing tahun. (b) Hitung Time-Weighted Return (TWR). (c) Jika investor menambah investasi Rp 10 juta di awal tahun 2, hitung Money-Weighted Return (MWR).\nSoal 13.3 Jelaskan perbedaan antara Indeks Sharpe dan Indeks Treynor. Kapan keduanya memberikan ranking yang berbeda?\nSoal 13.4 Portofolio memiliki Jensen’s Alpha positif sebesar 2%. Apakah dapat disimpulkan bahwa manajer memiliki kemampuan stock picking yang superior? Jelaskan faktor-faktor lain yang perlu dipertimbangkan.\nSoal 13.5 Dua reksa dana: Fund X (return 16%, \\(\\sigma = 24\\%\\)) dan Fund Y (return 13%, \\(\\sigma = 12\\%\\)). \\(R_f = 5\\%\\), \\(\\sigma_m = 16\\%\\), \\(R_m = 11\\%\\). (a) Hitung Indeks Sharpe masing-masing. (b) Reksa dana mana yang lebih baik untuk menjadi satu-satunya investasi investor? (c) Reksa dana mana yang lebih baik sebagai tambahan pada portofolio yang sudah ada?"
+  },
+  {
+    "objectID": "latihan/latihan-uas.html#pertemuan-14-waran-dan-sekuritas-konvertibel",
+    "href": "latihan/latihan-uas.html#pertemuan-14-waran-dan-sekuritas-konvertibel",
+    "title": "Latihan Soal — Persiapan UAS",
+    "section": "6 Pertemuan 14 — Waran dan Sekuritas Konvertibel",
+    "text": "6 Pertemuan 14 — Waran dan Sekuritas Konvertibel\nSoal 14.1 Jelaskan apa yang dimaksud dengan waran (warrant). Sebutkan karakteristik utama waran dan perbedaannya dengan opsi saham.\nSoal 14.2 Waran memberikan hak membeli saham pada harga Rp 3.000. Harga pasar saham saat ini Rp 4.200. (a) Hitung nilai intrinsik waran. (b) Jika waran dijual Rp 1.500 di pasar, berapa time premium-nya? (c) Mengapa waran bisa dijual di atas nilai intrinsiknya?\nSoal 14.3 Obligasi konvertibel dengan nilai nominal Rp 1.000.000 dapat dikonversi menjadi 200 lembar saham. (a) Hitung rasio konversi dan harga konversi. (b) Jika harga saham saat ini Rp 4.500, berapa conversion value? (c) Apakah konversi menguntungkan? Jelaskan.\nSoal 14.4 Jelaskan keuntungan dan kerugian sekuritas konvertibel bagi: (a) penerbit (emiten), dan (b) investor.\nSoal 14.5 Covered warrant pada saham BBCA: exercise price Rp 8.000, rasio 5:1, harga covered warrant Rp 350. Harga saham BBCA saat ini Rp 9.500. (a) Hitung break-even price. (b) Jika harga BBCA naik ke Rp 11.000 saat jatuh tempo, berapa profit per covered warrant? (c) Hitung return investasi.\nSoal 14.6 Bandingkan waran, sekuritas konvertibel, dan covered warrant berdasarkan: (a) penerbit, (b) efek dilusi, (c) jangka waktu, (d) underlying asset."
+  },
+  {
+    "objectID": "latihan/latihan-uas.html#tips-persiapan-uas",
+    "href": "latihan/latihan-uas.html#tips-persiapan-uas",
+    "title": "Latihan Soal — Persiapan UAS",
+    "section": "7 Tips Persiapan UAS",
+    "text": "7 Tips Persiapan UAS\n\n\n\n\n\n\nTipStrategi Belajar\n\n\n\n\nFormula kunci UAS: Variance decomposition (systematic + unsystematic), \\(R^2\\), model multifaktor, APT, Indeks Sharpe, Treynor, Jensen’s Alpha, TWR, MWR, nilai intrinsik waran, rasio/harga konversi.\nPahami hubungan antar konsep: Model Tunggal (Pert. 10) → Model Multifaktor (Pert. 11) → APT (Pert. 12) adalah pengembangan berturut-turut. Evaluasi Kinerja (Pert. 13) menggunakan konsep dari CAPM dan beta.\nLatih perhitungan: Variance decomposition, APT pricing, Sharpe/Treynor/Jensen, dan penilaian waran/konvertibel.\nReview juga materi UTS — UAS bersifat komprehensif.\nPerhatikan asumsi model: Setiap model memiliki asumsi — pertanyaan konseptual sering menguji pemahaman tentang kapan model berlaku dan kapan tidak."
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html",
+    "href": "pertemuan/01-gambaran-umum.html",
+    "title": "Gambaran Umum Investasi",
+    "section": "",
+    "text": "Investasi adalah menempatkan dana dengan harapan memperoleh tambahan uang atau keuntungan. Investasi pada hakikatnya merupakan penempatan sejumlah dana pada saat ini dengan harapan untuk memperoleh keuntungan di masa mendatang.\n\n\nSecara garis besar, ada dua jenis aset yang dapat digunakan sebagai sarana investasi:\n\nReal asset — investasi yang dilakukan dalam aset-aset yang berwujud nyata, seperti emas, real estate, dan karya seni.\nFinancial asset — investasi yang dilakukan pada sektor-sektor finansial, seperti deposito, saham, obligasi, dan reksa dana.\n\nBerinvestasi di financial asset bisa dilakukan dengan dua cara, yaitu langsung (investor membeli aset-aset keuangan perusahaan) dan tidak langsung (membeli saham dari perusahaan investasi yang mempunyai portofolio aset-aset keuangan dari perusahaan lain).\nDalam pengelolaan portofolio, ada dua pendekatan yang dapat dilakukan:\n\nBentuk investasi aktif (active investment style) — didasarkan pada asumsi bahwa pasar modal melakukan kesalahan dalam penentuan harga (mispriced).\nBentuk investasi pasif (passive investment style) — didasarkan pada asumsi bahwa harga-harga sekuritas di pasar sudah ditentukan secara tepat sesuai dengan nilai intrinsiknya.\n\n\n\n\n\n\n\nPentingRisk and Return Trade-Off\n\n\n\nHal paling mendasar yang harus diketahui oleh seorang investor adalah adanya risiko yang selalu mengikuti return. Semakin besar risiko yang ditanggung, semakin besar pula tingkat return yang diharapkan.\n\n\n\n\n\nProses keputusan investasi merupakan keputusan yang berkesinambungan (on going process) sampai tercapai keputusan investasi yang terbaik. Tahapannya meliputi:\n\nPenentuan Tujuan Berinvestasi — memperhatikan jangka waktu investasi (pendek/panjang) dan target return.\nPenentuan Kebijakan Investasi — mengerti karakter risiko (risk profile) masing-masing investor.\nPemilihan Strategi Portofolio dan Aset — membentuk portofolio yang efisien dan optimal.\nPengukuran dan Evaluasi Kinerja Portofolio — mengukur apakah kinerja sudah sesuai tujuan.\n\n\n\n\nBerdasarkan sikapnya dalam menghadapi risiko, investor diklasifikasikan:\n\n\n\n\n\n\n\nTipe Investor\nKarakteristik\n\n\n\n\nRisk Seeker\nCenderung memilih investasi yang berisiko; berani menanggung risiko dan optimis\n\n\nRisk Averter\nCenderung menghindari risiko; berinvestasi pada aset pendapatan tetap (deposito, obligasi, blue chips)\n\n\nRisk Indifference\nTidak peduli jenis investasi; cenderung ikut-ikutan sesuai gejolak pasar\n\n\n\n\n\n\nKeuntungan:\n\nCapital gain — selisih antara nilai jual yang lebih tinggi daripada nilai beli\nDividen — bagian keuntungan perusahaan yang dibagikan kepada pemegang saham\nKenaikan nilai saham sejalan waktu dan perkembangan kinerja perusahaan\nSaham dapat dijaminkan ke bank sebagai agunan tambahan\n\nKerugian:\n\nCapital loss — selisih antara nilai jual yang lebih rendah daripada nilai beli\nOpportunity loss — selisih suku bunga deposito dikurangi total yang diperoleh dari investasi\nKerugian karena perusahaan dilikuidasi dengan nilai likuidasi lebih rendah dari harga beli"
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html#investasi",
+    "href": "pertemuan/01-gambaran-umum.html#investasi",
+    "title": "Gambaran Umum Investasi",
+    "section": "",
+    "text": "Investasi adalah menempatkan dana dengan harapan memperoleh tambahan uang atau keuntungan. Investasi pada hakikatnya merupakan penempatan sejumlah dana pada saat ini dengan harapan untuk memperoleh keuntungan di masa mendatang.\n\n\nSecara garis besar, ada dua jenis aset yang dapat digunakan sebagai sarana investasi:\n\nReal asset — investasi yang dilakukan dalam aset-aset yang berwujud nyata, seperti emas, real estate, dan karya seni.\nFinancial asset — investasi yang dilakukan pada sektor-sektor finansial, seperti deposito, saham, obligasi, dan reksa dana.\n\nBerinvestasi di financial asset bisa dilakukan dengan dua cara, yaitu langsung (investor membeli aset-aset keuangan perusahaan) dan tidak langsung (membeli saham dari perusahaan investasi yang mempunyai portofolio aset-aset keuangan dari perusahaan lain).\nDalam pengelolaan portofolio, ada dua pendekatan yang dapat dilakukan:\n\nBentuk investasi aktif (active investment style) — didasarkan pada asumsi bahwa pasar modal melakukan kesalahan dalam penentuan harga (mispriced).\nBentuk investasi pasif (passive investment style) — didasarkan pada asumsi bahwa harga-harga sekuritas di pasar sudah ditentukan secara tepat sesuai dengan nilai intrinsiknya.\n\n\n\n\n\n\n\nPentingRisk and Return Trade-Off\n\n\n\nHal paling mendasar yang harus diketahui oleh seorang investor adalah adanya risiko yang selalu mengikuti return. Semakin besar risiko yang ditanggung, semakin besar pula tingkat return yang diharapkan.\n\n\n\n\n\nProses keputusan investasi merupakan keputusan yang berkesinambungan (on going process) sampai tercapai keputusan investasi yang terbaik. Tahapannya meliputi:\n\nPenentuan Tujuan Berinvestasi — memperhatikan jangka waktu investasi (pendek/panjang) dan target return.\nPenentuan Kebijakan Investasi — mengerti karakter risiko (risk profile) masing-masing investor.\nPemilihan Strategi Portofolio dan Aset — membentuk portofolio yang efisien dan optimal.\nPengukuran dan Evaluasi Kinerja Portofolio — mengukur apakah kinerja sudah sesuai tujuan.\n\n\n\n\nBerdasarkan sikapnya dalam menghadapi risiko, investor diklasifikasikan:\n\n\n\n\n\n\n\nTipe Investor\nKarakteristik\n\n\n\n\nRisk Seeker\nCenderung memilih investasi yang berisiko; berani menanggung risiko dan optimis\n\n\nRisk Averter\nCenderung menghindari risiko; berinvestasi pada aset pendapatan tetap (deposito, obligasi, blue chips)\n\n\nRisk Indifference\nTidak peduli jenis investasi; cenderung ikut-ikutan sesuai gejolak pasar\n\n\n\n\n\n\nKeuntungan:\n\nCapital gain — selisih antara nilai jual yang lebih tinggi daripada nilai beli\nDividen — bagian keuntungan perusahaan yang dibagikan kepada pemegang saham\nKenaikan nilai saham sejalan waktu dan perkembangan kinerja perusahaan\nSaham dapat dijaminkan ke bank sebagai agunan tambahan\n\nKerugian:\n\nCapital loss — selisih antara nilai jual yang lebih rendah daripada nilai beli\nOpportunity loss — selisih suku bunga deposito dikurangi total yang diperoleh dari investasi\nKerugian karena perusahaan dilikuidasi dengan nilai likuidasi lebih rendah dari harga beli"
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html#lingkungan-investasi",
+    "href": "pertemuan/01-gambaran-umum.html#lingkungan-investasi",
+    "title": "Gambaran Umum Investasi",
+    "section": "2 Lingkungan Investasi",
+    "text": "2 Lingkungan Investasi\n\n2.1 Sekuritas\nSekuritas adalah surat berharga yang dapat dengan cepat dijadikan uang atau kas. Sekuritas memiliki sifat yang likuid dan menunjukkan bukti kepemilikan serta hak investor.\nKriteria dalam memilih sekuritas:\n\nRisiko tingkat bunga\nRisiko daya beli\nRisiko keuangan\nRisiko likuidasi\nPajak\nPengembalian atas sekuritas\n\nSekuritas terdiri dari dua jenis:\n\nSekuritas jangka pendek — sertifikat deposito, promes, wesel\nSekuritas jangka panjang — obligasi dan saham (umur lebih dari satu tahun)\n\n\n\n2.2 Pasar Sekuritas\nPasar sekuritas adalah mekanisme yang diciptakan untuk memberi fasilitas perdagangan aset finansial:\n\nPasar Primer vs Pasar Sekunder — di pasar primer investor langsung membeli dari perusahaan penerbit; di pasar sekunder investor memperdagangkan di antara mereka.\nPasar Uang vs Pasar Modal — pasar uang untuk jangka pendek (&lt; 1 tahun); pasar modal untuk jangka panjang (&gt; 1 tahun).\n\n\n\n2.3 Perantara Keuangan\nPerantara keuangan (lembaga keuangan) menerbitkan klaim finansial terhadap diri mereka sendiri, menjual aset finansial untuk imbalan uang tunai, dan menggunakan dana tersebut untuk membeli aset pihak lain."
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html#proses-investasi",
+    "href": "pertemuan/01-gambaran-umum.html#proses-investasi",
+    "title": "Gambaran Umum Investasi",
+    "section": "3 Proses Investasi",
+    "text": "3 Proses Investasi\nAda lima prosedur dalam membuat keputusan investasi:\n\nKebijakan Investasi — penentuan tujuan dan kemampuan investor\nAnalisis Sekuritas — penilaian sekuritas secara individual (analisis teknis dan fundamental)\nMembentuk Portofolio — identifikasi aset dan proporsi investasi\nMerevisi Portofolio — pengulangan periodik dari langkah sebelumnya\nMengevaluasi Kinerja Portofolio — menentukan kinerja secara periodik (return dan risiko)"
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html#jenis-pesanan",
+    "href": "pertemuan/01-gambaran-umum.html#jenis-pesanan",
+    "title": "Gambaran Umum Investasi",
+    "section": "4 Jenis-Jenis Pesanan",
+    "text": "4 Jenis-Jenis Pesanan\nBerbagai jenis pesanan yang dapat dipilih investor:\n\nPesanan pasar (market order) — harga dan persyaratan dikomunikasikan kepada pialang\nPesanan dengan batas (limit order) — menghindari pergerakan harga yang tidak diinginkan\nPesanan berhenti (stop order) — dilaksanakan saat pasar bergerak ke harga yang diinginkan\nStop limit order — gabungan antara stop order dan limit order\nMarket if touched order — menjadi market order jika harga tercapai\nPesanan waktu khusus — menjual/membeli pada waktu pembukaan atau penutupan\nPesanan ukuran — dikelompokkan berdasarkan jumlah (lot penuh, lot ganjil, block trade)"
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html#bursa-efek",
+    "href": "pertemuan/01-gambaran-umum.html#bursa-efek",
+    "title": "Gambaran Umum Investasi",
+    "section": "5 Bursa Efek",
+    "text": "5 Bursa Efek\nBursa efek adalah pihak yang menyelenggarakan dan menyediakan sistem/sarana untuk mempertemukan penawaran dan permintaan efek.\nFungsi Bursa Efek:\n\nMenciptakan pasar secara terus-menerus bagi efek\nMenciptakan harga yang wajar melalui mekanisme pasar\nMembantu pembelanjaan dunia usaha\nMenyediakan sarana perdagangan efek\nMengupayakan likuiditas instrumen\nMenyebarluaskan informasi bursa ke masyarakat\nMemasyarakatkan pasar modal\nMenciptakan instrumen dan jasa baru"
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html#bank-investasi",
+    "href": "pertemuan/01-gambaran-umum.html#bank-investasi",
+    "title": "Gambaran Umum Investasi",
+    "section": "6 Bank Investasi",
+    "text": "6 Bank Investasi\nBank investasi membantu perusahaan mengakses pasar modal. Secara umum dibagi menjadi:\n\nSisi penjualan — penjualan saham IPO, menempatkan obligasi baru, market making\nSisi pembelian — mengatur dana pensiun, reksa dana, dan hedge funds"
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html#ipo",
+    "href": "pertemuan/01-gambaran-umum.html#ipo",
+    "title": "Gambaran Umum Investasi",
+    "section": "7 Penawaran Publik Perdana (IPO)",
+    "text": "7 Penawaran Publik Perdana (IPO)\nPenawaran publik perdana (Initial Public Offering / IPO) merupakan penawaran di mana saham diperdagangkan untuk pertama kalinya sebelum dicatatkan di Bursa Efek Indonesia. Bank investasi mengelola penerbitan sekuritas baru ke publik.\n\n\n\n\n\n\nCatatanBook Building\n\n\n\nPara investor besar yang ingin membeli sekuritas pada saat penawaran perdana harus memberitahukan minatnya kepada penjamin emisi. Tanda minat ini disebut book (reservasi) dan proses pengumpulan investor potensial disebut book building."
+  },
+  {
+    "objectID": "pertemuan/01-gambaran-umum.html#pasar-sekunder",
+    "href": "pertemuan/01-gambaran-umum.html#pasar-sekunder",
+    "title": "Gambaran Umum Investasi",
+    "section": "8 Pasar Sekunder",
+    "text": "8 Pasar Sekunder\nPasar sekunder adalah pasar di mana efek yang diterbitkan sebelumnya dan masih beredar diperdagangkan. Harga bergerak fluktuatif berdasarkan supply dan demand.\nPasar sekunder dibagi menjadi tiga jenis:\n\nPasar Reguler — satuan lot (1 lot = 100 lembar), transaksi settle T+3, menggunakan JATS\nPasar Negosiasi — satuan lembar, transaksi settle T+∞, tawar-menawar antar nasabah\nPasar Tunai — sistem pembayaran T+0, biasanya harga di bawah harga beredar"
+  },
+  {
+    "objectID": "pertemuan/03-teori-portofolio-markowitz.html",
+    "href": "pertemuan/03-teori-portofolio-markowitz.html",
+    "title": "Teori Portofolio dengan Pendekatan Markowitz",
+    "section": "",
+    "text": "Teori portofolio merupakan teori yang menganalisis bagaimana investor rasional menggunakan diversifikasi untuk mengoptimalkan portofolio investasinya dan bagaimana aset berisiko seharusnya dihargai."
+  },
+  {
+    "objectID": "pertemuan/03-teori-portofolio-markowitz.html#pengertian",
+    "href": "pertemuan/03-teori-portofolio-markowitz.html#pengertian",
+    "title": "Teori Portofolio dengan Pendekatan Markowitz",
+    "section": "",
+    "text": "Teori portofolio merupakan teori yang menganalisis bagaimana investor rasional menggunakan diversifikasi untuk mengoptimalkan portofolio investasinya dan bagaimana aset berisiko seharusnya dihargai."
+  },
+  {
+    "objectID": "pertemuan/03-teori-portofolio-markowitz.html#komponen",
+    "href": "pertemuan/03-teori-portofolio-markowitz.html#komponen",
+    "title": "Teori Portofolio dengan Pendekatan Markowitz",
+    "section": "2 Komponen Portofolio",
+    "text": "2 Komponen Portofolio\n\n2.1 Saham\nSaham adalah tanda bukti penyertaan kepemilikan modal/dana pada suatu perusahaan. Pemilik saham disebut shareholder atau stockholder.\nJenis-jenis saham:\n\nDitinjau dari hak tagih/klaim:\n\nCommon stock (saham biasa) — kewajiban terbatas, kerugian maksimum sebesar investasi\nPreferred stock (saham preferen) — pembayaran dividen lebih diprioritaskan\n\nDitinjau dari cara peralihannya:\n\nBearer stocks (saham atas unjuk) — tidak tertulis nama pemilik, mudah dipindahtangankan\nRegistered stocks (saham atas nama) — tertulis jelas nama pemilik\n\nDitinjau dari kinerja perdagangan:\n\nBlue-chip stocks — reputasi tinggi, pendapatan stabil, konsisten membayar dividen\nGrowth stocks — pertumbuhan laba cukup baik secara cepat\n\n\nManfaat investasi saham:\n\nDividen — bagian keuntungan perusahaan (dividen tunai dan dividen saham)\nCapital Gain — keuntungan dari selisih harga jual yang lebih tinggi dari harga beli\n\n\n\n2.2 Reksa Dana\nReksa dana adalah wadah yang dipergunakan untuk menghimpun dana dari masyarakat pemodal untuk selanjutnya diinvestasikan dalam portofolio efek oleh manajer investasi. Jenis reksa dana:\n\nReksa Dana Pasar Uang\nReksa Dana Pendapatan Tetap\nReksa Dana Campuran\nReksa Dana Saham\n\n\n\n2.3 Obligasi\nObligasi adalah surat utang jangka menengah-panjang yang dapat dipindahtangankan. Obligasi berisi janji dari pihak penerbit untuk membayar imbalan berupa bunga pada periode tertentu dan melunasi pokok utang pada waktu yang telah ditentukan.\n\n\n2.4 Waran\nWaran adalah hak untuk membeli saham baru pada harga tertentu pada waktu tertentu. Waran merupakan sweetener yang diberikan emiten untuk menarik minat investor membeli obligasi atau saham."
+  },
+  {
+    "objectID": "pertemuan/03-teori-portofolio-markowitz.html#konsep-dasar",
+    "href": "pertemuan/03-teori-portofolio-markowitz.html#konsep-dasar",
+    "title": "Teori Portofolio dengan Pendekatan Markowitz",
+    "section": "3 Konsep-Konsep Dasar dalam Teori Portofolio",
+    "text": "3 Konsep-Konsep Dasar dalam Teori Portofolio\n\n3.1 Portofolio yang Efisien dan Optimal\n\n\n\n\n\n\nPentingPortofolio Efisien vs Optimal\n\n\n\n\nPortofolio Efisien — portofolio yang memberikan return tertinggi pada tingkat risiko tertentu, atau risiko terendah pada tingkat return tertentu.\nPortofolio Optimal — portofolio yang dipilih investor dari sekumpulan portofolio efisien sesuai preferensi risiko investor.\n\n\n\n\n\n3.2 Fungsi Kegunaan dan Kurva Indiferen\nFungsi kegunaan (utility function) menggambarkan preferensi investor terhadap risiko dan return. Kurva indiferen menunjukkan kombinasi return dan risiko yang memberikan tingkat kepuasan yang sama bagi investor.\n\n\n3.3 Aktiva Berisiko dan Aktiva Bebas Risiko\n\nAktiva berisiko — aktiva yang return aktualnya di masa depan masih mengandung ketidakpastian\nAktiva bebas risiko (risk-free asset) — aktiva yang return-nya di masa depan dapat dipastikan (contoh: SBI, obligasi pemerintah)"
+  },
+  {
+    "objectID": "pertemuan/03-teori-portofolio-markowitz.html#return-portofolio",
+    "href": "pertemuan/03-teori-portofolio-markowitz.html#return-portofolio",
+    "title": "Teori Portofolio dengan Pendekatan Markowitz",
+    "section": "4 Mengukur Return yang Diharapkan",
+    "text": "4 Mengukur Return yang Diharapkan\n\n4.1 Return Portofolio Periode Tunggal\nReturn portofolio periode tunggal dihitung sebagai berikut:\n\\[R_p = \\frac{V_1 - V_0}{V_0}\\]\ndi mana:\n\n\\(R_p\\) = return portofolio\n\\(V_1\\) = nilai pasar portofolio pada akhir periode\n\\(V_0\\) = nilai pasar portofolio pada awal periode\n\n\n\n4.2 Return yang Diharapkan dari Portofolio Aktiva Berisiko\nReturn yang diharapkan (expected return) dari portofolio merupakan rata-rata tertimbang dari return yang diharapkan masing-masing aktiva:\n\\[E(R_p) = \\sum_{i=1}^{n} w_i \\cdot E(R_i)\\]\ndi mana:\n\n\\(E(R_p)\\) = return yang diharapkan dari portofolio\n\\(w_i\\) = proporsi dana yang diinvestasikan pada aktiva ke-\\(i\\)\n\\(E(R_i)\\) = return yang diharapkan dari aktiva ke-\\(i\\)\n\\(n\\) = jumlah aktiva dalam portofolio\n\n\n\n\n\n\n\nTipContoh Perhitungan\n\n\n\nJika portofolio terdiri dari 60% saham A (expected return 12%) dan 40% saham B (expected return 8%), maka:\n\\(E(R_p) = 0{,}60 \\times 12\\% + 0{,}40 \\times 8\\% = 7{,}2\\% + 3{,}2\\% = 10{,}4\\%\\)"
+  },
+  {
+    "objectID": "pertemuan/03-teori-portofolio-markowitz.html#risiko-portofolio",
+    "href": "pertemuan/03-teori-portofolio-markowitz.html#risiko-portofolio",
+    "title": "Teori Portofolio dengan Pendekatan Markowitz",
+    "section": "5 Risiko Portofolio",
+    "text": "5 Risiko Portofolio\n\n5.1 Standar Deviasi\nStandar deviasi mengukur penyebaran return aktual dari return rata-rata:\n\\[\\sigma = \\sqrt{\\frac{\\sum_{i=1}^{n}(R_i - \\bar{R})^2}{n-1}}\\]\n\n\n5.2 Risiko Portofolio Dua Aktiva\nRisiko (varians) portofolio yang terdiri dari dua aktiva:\n\\[\\sigma_p^2 = w_A^2 \\sigma_A^2 + w_B^2 \\sigma_B^2 + 2 w_A w_B \\sigma_A \\sigma_B \\rho_{AB}\\]\ndi mana:\n\n\\(w_A, w_B\\) = proporsi investasi pada aktiva A dan B\n\\(\\sigma_A, \\sigma_B\\) = standar deviasi return aktiva A dan B\n\\(\\rho_{AB}\\) = koefisien korelasi antara return aktiva A dan B\n\n\n\n\n\n\n\nCatatanPengaruh Korelasi\n\n\n\n\n\\(\\rho = +1\\) → tidak ada manfaat diversifikasi\n\\(\\rho = 0\\) → diversifikasi mengurangi risiko\n\\(\\rho = -1\\) → diversifikasi sempurna, risiko bisa dihilangkan\n\n\n\n\n\n5.3 Risiko Portofolio Lebih dari Dua Aktiva\nUntuk portofolio dengan \\(n\\) aktiva:\n\\[\\sigma_p^2 = \\sum_{i=1}^{n} \\sum_{j=1}^{n} w_i w_j \\sigma_{ij}\\]\ndi mana \\(\\sigma_{ij}\\) adalah kovarians antara return aktiva \\(i\\) dan \\(j\\)."
+  },
+  {
+    "objectID": "pertemuan/03-teori-portofolio-markowitz.html#diversifikasi",
+    "href": "pertemuan/03-teori-portofolio-markowitz.html#diversifikasi",
+    "title": "Teori Portofolio dengan Pendekatan Markowitz",
+    "section": "6 Diversifikasi Portofolio",
+    "text": "6 Diversifikasi Portofolio\nDiversifikasi adalah strategi menempatkan dana pada beberapa aktiva yang berbeda untuk mengurangi risiko. Prinsip utamanya:\n\nDiversifikasi sederhana (random/naive diversification) — membentuk portofolio dengan banyak aktiva secara acak\nDiversifikasi Markowitz — mempertimbangkan korelasi antar aktiva untuk membentuk portofolio optimal\n\n\n\n\n\n\n\nPentingEfficient Frontier\n\n\n\nHimpunan portofolio efisien membentuk garis yang disebut efficient frontier (batas efisien). Semua portofolio yang terletak pada efficient frontier merupakan portofolio yang efisien. Investor memilih portofolio pada titik singgung antara kurva indiferen dengan efficient frontier.\n\n\nDengan meningkatnya jumlah aktiva dalam portofolio:\n\nRisiko unik (unsystematic risk) semakin berkurang\nRisiko portofolio mendekati risiko pasar (systematic risk)\nRisiko pasar tidak dapat dihilangkan melalui diversifikasi"
+  },
+  {
+    "objectID": "pertemuan/05-pasar-modal-efisien.html",
+    "href": "pertemuan/05-pasar-modal-efisien.html",
+    "title": "Pasar Modal yang Efisien",
+    "section": "",
+    "text": "Instrumen yang diperdagangkan di pasar modal disebut juga dengan istilah efek atau sekuritas. Instrumen pasar modal meliputi:\n\nSaham — surat berharga yang merupakan tanda kepemilikan seseorang atau badan terhadap suatu perusahaan\nObligasi — surat utang jangka menengah-panjang yang dapat dipindahtangankan\nDerivatif — instrumen yang nilainya bergantung pada instrumen lain (underlying asset)\nBukti Right — hak untuk membeli saham pada harga tertentu dalam jangka waktu tertentu (strike price / exercise price)"
+  },
+  {
+    "objectID": "pertemuan/05-pasar-modal-efisien.html#instrumen",
+    "href": "pertemuan/05-pasar-modal-efisien.html#instrumen",
+    "title": "Pasar Modal yang Efisien",
+    "section": "",
+    "text": "Instrumen yang diperdagangkan di pasar modal disebut juga dengan istilah efek atau sekuritas. Instrumen pasar modal meliputi:\n\nSaham — surat berharga yang merupakan tanda kepemilikan seseorang atau badan terhadap suatu perusahaan\nObligasi — surat utang jangka menengah-panjang yang dapat dipindahtangankan\nDerivatif — instrumen yang nilainya bergantung pada instrumen lain (underlying asset)\nBukti Right — hak untuk membeli saham pada harga tertentu dalam jangka waktu tertentu (strike price / exercise price)"
+  },
+  {
+    "objectID": "pertemuan/05-pasar-modal-efisien.html#jenis-pasar",
+    "href": "pertemuan/05-pasar-modal-efisien.html#jenis-pasar",
+    "title": "Pasar Modal yang Efisien",
+    "section": "2 Jenis Pasar Modal",
+    "text": "2 Jenis Pasar Modal\n\n2.1 Pasar Pertama (Perdana)\nPasar perdana adalah tempat atau sarana bagi perusahaan yang untuk pertama kali menawarkan saham atau obligasi ke masyarakat umum. Penawaran umum awal ini disebut Initial Public Offering (IPO).\nCiri-ciri Pasar Perdana:\n\nEmiten menjual saham melalui penjamin emisi dengan harga yang telah disepakati\nPembeli tidak dipungut biaya transaksi\nPembeli belum pasti memperoleh jumlah saham sebanyak yang dipesan (jika oversubscribed)\nInvestor membeli melalui penjamin emisi atau agen penjual yang ditunjuk\nMasa pesanan terbatas\nMelibatkan profesi: akuntan publik, notaris, konsultan hukum, perusahaan penilai\n\n\n\n\n\n\n\nCatatanOversubscribed vs Undersubscribed\n\n\n\n\nOversubscribed — jumlah saham yang diminta &gt; yang ditawarkan → dilakukan penjatahan\nUndersubscribed — jumlah saham yang diminta &lt; yang ditawarkan → sisa ditanggung penjamin emisi\n\n\n\n\n\n2.2 Pasar Kedua (Sekunder)\nPasar sekunder merupakan tempat atau sarana transaksi jual-beli efek antar investor. Pasar sekunder berfungsi sebagai sarana perdagangan efek setelah melewati masa penawaran di pasar perdana.\nCiri-ciri Pasar Sekunder:\n\nHarga terbentuk melalui mekanisme pasar (supply & demand)\nDikenakan komisi untuk setiap transaksi jual dan beli\nPerdagangan dilakukan di Bursa Efek melalui perantara (broker)\nMenggunakan sistem JATS (Jakarta Automated Trading System)\n\n\n\n2.3 Pasar Ketiga\nPasar ketiga (third market) adalah tempat perdagangan saham atau sekuritas lain di luar bursa (over the counter market / OTC). Pasar ini merupakan pasar perdagangan surat berharga yang dilakukan oleh broker di luar lantai bursa.\n\n\n2.4 Pasar Keempat\nPasar keempat (fourth market) merupakan bentuk perdagangan efek antar investor tanpa melalui perantara perdagangan efek (direct trading). Transaksi ini biasanya dilakukan oleh investor institusional dalam jumlah besar."
+  },
+  {
+    "objectID": "pertemuan/05-pasar-modal-efisien.html#organisasi",
+    "href": "pertemuan/05-pasar-modal-efisien.html#organisasi",
+    "title": "Pasar Modal yang Efisien",
+    "section": "3 Organisasi Pasar Modal",
+    "text": "3 Organisasi Pasar Modal\nOrganisasi dan lembaga yang terlibat dalam pasar modal Indonesia:\n\nOJK (Otoritas Jasa Keuangan) — pengawas dan pengatur pasar modal\nBEI (Bursa Efek Indonesia) — penyelenggara perdagangan efek\nKPEI (Kliring Penjaminan Efek Indonesia) — lembaga kliring dan penjaminan\nKSEI (Kustodian Sentral Efek Indonesia) — lembaga penyimpanan dan penyelesaian"
+  },
+  {
+    "objectID": "pertemuan/05-pasar-modal-efisien.html#perusahaan-terkait",
+    "href": "pertemuan/05-pasar-modal-efisien.html#perusahaan-terkait",
+    "title": "Pasar Modal yang Efisien",
+    "section": "4 Perusahaan Terkait di Pasar Modal",
+    "text": "4 Perusahaan Terkait di Pasar Modal\n\n4.1 Hubungan Bursa Efek dan Perusahaan Efek\nPerusahaan efek adalah pihak yang melakukan kegiatan sebagai perantara pedagang efek (broker-dealer), penjamin emisi efek (underwriter), dan manajer investasi.\n\n\n4.2 Hubungan Bursa Efek dan KPEI–KSEI\n\nKPEI menyelenggarakan jasa kliring dan penjaminan penyelesaian transaksi bursa\nKSEI menyelenggarakan jasa kustodian sentral dan penyelesaian transaksi efek\n\n\n\n4.3 Sistem Market Maker\nSistem market maker adalah sistem perdagangan di mana anggota bursa tertentu bertindak sebagai penyedia likuiditas dengan selalu siap memberikan kuotasi harga jual dan beli untuk efek tertentu."
+  },
+  {
+    "objectID": "pertemuan/05-pasar-modal-efisien.html#efisiensi-pasar",
+    "href": "pertemuan/05-pasar-modal-efisien.html#efisiensi-pasar",
+    "title": "Pasar Modal yang Efisien",
+    "section": "5 Pasar Modal yang Efisien",
+    "text": "5 Pasar Modal yang Efisien\n\n5.1 Konsep Pasar Modal yang Efisien\nPasar modal yang efisien adalah pasar di mana harga sekuritas secara penuh mencerminkan semua informasi yang tersedia (fully reflect all available information).\n\n\n\n\n\n\nPentingImplikasi Pasar Efisien\n\n\n\nDalam pasar yang efisien, tidak ada investor yang dapat memperoleh return abnormal secara konsisten karena semua informasi sudah terefleksi dalam harga sekuritas.\n\n\n\n\n5.2 Teori Pasar Modal yang Efisien\nFama (1970) mengklasifikasikan efisiensi pasar dalam tiga bentuk:\n\nEfisiensi Bentuk Lemah (Weak Form)\n\nHarga sekuritas mencerminkan semua informasi masa lalu (data historis harga dan volume)\nAnalisis teknikal tidak berguna\nAnalisis fundamental masih dapat memberikan keuntungan\n\nEfisiensi Bentuk Semi-Kuat (Semi-Strong Form)\n\nHarga mencerminkan semua informasi yang dipublikasikan (laporan keuangan, pengumuman, berita)\nAnalisis teknikal dan fundamental tidak berguna\nHanya informasi insider yang dapat memberikan keuntungan abnormal\n\nEfisiensi Bentuk Kuat (Strong Form)\n\nHarga mencerminkan semua informasi termasuk informasi privat/insider\nTidak ada investor yang dapat memperoleh return abnormal, bahkan dengan informasi insider\n\n\n\n\n5.3 Pengujian Efisiensi Pasar Modal\n\n\n\n\n\n\n\nBentuk Efisiensi\nMetode Pengujian\n\n\n\n\nLemah\nUji korelasi serial, run test, filter test\n\n\nSemi-Kuat\nEvent study — mengukur reaksi harga terhadap pengumuman informasi\n\n\nKuat\nMenganalisis kinerja insider trading, reksa dana, dan analis profesional\n\n\n\n\n\n5.4 Bukti Efisiensi Pasar\nBeberapa anomali pasar yang menantang hipotesis pasar efisien:\n\nJanuary Effect — return saham cenderung lebih tinggi di bulan Januari\nSize Effect — saham perusahaan kecil cenderung memberikan return lebih tinggi\nBook-to-Market Effect — saham dengan rasio B/M tinggi cenderung outperform\nMomentum Effect — saham yang berkinerja baik cenderung terus berkinerja baik dalam jangka pendek"
+  },
+  {
+    "objectID": "pertemuan/07-penilaian-obligasi.html",
+    "href": "pertemuan/07-penilaian-obligasi.html",
+    "title": "Penilaian Obligasi",
+    "section": "",
+    "text": "Obligasi adalah surat utang jangka menengah-panjang yang dapat dipindahtangankan. Obligasi berisi janji dari pihak penerbit untuk membayar imbalan berupa bunga (kupon) pada periode tertentu dan melunasi pokok utang pada waktu yang telah ditentukan (jatuh tempo).\n\n\n\n\nNilai nominal (face value/par value) — nilai pokok obligasi yang akan dibayar saat jatuh tempo\nKupon (coupon) — tingkat bunga yang dibayarkan secara periodik\nJatuh tempo (maturity) — tanggal pelunasan pokok obligasi\nPenerbit (issuer) — pihak yang menerbitkan obligasi (pemerintah atau korporasi)\n\n\n\n\n\nBerdasarkan penerbit:\n\nObligasi pemerintah (government bonds)\nObligasi korporasi (corporate bonds)\nObligasi daerah (municipal bonds)\n\nBerdasarkan jaminan:\n\nObligasi dengan jaminan (secured bonds)\nObligasi tanpa jaminan (unsecured bonds / debentures)\n\nBerdasarkan kupon:\n\nObligasi kupon tetap (fixed rate bonds)\nObligasi kupon mengambang (floating rate bonds)\nObligasi tanpa kupon (zero-coupon bonds)\n\n\n\n\n\n\n\n\nIstilah\nPenjelasan\n\n\n\n\nPar\nHarga obligasi = nilai nominal (100%)\n\n\nPremium\nHarga obligasi &gt; nilai nominal\n\n\nDiscount\nHarga obligasi &lt; nilai nominal\n\n\nCallable\nPenerbit berhak menebus obligasi sebelum jatuh tempo\n\n\nConvertible\nObligasi dapat ditukar dengan saham"
+  },
+  {
+    "objectID": "pertemuan/07-penilaian-obligasi.html#obligasi",
+    "href": "pertemuan/07-penilaian-obligasi.html#obligasi",
+    "title": "Penilaian Obligasi",
+    "section": "",
+    "text": "Obligasi adalah surat utang jangka menengah-panjang yang dapat dipindahtangankan. Obligasi berisi janji dari pihak penerbit untuk membayar imbalan berupa bunga (kupon) pada periode tertentu dan melunasi pokok utang pada waktu yang telah ditentukan (jatuh tempo).\n\n\n\n\nNilai nominal (face value/par value) — nilai pokok obligasi yang akan dibayar saat jatuh tempo\nKupon (coupon) — tingkat bunga yang dibayarkan secara periodik\nJatuh tempo (maturity) — tanggal pelunasan pokok obligasi\nPenerbit (issuer) — pihak yang menerbitkan obligasi (pemerintah atau korporasi)\n\n\n\n\n\nBerdasarkan penerbit:\n\nObligasi pemerintah (government bonds)\nObligasi korporasi (corporate bonds)\nObligasi daerah (municipal bonds)\n\nBerdasarkan jaminan:\n\nObligasi dengan jaminan (secured bonds)\nObligasi tanpa jaminan (unsecured bonds / debentures)\n\nBerdasarkan kupon:\n\nObligasi kupon tetap (fixed rate bonds)\nObligasi kupon mengambang (floating rate bonds)\nObligasi tanpa kupon (zero-coupon bonds)\n\n\n\n\n\n\n\n\nIstilah\nPenjelasan\n\n\n\n\nPar\nHarga obligasi = nilai nominal (100%)\n\n\nPremium\nHarga obligasi &gt; nilai nominal\n\n\nDiscount\nHarga obligasi &lt; nilai nominal\n\n\nCallable\nPenerbit berhak menebus obligasi sebelum jatuh tempo\n\n\nConvertible\nObligasi dapat ditukar dengan saham"
+  },
+  {
+    "objectID": "pertemuan/07-penilaian-obligasi.html#penilaian-obligasi",
+    "href": "pertemuan/07-penilaian-obligasi.html#penilaian-obligasi",
+    "title": "Penilaian Obligasi",
+    "section": "2 Penilaian Obligasi",
+    "text": "2 Penilaian Obligasi\n\n2.1 Konsep Penilaian Obligasi\nNilai obligasi ditentukan oleh nilai sekarang (present value) dari arus kas yang akan diterima, yaitu pembayaran kupon periodik dan pelunasan nilai nominal pada saat jatuh tempo.\n\n\n2.2 Arus Kas Obligasi\nArus kas obligasi terdiri dari:\n\nArus kas kupon — pembayaran bunga periodik (biasanya semi-annual atau annual)\nArus kas pokok — pembayaran nilai nominal pada saat jatuh tempo\n\n\n\n2.3 Perhitungan Nilai Obligasi\nNilai obligasi dengan kupon tetap:\n\\[V = \\sum_{t=1}^{n} \\frac{C}{(1+r)^t} + \\frac{M}{(1+r)^n}\\]\ndi mana:\n\n\\(V\\) = nilai (harga) obligasi\n\\(C\\) = pembayaran kupon periodik\n\\(M\\) = nilai nominal (par value)\n\\(r\\) = tingkat diskonto (required yield)\n\\(n\\) = jumlah periode sampai jatuh tempo\n\nRumus juga dapat ditulis:\n\\[V = C \\times \\left[\\frac{1 - (1+r)^{-n}}{r}\\right] + \\frac{M}{(1+r)^n}\\]\n\n\n\n\n\n\nTipContoh Perhitungan\n\n\n\nObligasi dengan nilai nominal Rp1.000.000, kupon 10% per tahun, jatuh tempo 5 tahun, dan required yield 12%:\n\\(C = 10\\% \\times 1.000.000 = 100.000\\)\n\\(V = 100.000 \\times \\left[\\frac{1-(1{,}12)^{-5}}{0{,}12}\\right] + \\frac{1.000.000}{(1{,}12)^5}\\)\n\\(V = 100.000 \\times 3{,}6048 + 567.427 = 360.478 + 567.427 = \\text{Rp}927.905\\)\nKarena required yield (12%) &gt; kupon (10%), obligasi dijual pada harga discount."
+  },
+  {
+    "objectID": "pertemuan/07-penilaian-obligasi.html#yield-obligasi",
+    "href": "pertemuan/07-penilaian-obligasi.html#yield-obligasi",
+    "title": "Penilaian Obligasi",
+    "section": "3 Yield Obligasi",
+    "text": "3 Yield Obligasi\n\n3.1 Nominal Yield\nNominal yield adalah tingkat kupon yang tertera pada obligasi:\n\\[\\text{Nominal Yield} = \\frac{\\text{Kupon Tahunan}}{\\text{Nilai Nominal}} \\times 100\\%\\]\n\n\n3.2 Current Yield\nCurrent yield mengukur return berdasarkan harga pasar saat ini:\n\\[\\text{Current Yield} = \\frac{\\text{Kupon Tahunan}}{\\text{Harga Pasar}} \\times 100\\%\\]\n\n\n3.3 Yield to Maturity (YTM)\nYTM adalah tingkat diskonto yang menyamakan nilai sekarang arus kas obligasi dengan harga pasar saat ini. YTM dapat diestimasi dengan rumus pendekatan:\n\\[YTM \\approx \\frac{C + \\frac{M - P}{n}}{\\frac{M + P}{2}}\\]\ndi mana:\n\n\\(C\\) = kupon tahunan\n\\(M\\) = nilai nominal\n\\(P\\) = harga pasar saat ini\n\\(n\\) = sisa periode sampai jatuh tempo\n\n\n\n\n\n\n\nCatatanPerbandingan Yield\n\n\n\n\nJika obligasi dijual pada par: Nominal Yield = Current Yield = YTM\nJika obligasi dijual pada premium: Nominal Yield &gt; Current Yield &gt; YTM\nJika obligasi dijual pada discount: Nominal Yield &lt; Current Yield &lt; YTM"
+  },
+  {
+    "objectID": "pertemuan/07-penilaian-obligasi.html#yield-harga",
+    "href": "pertemuan/07-penilaian-obligasi.html#yield-harga",
+    "title": "Penilaian Obligasi",
+    "section": "4 Hubungan antara Yield dan Harga Obligasi",
+    "text": "4 Hubungan antara Yield dan Harga Obligasi\nTerdapat hubungan terbalik (inverse relationship) antara yield dan harga obligasi:\n\nJika yield naik → harga obligasi turun\nJika yield turun → harga obligasi naik\n\n\n\n\n\n\n\nPentingPrinsip Fundamental\n\n\n\nHubungan terbalik antara yield dan harga obligasi merupakan konsep paling fundamental dalam investasi obligasi. Hal ini berlaku karena nilai obligasi adalah present value dari arus kas masa depan — semakin tinggi tingkat diskonto, semakin rendah present value."
+  },
+  {
+    "objectID": "pertemuan/07-penilaian-obligasi.html#jatuh-tempo",
+    "href": "pertemuan/07-penilaian-obligasi.html#jatuh-tempo",
+    "title": "Penilaian Obligasi",
+    "section": "5 Peran Jatuh Tempo terhadap Harga Obligasi",
+    "text": "5 Peran Jatuh Tempo terhadap Harga Obligasi\n\nSemakin panjang jatuh tempo → semakin sensitif harga obligasi terhadap perubahan suku bunga\nSaat mendekati jatuh tempo → harga obligasi konvergen menuju nilai nominal (pull to par)\nObligasi jangka panjang memiliki durasi yang lebih tinggi → risiko suku bunga lebih besar"
+  },
+  {
+    "objectID": "pertemuan/07-penilaian-obligasi.html#kupon-harga",
+    "href": "pertemuan/07-penilaian-obligasi.html#kupon-harga",
+    "title": "Penilaian Obligasi",
+    "section": "6 Peran Tingkat Kupon terhadap Harga Obligasi",
+    "text": "6 Peran Tingkat Kupon terhadap Harga Obligasi\n\nSemakin rendah tingkat kupon → semakin sensitif harga obligasi terhadap perubahan suku bunga\nObligasi zero-coupon memiliki sensitivitas harga tertinggi terhadap perubahan suku bunga\nSemakin tinggi kupon → semakin cepat investor menerima arus kas → durasi lebih pendek"
+  },
+  {
+    "objectID": "pertemuan/10-model-tunggal.html",
+    "href": "pertemuan/10-model-tunggal.html",
+    "title": "Model Tunggal (Single Model)",
+    "section": "",
+    "text": "Single Market Model menyatakan bahwa return suatu sekuritas dipengaruhi oleh return pasar secara linier:\n\\[R_i = \\alpha_i + \\beta_i R_m + e_i\\]\ndi mana:\n\n\\(R_i\\) = return sekuritas \\(i\\)\n\\(\\alpha_i\\) = komponen return yang independen terhadap pasar (intercept)\n\\(\\beta_i\\) = sensitivitas return sekuritas terhadap return pasar (slope)\n\\(R_m\\) = return indeks pasar\n\\(e_i\\) = residual error (komponen acak)\n\n\n\n\n\n\n\nCatatanAsumsi Penting\n\n\n\n\n\\(E(e_i) = 0\\) — rata-rata residual error sama dengan nol\n\\(\\text{Cov}(e_i, R_m) = 0\\) — residual tidak berkorelasi dengan return pasar\n\\(\\text{Cov}(e_i, e_j) = 0\\) — residual antar sekuritas tidak berkorelasi (untuk \\(i \\neq j\\))"
+  },
+  {
+    "objectID": "pertemuan/10-model-tunggal.html#single-market-model",
+    "href": "pertemuan/10-model-tunggal.html#single-market-model",
+    "title": "Model Tunggal (Single Model)",
+    "section": "",
+    "text": "Single Market Model menyatakan bahwa return suatu sekuritas dipengaruhi oleh return pasar secara linier:\n\\[R_i = \\alpha_i + \\beta_i R_m + e_i\\]\ndi mana:\n\n\\(R_i\\) = return sekuritas \\(i\\)\n\\(\\alpha_i\\) = komponen return yang independen terhadap pasar (intercept)\n\\(\\beta_i\\) = sensitivitas return sekuritas terhadap return pasar (slope)\n\\(R_m\\) = return indeks pasar\n\\(e_i\\) = residual error (komponen acak)\n\n\n\n\n\n\n\nCatatanAsumsi Penting\n\n\n\n\n\\(E(e_i) = 0\\) — rata-rata residual error sama dengan nol\n\\(\\text{Cov}(e_i, R_m) = 0\\) — residual tidak berkorelasi dengan return pasar\n\\(\\text{Cov}(e_i, e_j) = 0\\) — residual antar sekuritas tidak berkorelasi (untuk \\(i \\neq j\\))"
+  },
+  {
+    "objectID": "pertemuan/10-model-tunggal.html#single-factor-model",
+    "href": "pertemuan/10-model-tunggal.html#single-factor-model",
+    "title": "Model Tunggal (Single Model)",
+    "section": "2 Single Factor Model",
+    "text": "2 Single Factor Model\nSingle Factor Model merupakan penyederhanaan dari model umum di mana return sekuritas dipengaruhi oleh satu faktor saja:\n\\[R_i = a_i + b_i F + e_i\\]\ndi mana:\n\n\\(F\\) = faktor yang mempengaruhi return (misalnya pertumbuhan GDP, inflasi)\n\\(b_i\\) = sensitivitas sekuritas terhadap faktor tersebut\n\\(a_i\\) = return yang diharapkan jika faktor bernilai nol\n\nFaktor \\(F\\) dapat berupa variabel makroekonomi seperti tingkat pertumbuhan PDB, tingkat inflasi, atau perubahan suku bunga."
+  },
+  {
+    "objectID": "pertemuan/10-model-tunggal.html#single-factor-saham",
+    "href": "pertemuan/10-model-tunggal.html#single-factor-saham",
+    "title": "Model Tunggal (Single Model)",
+    "section": "3 Single Factor dalam Saham Individu",
+    "text": "3 Single Factor dalam Saham Individu\nPenerapan single factor model pada saham individu memerlukan estimasi parameter:\n\n3.1 Komponen Return\nReturn sekuritas terdiri dari dua komponen:\n\nKomponen yang dapat diprediksi — \\(a_i + b_i F\\)\nKomponen yang tidak dapat diprediksi — \\(e_i\\) (risiko spesifik perusahaan)\n\n\n\n3.2 Risiko dalam Single Factor Model\nTotal risiko sekuritas dapat didekomposisi menjadi:\n\\[\\sigma_i^2 = b_i^2 \\sigma_F^2 + \\sigma_{e_i}^2\\]\ndi mana:\n\n\\(b_i^2 \\sigma_F^2\\) = risiko faktor (risiko sistematis)\n\\(\\sigma_{e_i}^2\\) = risiko non-faktor (risiko spesifik/tidak sistematis)\n\n\n\n3.3 Kovarians antar Sekuritas\n\\[\\text{Cov}(R_i, R_j) = b_i b_j \\sigma_F^2\\]\n\n\n\n\n\n\nPentingKeunggulan Single Factor Model\n\n\n\nJumlah parameter yang perlu diestimasi berkurang drastis:\n\nModel Markowitz: \\(\\frac{n(n+1)}{2} + n\\) parameter\nSingle Factor Model: \\(3n + 1\\) parameter\n\nUntuk portofolio dengan 100 sekuritas: Markowitz membutuhkan 5.150 estimasi, sedangkan Single Factor hanya 301 estimasi."
+  },
+  {
+    "objectID": "pertemuan/10-model-tunggal.html#estimasi",
+    "href": "pertemuan/10-model-tunggal.html#estimasi",
+    "title": "Model Tunggal (Single Model)",
+    "section": "4 Estimasi Nilai Variabel Bebas",
+    "text": "4 Estimasi Nilai Variabel Bebas\nEstimasi parameter single factor model (\\(a_i\\), \\(b_i\\)) dapat dilakukan dengan analisis regresi (Ordinary Least Squares / OLS):\n\\[R_{it} = a_i + b_i F_t + e_{it}\\]\nLangkah-langkah estimasi:\n\nKumpulkan data historis return sekuritas (\\(R_i\\)) dan faktor (\\(F\\)) untuk periode tertentu\nLakukan regresi linier sederhana\nEstimasi \\(a_i\\) (intercept) dan \\(b_i\\) (slope)\nHitung varians residual (\\(\\sigma_{e_i}^2\\))\n\n\n4.1 Koefisien Determinasi (\\(R^2\\))\n\\[R^2 = \\frac{b_i^2 \\sigma_F^2}{\\sigma_i^2}\\]\n\\(R^2\\) menunjukkan proporsi varians return yang dapat dijelaskan oleh faktor. Semakin tinggi \\(R^2\\), semakin baik model menjelaskan variasi return."
+  },
+  {
+    "objectID": "pertemuan/10-model-tunggal.html#keputusan-investasi",
+    "href": "pertemuan/10-model-tunggal.html#keputusan-investasi",
+    "title": "Model Tunggal (Single Model)",
+    "section": "5 Model Keputusan Investasi",
+    "text": "5 Model Keputusan Investasi\nDengan single factor model, keputusan investasi dapat dibuat berdasarkan:\n\nEstimasi alpha (\\(\\alpha\\)) — jika \\(\\alpha &gt; 0\\), sekuritas memberikan return di atas yang seharusnya (undervalued)\nEstimasi beta (\\(\\beta\\)) — menentukan sensitivitas terhadap faktor pasar\nKombinasi dalam portofolio — memilih sekuritas dengan alpha positif dan mengoptimalkan bobot\n\n\n\n\n\n\n\nTipKeputusan Berdasarkan Alpha\n\n\n\n\n\\(\\alpha_i &gt; 0\\) → sekuritas undervalued → BELI (bobot positif)\n\\(\\alpha_i &lt; 0\\) → sekuritas overvalued → JUAL (atau bobot negatif jika short selling diperbolehkan)\n\\(\\alpha_i = 0\\) → sekuritas fairly priced → bobot sesuai portofolio pasar\n\n\n\n\n5.1 Konstruksi Portofolio Optimal\nReturn portofolio dalam single factor model:\n\\[R_p = \\alpha_p + \\beta_p F + e_p\\]\ndi mana:\n\n\\(\\alpha_p = \\sum w_i \\alpha_i\\)\n\\(\\beta_p = \\sum w_i \\beta_i\\)\n\\(\\sigma_{e_p}^2 = \\sum w_i^2 \\sigma_{e_i}^2\\)\n\nTujuannya: memaksimalkan alpha portofolio (\\(\\alpha_p\\)) dengan memilih bobot (\\(w_i\\)) yang tepat, sambil mengendalikan risiko."
+  },
+  {
+    "objectID": "pertemuan/12-arbitrage-pricing.html",
+    "href": "pertemuan/12-arbitrage-pricing.html",
+    "title": "Teori Pembentukan Harga Arbitrase (APT)",
+    "section": "",
+    "text": "Arbitrage Pricing Theory (APT) dikembangkan oleh Stephen Ross (1976) sebagai alternatif dari CAPM. APT didasarkan pada prinsip bahwa dalam pasar yang efisien, tidak ada peluang arbitrase yang dapat dieksploitasi secara terus-menerus.\n\n\nAPT didasarkan pada tiga hal:\n\nReturn sekuritas dapat dijelaskan oleh sebuah model faktor\nTerdapat cukup banyak sekuritas untuk menghilangkan risiko spesifik dengan diversifikasi\nPasar sekuritas yang berfungsi baik tidak memungkinkan arbitrase secara terus-menerus\n\n\n\n\n\\[R_i = E(R_i) + b_{i1}F_1 + b_{i2}F_2 + \\ldots + b_{ik}F_k + e_i\\]\ndi mana:\n\n\\(R_i\\) = return aktual sekuritas \\(i\\)\n\\(E(R_i)\\) = expected return sekuritas \\(i\\)\n\\(b_{ij}\\) = sensitivitas terhadap faktor \\(j\\)\n\\(F_j\\) = faktor risiko ke-\\(j\\) (deviasi dari nilai yang diharapkan)\n\\(e_i\\) = risiko spesifik"
+  },
+  {
+    "objectID": "pertemuan/12-arbitrage-pricing.html#pengertian",
+    "href": "pertemuan/12-arbitrage-pricing.html#pengertian",
+    "title": "Teori Pembentukan Harga Arbitrase (APT)",
+    "section": "",
+    "text": "Arbitrage Pricing Theory (APT) dikembangkan oleh Stephen Ross (1976) sebagai alternatif dari CAPM. APT didasarkan pada prinsip bahwa dalam pasar yang efisien, tidak ada peluang arbitrase yang dapat dieksploitasi secara terus-menerus.\n\n\nAPT didasarkan pada tiga hal:\n\nReturn sekuritas dapat dijelaskan oleh sebuah model faktor\nTerdapat cukup banyak sekuritas untuk menghilangkan risiko spesifik dengan diversifikasi\nPasar sekuritas yang berfungsi baik tidak memungkinkan arbitrase secara terus-menerus\n\n\n\n\n\\[R_i = E(R_i) + b_{i1}F_1 + b_{i2}F_2 + \\ldots + b_{ik}F_k + e_i\\]\ndi mana:\n\n\\(R_i\\) = return aktual sekuritas \\(i\\)\n\\(E(R_i)\\) = expected return sekuritas \\(i\\)\n\\(b_{ij}\\) = sensitivitas terhadap faktor \\(j\\)\n\\(F_j\\) = faktor risiko ke-\\(j\\) (deviasi dari nilai yang diharapkan)\n\\(e_i\\) = risiko spesifik"
+  },
+  {
+    "objectID": "pertemuan/12-arbitrage-pricing.html#apt",
+    "href": "pertemuan/12-arbitrage-pricing.html#apt",
+    "title": "Teori Pembentukan Harga Arbitrase (APT)",
+    "section": "2 Teori Pembentukan Harga Arbitrase",
+    "text": "2 Teori Pembentukan Harga Arbitrase\nDalam keseimbangan APT, expected return sekuritas berhubungan secara linier dengan sensitivitasnya terhadap faktor-faktor risiko:\n\\[E(R_i) = R_f + \\beta_{i1}\\lambda_1 + \\beta_{i2}\\lambda_2 + \\ldots + \\beta_{ik}\\lambda_k\\]\ndi mana:\n\n\\(R_f\\) = return aset bebas risiko\n\\(\\lambda_j\\) = premi risiko untuk faktor \\(j\\)\n\\(\\beta_{ij}\\) = sensitivitas sekuritas \\(i\\) terhadap faktor \\(j\\)\n\n\n\n\n\n\n\nCatatanArbitrase\n\n\n\nArbitrase adalah strategi memperoleh profit tanpa risiko dan tanpa modal. Jika harga sekuritas tidak konsisten dengan model APT, investor dapat membentuk portofolio arbitrase yang menghasilkan profit positif tanpa risiko.\n\n\n\n2.1 Identifikasi Faktor-Faktor\nBerbagai studi telah mengidentifikasi faktor-faktor berikut:\nChen, Roll, dan Ross mengidentifikasi empat faktor:\n\nTingkat pertumbuhan dalam produksi industri\nTingkat inflasi (diharapkan dan tidak diharapkan)\nRentang antara tingkat bunga jangka panjang dan jangka pendek\nRentang antara obligasi bernilai tinggi dan bernilai rendah\n\nBerry, Brumeister, dan McElroy menambahkan dua faktor:\n\nTingkat pertumbuhan agregat penjualan dalam ekonomi\nTingkat pengembalian dari S&P 500\n\nSalomon Brothers menggunakan lima faktor:\n\nTingkat inflasi\nTingkat pertumbuhan PNB\nTingkat suku bunga\nTingkat perubahan harga minyak\nTingkat pertumbuhan pengeluaran pertahanan"
+  },
+  {
+    "objectID": "pertemuan/12-arbitrage-pricing.html#apt-vs-capm",
+    "href": "pertemuan/12-arbitrage-pricing.html#apt-vs-capm",
+    "title": "Teori Pembentukan Harga Arbitrase (APT)",
+    "section": "3 Perbandingan antara Model APT dan CAPM",
+    "text": "3 Perbandingan antara Model APT dan CAPM\n\n3.1 Persamaan\nKedua model menekankan bahwa expected return tergantung pada:\n\nPengaruh faktor-faktor makroekonomi (risiko sistematis)\nRisiko unik yang dapat didiversifikasi tidak diberi kompensasi\n\n\n\n3.2 Perbedaan\n\n\n\n\n\n\n\n\nAspek\nCAPM\nAPT\n\n\n\n\nJumlah faktor\nSatu faktor (return pasar)\nBanyak faktor\n\n\nAsumsi\nBanyak asumsi ketat\nAsumsi lebih sedikit dan longgar\n\n\nPortofolio pasar\nDiperlukan (true market portfolio)\nTidak diperlukan\n\n\nDasar teori\nKeseimbangan (equilibrium)\nTanpa arbitrase (no-arbitrage)\n\n\nFleksibilitas\nKurang fleksibel\nLebih fleksibel\n\n\n\n\n\n\n\n\n\nPentingKeunggulan APT\n\n\n\nAPT tidak memerlukan identifikasi portofolio pasar yang sebenarnya (yang menjadi kritik utama Roll terhadap CAPM). APT juga memungkinkan banyak sumber risiko sistematis.\n\n\n\n\n3.3 Kelemahan APT\n\nFaktor tidak ditentukan secara eksplisit — teori tidak menentukan faktor apa saja yang relevan\nJumlah faktor tidak pasti — tidak ada panduan berapa jumlah faktor yang optimal\nStabilitas faktor — sensitivitas terhadap faktor dapat berubah dari waktu ke waktu"
+  },
+  {
+    "objectID": "pertemuan/12-arbitrage-pricing.html#penerapan",
+    "href": "pertemuan/12-arbitrage-pricing.html#penerapan",
+    "title": "Teori Pembentukan Harga Arbitrase (APT)",
+    "section": "4 Penerapan APT",
+    "text": "4 Penerapan APT\n\n4.1 Langkah-Langkah Penerapan\n\nIdentifikasi faktor — menggunakan analisis faktor statistik atau teori ekonomi\nEstimasi sensitivitas — regresi return terhadap faktor-faktor yang diidentifikasi\nEstimasi premi risiko — menggunakan regresi cross-sectional\nPerhitungan expected return — aplikasikan model APT\n\n\n\n4.2 Pembentukan Portofolio Arbitrase\nPortofolio arbitrase memiliki karakteristik:\n\nInvestasi nol — tidak memerlukan modal (posisi long dan short saling mengimbangi)\nRisiko nol — sensitivitas terhadap semua faktor sama dengan nol\nProfit positif — menghasilkan return positif\n\n\\[\\sum_{i=1}^{n} w_i = 0 \\quad \\text{(investasi nol)}\\] \\[\\sum_{i=1}^{n} w_i \\beta_{ij} = 0 \\quad \\text{(sensitivitas nol terhadap setiap faktor } j\\text{)}\\] \\[\\sum_{i=1}^{n} w_i E(R_i) &gt; 0 \\quad \\text{(profit positif)}\\]\n\n\n\n\n\n\nTipContoh Arbitrase\n\n\n\nJika ada dua sekuritas dengan sensitivitas faktor yang sama tetapi expected return berbeda, investor dapat membeli yang undervalued dan menjual yang overvalued untuk memperoleh profit tanpa risiko."
+  },
+  {
+    "objectID": "pertemuan/14-waran.html",
+    "href": "pertemuan/14-waran.html",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "",
+    "text": "Waran adalah hak untuk membeli saham biasa pada harga dan waktu yang sudah ditetapkan. Biasanya waran dijual bersamaan dengan surat berharga lain, misalnya obligasi atau saham. Penerbit waran harus memiliki saham yang nantinya dikonversi oleh pemegang waran.\n\n\n\n\n\n\nCatatanWaran sebagai Sweetener\n\n\n\nWaran sering diberikan sebagai pemanis (sweetener) untuk meningkatkan daya tarik penawaran obligasi atau saham. Waran memberikan hak (bukan kewajiban) kepada pemegangnya untuk membeli saham pada harga tertentu."
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#pengertian-waran",
+    "href": "pertemuan/14-waran.html#pengertian-waran",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "",
+    "text": "Waran adalah hak untuk membeli saham biasa pada harga dan waktu yang sudah ditetapkan. Biasanya waran dijual bersamaan dengan surat berharga lain, misalnya obligasi atau saham. Penerbit waran harus memiliki saham yang nantinya dikonversi oleh pemegang waran.\n\n\n\n\n\n\nCatatanWaran sebagai Sweetener\n\n\n\nWaran sering diberikan sebagai pemanis (sweetener) untuk meningkatkan daya tarik penawaran obligasi atau saham. Waran memberikan hak (bukan kewajiban) kepada pemegangnya untuk membeli saham pada harga tertentu."
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#karakteristik",
+    "href": "pertemuan/14-waran.html#karakteristik",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "2 Karakteristik Waran",
+    "text": "2 Karakteristik Waran\nKarakteristik utama waran:\n\nHarga pelaksanaan (exercise/strike price) — harga yang harus dibayar untuk membeli saham\nTanggal kedaluwarsa (expiration date) — batas waktu pelaksanaan waran\nRasio pelaksanaan — jumlah saham yang dapat dibeli per waran\nDapat diperdagangkan — waran dapat dijual terpisah dari obligasi/saham induknya\nLeverage — perubahan kecil pada harga saham menghasilkan perubahan besar pada nilai waran"
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#harga-pasar",
+    "href": "pertemuan/14-waran.html#harga-pasar",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "3 Harga Pasar Awal Obligasi dengan Waran",
+    "text": "3 Harga Pasar Awal Obligasi dengan Waran\nNilai pasar obligasi dengan waran terdiri dari dua komponen:\n\\[\\text{Nilai Obligasi dengan Waran} = \\text{Nilai Obligasi Biasa} + \\text{Nilai Waran}\\]\nNilai obligasi biasa (straight bond value) dihitung dengan mendiskonto arus kas obligasi pada tingkat bunga pasar untuk obligasi sejenis tanpa waran."
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#biaya-komponen",
+    "href": "pertemuan/14-waran.html#biaya-komponen",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "4 Biaya Komponen Obligasi dengan Waran",
+    "text": "4 Biaya Komponen Obligasi dengan Waran\nBiaya modal dari obligasi dengan waran lebih rendah daripada obligasi biasa karena adanya komponen waran sebagai pemanis. Komponen biaya terdiri dari:\n\nBiaya obligasi — tingkat bunga kupon (biasanya lebih rendah dari obligasi biasa)\nBiaya waran — potensi dilusi saham jika waran dilaksanakan"
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#manfaat",
+    "href": "pertemuan/14-waran.html#manfaat",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "5 Manfaat Waran",
+    "text": "5 Manfaat Waran\n\nMemperoleh dana dengan biaya bunga yang lebih rendah (karena waran sebagai sweetener)\nMenunda dilusi saham sampai waran dilaksanakan\nMemberikan fleksibilitas pendanaan bagi perusahaan\nMeningkatkan daya tarik penerbitan obligasi"
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#risiko",
+    "href": "pertemuan/14-waran.html#risiko",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "6 Risiko Waran",
+    "text": "6 Risiko Waran\n\nRisiko dilusi — pelaksanaan waran meningkatkan jumlah saham beredar dan mengurangi EPS\nRisiko waktu — waran memiliki tanggal kedaluwarsa; jika tidak dilaksanakan, nilainya menjadi nol\nRisiko harga — jika harga saham di bawah exercise price, waran tidak bernilai (out of the money)"
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#penilaian",
+    "href": "pertemuan/14-waran.html#penilaian",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "7 Penilaian Waran",
+    "text": "7 Penilaian Waran\n\n7.1 Konsep Penilaian Waran\nNilai waran terdiri dari:\n\nNilai Intrinsik (Intrinsic Value) — selisih antara harga saham dan exercise price\nNilai Waktu (Time Value) — nilai tambahan karena masih ada waktu sebelum kedaluwarsa\n\n\\[\\text{Nilai Waran} = \\text{Nilai Intrinsik} + \\text{Nilai Waktu}\\]\n\n\n7.2 Langkah-Langkah Penghitungan Nilai Waran\nNilai Intrinsik Waran:\n\\[V_w = \\max(P_s - E, \\ 0)\\]\ndi mana:\n\n\\(V_w\\) = nilai intrinsik waran\n\\(P_s\\) = harga pasar saham saat ini\n\\(E\\) = exercise price (harga pelaksanaan)\n\n\n\n\n\n\n\nTipContoh Perhitungan\n\n\n\nHarga saham = Rp5.000, Exercise price = Rp4.000\n\\(V_w = \\text{Rp}5.000 - \\text{Rp}4.000 = \\text{Rp}1.000\\) (in the money)\nJika harga saham = Rp3.500: \\(V_w = \\max(3.500 - 4.000, \\ 0) = 0\\) (out of the money)\n\n\n\n\n7.3 Perhitungan Tingkat Keuntungan Waran\nLeverage waran: Perubahan persentase harga waran dibandingkan perubahan persentase harga saham:\n\\[\\text{Leverage} = \\frac{\\%\\Delta \\text{Harga Waran}}{\\%\\Delta \\text{Harga Saham}}\\]"
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#sekuritas-konvertibel",
+    "href": "pertemuan/14-waran.html#sekuritas-konvertibel",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "8 Sekuritas Konvertibel",
+    "text": "8 Sekuritas Konvertibel\n\n8.1 Karakteristik Sekuritas Konvertibel\nSekuritas konvertibel (convertible securities) adalah obligasi atau saham preferen yang dapat ditukar (dikonversi) menjadi saham biasa pada harga dan waktu tertentu. Karakteristiknya:\n\nMemberikan pendapatan tetap (bunga/dividen) sebelum konversi\nMemberikan potensi capital gain melalui konversi ke saham biasa\nMemiliki floor value = nilai sebagai obligasi biasa\n\n\n\n8.2 Rasio Konversi dan Harga Konversi\nRasio Konversi (Conversion Ratio):\n\\[CR = \\frac{\\text{Nilai Nominal Obligasi}}{\\text{Harga Konversi}}\\]\nHarga Konversi (Conversion Price):\n\\[CP = \\frac{\\text{Nilai Nominal Obligasi}}{\\text{Rasio Konversi}}\\]\n\n\n\n\n\n\nTipContoh\n\n\n\nObligasi konvertibel dengan nilai nominal Rp1.000.000 dan rasio konversi 100:\n\\(CP = \\frac{1.000.000}{100} = \\text{Rp}10.000\\) per saham\n\n\n\n\n8.3 Biaya Modal Konvertibel\nBiaya modal obligasi konvertibel biasanya lebih rendah dari obligasi biasa karena investor mendapat opsi konversi sebagai kompensasi.\n\n\n8.4 Nilai Konversi (Conversion Value)\n\\[\\text{Nilai Konversi} = \\text{Rasio Konversi} \\times \\text{Harga Saham Saat Ini}\\]\n\n\n\n\n\n\nPentingKeputusan Konversi\n\n\n\nKonversi menguntungkan jika Nilai Konversi &gt; Harga Pasar Obligasi. Investor akan menunda konversi selama pendapatan dari obligasi (kupon) lebih besar dari dividen saham yang akan diterima."
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#pelaporan-laba",
+    "href": "pertemuan/14-waran.html#pelaporan-laba",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "9 Pelaporan Laba dengan Waran/Konvertibel",
+    "text": "9 Pelaporan Laba dengan Waran/Konvertibel\nJika perusahaan memiliki waran atau sekuritas konvertibel yang beredar, maka:\n\nBasic EPS — dihitung berdasarkan jumlah saham yang beredar saat ini\nDiluted EPS — dihitung dengan mengasumsikan semua waran dan konvertibel telah dilaksanakan/dikonversi\n\n\\[\\text{Diluted EPS} = \\frac{\\text{Laba Bersih + Bunga Konvertibel (setelah pajak)}}{\\text{Saham Beredar + Saham dari Konversi + Saham dari Waran}}\\]"
+  },
+  {
+    "objectID": "pertemuan/14-waran.html#covered-warrant",
+    "href": "pertemuan/14-waran.html#covered-warrant",
+    "title": "Waran dan Sekuritas Konvertibel",
+    "section": "10 Covered Warrant",
+    "text": "10 Covered Warrant\n\n10.1 Pengertian Covered Warrant\nCovered warrant adalah waran yang diterbitkan oleh pihak ketiga (bukan oleh perusahaan yang sahamnya menjadi underlying), biasanya oleh lembaga keuangan atau perusahaan sekuritas.\n\n\n10.2 Karakteristik Covered Warrant\n\nDiterbitkan oleh pihak ketiga (bukan emiten saham)\nMenggunakan saham yang sudah beredar sebagai underlying\nTidak menyebabkan dilusi saham perusahaan\nBiasanya berjangka waktu lebih pendek dari waran biasa\nDapat berupa tipe call (hak beli) atau put (hak jual)\n\n\n\n10.3 Perbedaan Covered Warrant dan Opsi\n\n\n\n\n\n\n\n\nAspek\nCovered Warrant\nOpsi\n\n\n\n\nPenerbit\nLembaga keuangan\nSiapa saja di bursa opsi\n\n\nStandarisasi\nKurang standar\nSangat standar\n\n\nJangka waktu\nLebih panjang (6 bulan–2 tahun)\nLebih pendek (1–3 bulan)\n\n\nPerdagangan\nBursa efek\nBursa opsi\n\n\n\n\n\n10.4 Faktor-Faktor yang Mempengaruhi Covered Warrant\n\nHarga saham underlying — semakin tinggi, nilai call warrant semakin tinggi\nHarga pelaksanaan — semakin rendah, nilai call warrant semakin tinggi\nWaktu jatuh tempo — semakin lama, nilai warrant semakin tinggi\nVolatilitas — semakin tinggi, nilai warrant semakin tinggi\nTingkat suku bunga — mempengaruhi time value dari warrant"
+  }
+]

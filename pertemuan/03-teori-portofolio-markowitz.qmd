@@ -1,0 +1,157 @@
+---
+title: "Teori Portofolio dengan Pendekatan Markowitz"
+subtitle: "Pertemuan 03 — BAB III"
+description: "Memahami teori portofolio, komponen portofolio, konsep dasar return dan risiko portofolio, serta diversifikasi."
+---
+
+## Pengertian Teori Portofolio {#pengertian}
+
+Teori portofolio merupakan teori yang menganalisis bagaimana investor rasional menggunakan diversifikasi untuk mengoptimalkan portofolio investasinya dan bagaimana aset berisiko seharusnya dihargai.
+
+## Komponen Portofolio {#komponen}
+
+### Saham
+
+Saham adalah tanda bukti penyertaan kepemilikan modal/dana pada suatu perusahaan. Pemilik saham disebut *shareholder* atau *stockholder*.
+
+**Jenis-jenis saham:**
+
+a. **Ditinjau dari hak tagih/klaim:**
+   - *Common stock* (saham biasa) — kewajiban terbatas, kerugian maksimum sebesar investasi
+   - *Preferred stock* (saham preferen) — pembayaran dividen lebih diprioritaskan
+
+b. **Ditinjau dari cara peralihannya:**
+   - *Bearer stocks* (saham atas unjuk) — tidak tertulis nama pemilik, mudah dipindahtangankan
+   - *Registered stocks* (saham atas nama) — tertulis jelas nama pemilik
+
+c. **Ditinjau dari kinerja perdagangan:**
+   - *Blue-chip stocks* — reputasi tinggi, pendapatan stabil, konsisten membayar dividen
+   - *Growth stocks* — pertumbuhan laba cukup baik secara cepat
+
+**Manfaat investasi saham:**
+
+- **Dividen** — bagian keuntungan perusahaan (dividen tunai dan dividen saham)
+- **Capital Gain** — keuntungan dari selisih harga jual yang lebih tinggi dari harga beli
+
+### Reksa Dana
+
+Reksa dana adalah wadah yang dipergunakan untuk menghimpun dana dari masyarakat pemodal untuk selanjutnya diinvestasikan dalam portofolio efek oleh manajer investasi. Jenis reksa dana:
+
+- Reksa Dana Pasar Uang
+- Reksa Dana Pendapatan Tetap
+- Reksa Dana Campuran
+- Reksa Dana Saham
+
+### Obligasi
+
+Obligasi adalah surat utang jangka menengah-panjang yang dapat dipindahtangankan. Obligasi berisi janji dari pihak penerbit untuk membayar imbalan berupa bunga pada periode tertentu dan melunasi pokok utang pada waktu yang telah ditentukan.
+
+### Waran
+
+Waran adalah hak untuk membeli saham baru pada harga tertentu pada waktu tertentu. Waran merupakan *sweetener* yang diberikan emiten untuk menarik minat investor membeli obligasi atau saham.
+
+## Konsep-Konsep Dasar dalam Teori Portofolio {#konsep-dasar}
+
+### Portofolio yang Efisien dan Optimal
+
+::: {.callout-important}
+## Portofolio Efisien vs Optimal
+- **Portofolio Efisien** — portofolio yang memberikan return tertinggi pada tingkat risiko tertentu, atau risiko terendah pada tingkat return tertentu.
+- **Portofolio Optimal** — portofolio yang dipilih investor dari sekumpulan portofolio efisien sesuai preferensi risiko investor.
+:::
+
+### Fungsi Kegunaan dan Kurva Indiferen
+
+Fungsi kegunaan (*utility function*) menggambarkan preferensi investor terhadap risiko dan return. **Kurva indiferen** menunjukkan kombinasi return dan risiko yang memberikan tingkat kepuasan yang sama bagi investor.
+
+### Aktiva Berisiko dan Aktiva Bebas Risiko
+
+- **Aktiva berisiko** — aktiva yang return aktualnya di masa depan masih mengandung ketidakpastian
+- **Aktiva bebas risiko** (*risk-free asset*) — aktiva yang return-nya di masa depan dapat dipastikan (contoh: SBI, obligasi pemerintah)
+
+## Mengukur Return yang Diharapkan {#return-portofolio}
+
+### Return Portofolio Periode Tunggal
+
+Return portofolio periode tunggal dihitung sebagai berikut:
+
+$$R_p = \frac{V_1 - V_0}{V_0}$$
+
+di mana:
+
+- $R_p$ = return portofolio
+- $V_1$ = nilai pasar portofolio pada akhir periode
+- $V_0$ = nilai pasar portofolio pada awal periode
+
+### Return yang Diharapkan dari Portofolio Aktiva Berisiko
+
+Return yang diharapkan (*expected return*) dari portofolio merupakan rata-rata tertimbang dari return yang diharapkan masing-masing aktiva:
+
+$$E(R_p) = \sum_{i=1}^{n} w_i \cdot E(R_i)$$
+
+di mana:
+
+- $E(R_p)$ = return yang diharapkan dari portofolio
+- $w_i$ = proporsi dana yang diinvestasikan pada aktiva ke-$i$
+- $E(R_i)$ = return yang diharapkan dari aktiva ke-$i$
+- $n$ = jumlah aktiva dalam portofolio
+
+::: {.callout-tip}
+## Contoh Perhitungan
+Jika portofolio terdiri dari 60% saham A (expected return 12%) dan 40% saham B (expected return 8%), maka:
+
+$E(R_p) = 0{,}60 \times 12\% + 0{,}40 \times 8\% = 7{,}2\% + 3{,}2\% = 10{,}4\%$
+:::
+
+## Risiko Portofolio {#risiko-portofolio}
+
+### Standar Deviasi
+
+Standar deviasi mengukur penyebaran return aktual dari return rata-rata:
+
+$$\sigma = \sqrt{\frac{\sum_{i=1}^{n}(R_i - \bar{R})^2}{n-1}}$$
+
+### Risiko Portofolio Dua Aktiva
+
+Risiko (varians) portofolio yang terdiri dari dua aktiva:
+
+$$\sigma_p^2 = w_A^2 \sigma_A^2 + w_B^2 \sigma_B^2 + 2 w_A w_B \sigma_A \sigma_B \rho_{AB}$$
+
+di mana:
+
+- $w_A, w_B$ = proporsi investasi pada aktiva A dan B
+- $\sigma_A, \sigma_B$ = standar deviasi return aktiva A dan B
+- $\rho_{AB}$ = koefisien korelasi antara return aktiva A dan B
+
+::: {.callout-note}
+## Pengaruh Korelasi
+- $\rho = +1$ → tidak ada manfaat diversifikasi
+- $\rho = 0$ → diversifikasi mengurangi risiko
+- $\rho = -1$ → diversifikasi sempurna, risiko bisa dihilangkan
+:::
+
+### Risiko Portofolio Lebih dari Dua Aktiva
+
+Untuk portofolio dengan $n$ aktiva:
+
+$$\sigma_p^2 = \sum_{i=1}^{n} \sum_{j=1}^{n} w_i w_j \sigma_{ij}$$
+
+di mana $\sigma_{ij}$ adalah kovarians antara return aktiva $i$ dan $j$.
+
+## Diversifikasi Portofolio {#diversifikasi}
+
+Diversifikasi adalah strategi menempatkan dana pada beberapa aktiva yang berbeda untuk mengurangi risiko. Prinsip utamanya:
+
+1. **Diversifikasi sederhana** (*random/naive diversification*) — membentuk portofolio dengan banyak aktiva secara acak
+2. **Diversifikasi Markowitz** — mempertimbangkan korelasi antar aktiva untuk membentuk portofolio optimal
+
+::: {.callout-important}
+## Efficient Frontier
+Himpunan portofolio efisien membentuk garis yang disebut **efficient frontier** (batas efisien). Semua portofolio yang terletak pada efficient frontier merupakan portofolio yang efisien. Investor memilih portofolio pada titik singgung antara kurva indiferen dengan efficient frontier.
+:::
+
+Dengan meningkatnya jumlah aktiva dalam portofolio:
+
+- Risiko unik (*unsystematic risk*) semakin berkurang
+- Risiko portofolio mendekati risiko pasar (*systematic risk*)
+- Risiko pasar tidak dapat dihilangkan melalui diversifikasi

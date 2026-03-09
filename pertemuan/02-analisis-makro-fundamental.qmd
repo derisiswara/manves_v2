@@ -1,0 +1,121 @@
+---
+title: "Analisis Makroekonomi, Fundamental, dan Teknikal"
+subtitle: "Pertemuan 02 — BAB II"
+description: "Memahami analisis makroekonomi, analisis fundamental, dan analisis teknikal sebagai pendekatan dalam pengambilan keputusan investasi."
+---
+
+## Analisis Makro {#analisis-makro}
+
+### Pengertian dan Konsep Analisis Makro
+
+Makroekonomi berfokus pada perilaku dan kebijakan ekonomi yang dapat mempengaruhi tingkat konsumsi dan investasi, neraca perdagangan, faktor-faktor perubahan harga dan upah, kebijakan fiskal dan moneter, jumlah uang beredar, tingkat suku bunga, dan jumlah utang negara.
+
+Kondisi makro perekonomian suatu negara merupakan salah satu faktor yang dapat mempengaruhi kinerja perusahaan-perusahaan yang ada di negara tersebut (Samsul, 2008).
+
+### Faktor Makroekonomi
+
+Faktor makroekonomi yang secara langsung mempengaruhi kinerja saham maupun perusahaan:
+
+1. Tingkat bunga umum domestik
+2. Tingkat inflasi
+3. Peraturan perpajakan
+4. Kebijakan khusus pemerintah terkait perusahaan tertentu
+5. Kurs valuta asing
+6. Tingkat bunga pinjaman luar negeri
+7. Kondisi perekonomian internasional
+8. Siklus ekonomi
+9. Faham ekonomi
+10. Peredaran uang
+
+::: {.callout-tip}
+## Peran Pasar Modal
+Pasar modal menjalankan dua fungsi: (1) sarana bagi pendanaan usaha, dan (2) sarana bagi perusahaan untuk mendapatkan dana dari masyarakat pemodal. Pasar modal merupakan indikator kemajuan perekonomian suatu negara.
+:::
+
+## Analisis Fundamental {#analisis-fundamental}
+
+### Pengertian dan Konsep Analisis Fundamental
+
+Analisis fundamental mikro melakukan analisis historis atas kekuatan suatu perusahaan (*company analysis*). Data historis mencerminkan keadaan keuangan yang telah lalu dan digunakan sebagai dasar memproyeksikan keadaan keuangan di masa depan.
+
+**Tujuan analisis fundamental:**
+
+- Menganalisis kinerja perusahaan (kekuatan dan kelemahan)
+- Mengidentifikasi kecenderungan dan mengevaluasi efisiensi operasional
+- Memahami sifat dasar dan karakter operasional perusahaan
+
+### Karakteristik dan Prinsip Analisis Fundamental
+
+Analisis fundamental menggunakan data-data fundamental dan faktor-faktor eksternal yang berhubungan dengan perusahaan. Data fundamental meliputi data keuangan, data pangsa pasar, siklus bisnis, dan sejenisnya.
+
+### Rasio-Rasio Keuangan Penting
+
+Dalam analisis fundamental, beberapa rasio keuangan yang sering digunakan:
+
+| Rasio | Fungsi |
+|---|---|
+| **EPS** (*Earnings Per Share*) | Mengukur laba bersih per lembar saham |
+| **PER** (*Price Earnings Ratio*) | Perbandingan harga pasar saham terhadap laba per saham |
+| **PBV** (*Price to Book Value*) | Perbandingan harga pasar terhadap nilai buku |
+| **ROE** (*Return on Equity*) | Mengukur kemampuan perusahaan menghasilkan laba dari ekuitas |
+| **DER** (*Debt to Equity Ratio*) | Mengukur proporsi utang terhadap ekuitas |
+
+### Pendekatan dalam Analisis Fundamental
+
+1. **Pendekatan Top-Down** — dimulai dari analisis ekonomi makro → analisis industri → analisis perusahaan
+2. **Pendekatan Bottom-Up** — dimulai dari analisis perusahaan → industri → makro
+
+## Analisis Teknikal {#analisis-teknikal}
+
+### Pengertian dan Konsep Analisis Teknikal
+
+Analisis teknikal merupakan suatu teknik analisis yang menggunakan data atau catatan mengenai pasar itu sendiri untuk berusaha mengakses permintaan dan penawaran suatu saham tertentu atau pasar secara keseluruhan.
+
+Pendekatan analisis teknikal didasarkan pada data perubahan harga saham di masa lalu sebagai upaya untuk memperkirakan harga saham di masa mendatang.
+
+::: {.callout-note}
+## Perbedaan Fundamental vs Teknikal
+- **Analisis Fundamental** → menganalisis *apa yang seharusnya* terjadi (nilai intrinsik)
+- **Analisis Teknikal** → menganalisis *apa yang sedang* terjadi (pola harga dan volume)
+:::
+
+### Fungsi Analisis Teknikal
+
+1. Mengidentifikasi tren harga pasar (*trend identification*)
+2. Menentukan waktu yang tepat untuk membeli/menjual (*timing*)
+3. Mengukur kekuatan pergerakan harga (*momentum*)
+
+### Indikator Teknis
+
+Beberapa indikator teknis yang umum digunakan:
+
+- **Moving Average (MA)** — rata-rata bergerak harga dalam periode tertentu
+- **Relative Strength Index (RSI)** — mengukur kecepatan dan perubahan pergerakan harga
+- **Moving Average Convergence Divergence (MACD)** — menunjukkan hubungan antara dua moving average
+- **Bollinger Bands** — mengukur volatilitas harga
+- **Volume** — jumlah saham yang diperdagangkan
+
+### Tipe Analisis Teknikal
+
+1. **Chart Analysis** — analisis berdasarkan grafik harga (*line chart, bar chart, candlestick*)
+2. **Technical Indicator Analysis** — analisis menggunakan indikator-indikator teknis
+3. **Pattern Recognition** — pengenalan pola-pola pergerakan harga
+
+### Hal-Hal Penting dalam Analisis Teknikal
+
+- **Support** — level harga di mana permintaan cukup kuat untuk menghentikan penurunan harga
+- **Resistance** — level harga di mana penawaran cukup kuat untuk menghentikan kenaikan harga
+- **Trend** — arah pergerakan harga (uptrend, downtrend, sideways)
+- **Volume** — konfirmasi kekuatan pergerakan harga
+
+### Istilah-Istilah dalam Analisis Teknikal
+
+| Istilah | Penjelasan |
+|---|---|
+| **Bullish** | Kondisi pasar yang cenderung naik |
+| **Bearish** | Kondisi pasar yang cenderung turun |
+| **Overbought** | Harga sudah terlalu tinggi dan berpotensi turun |
+| **Oversold** | Harga sudah terlalu rendah dan berpotensi naik |
+| **Breakout** | Harga menembus level support atau resistance |
+| **Reversal** | Pembalikan arah tren |
+| **Consolidation** | Pergerakan harga dalam range yang sempit |

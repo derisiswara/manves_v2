@@ -1,0 +1,137 @@
+---
+title: "Evaluasi Kinerja Portofolio"
+subtitle: "Pertemuan 13 — BAB XII"
+description: "Memahami konsep evaluasi kinerja portofolio, mengukur return portofolio, dan ukuran kinerja yang disesuaikan dengan risiko (Sharpe, Treynor, Jensen)."
+---
+
+## Pengertian dan Konsep Evaluasi Kinerja Portofolio {#pengertian}
+
+Evaluasi kinerja portofolio merupakan proses mengukur dan membandingkan return yang diperoleh portofolio dengan return yang diharapkan. Evaluasi ini tidak hanya memperhatikan return yang dihasilkan, tetapi juga **risiko yang dihadapi** dalam memperoleh return tersebut.
+
+::: {.callout-important}
+## Tujuan Evaluasi
+1. Menentukan apakah kinerja portofolio sudah sesuai dengan tujuan investasi
+2. Membandingkan kinerja portofolio dengan benchmark
+3. Menilai kemampuan manajer investasi
+4. Memberikan dasar untuk perbaikan strategi investasi
+:::
+
+## Kerangka Pikir Evaluasi Kinerja Portofolio {#kerangka-pikir}
+
+Evaluasi kinerja portofolio harus mempertimbangkan:
+
+1. **Tingkat return** — berapa return yang dihasilkan?
+2. **Tingkat risiko** — berapa besar risiko yang diambil?
+3. **Benchmark** — apa standar pembandingnya? (misalnya IHSG, indeks sektoral)
+4. **Periode evaluasi** — seberapa lama kinerja dievaluasi?
+
+### Pendekatan Evaluasi
+
+- **Evaluasi absolut** — menilai return portofolio secara mandiri
+- **Evaluasi relatif** — membandingkan dengan benchmark atau portofolio lain
+- **Risk-adjusted evaluation** — menyesuaikan return dengan risiko yang ditanggung
+
+## Mengukur Tingkat Return Portofolio {#return-portofolio}
+
+### Holding Period Return (HPR)
+
+$$HPR = \frac{V_1 - V_0 + D}{V_0}$$
+
+di mana:
+
+- $V_1$ = nilai portofolio akhir periode
+- $V_0$ = nilai portofolio awal periode
+- $D$ = distribusi (dividen, bunga) selama periode
+
+### Time-Weighted Rate of Return (TWR)
+
+TWR mengukur return yang independen dari aliran dana masuk/keluar:
+
+$$TWR = \left[\prod_{t=1}^{n}(1 + R_t)\right]^{1/n} - 1$$
+
+Metode ini lebih tepat untuk mengevaluasi kinerja **manajer investasi** karena tidak terpengaruh oleh keputusan investor untuk menambah atau menarik dana.
+
+### Money-Weighted Rate of Return (MWR)
+
+MWR memperhitungkan waktu dan besarnya arus kas, setara dengan *Internal Rate of Return* (IRR) dari portofolio.
+
+## Ukuran Kinerja Risk-Adjusted Performance {#risk-adjusted}
+
+### Indeks Sharpe
+
+**Indeks Sharpe** mengukur *excess return* per unit **risiko total** (standar deviasi):
+
+$$S_p = \frac{R_p - R_f}{\sigma_p}$$
+
+di mana:
+
+- $S_p$ = Indeks Sharpe portofolio
+- $R_p$ = rata-rata return portofolio
+- $R_f$ = rata-rata return aset bebas risiko
+- $\sigma_p$ = standar deviasi return portofolio
+
+::: {.callout-note}
+## Interpretasi Indeks Sharpe
+- Semakin **tinggi** nilai Sharpe → semakin **baik** kinerja portofolio
+- Sharpe mengukur *reward per unit of total risk*
+- Cocok untuk investor yang **belum terdiversifikasi** (total risiko relevan)
+:::
+
+::: {.callout-tip}
+## Contoh Perhitungan Sharpe
+| | Portofolio A | Portofolio B |
+|---|---|---|
+| Return rata-rata | 15% | 12% |
+| Standar deviasi | 20% | 10% |
+| Risk-free rate | 5% | 5% |
+| **Indeks Sharpe** | (15−5)/20 = **0,50** | (12−5)/10 = **0,70** |
+
+Portofolio B memiliki kinerja **lebih baik** menurut Indeks Sharpe karena memberikan return per unit risiko yang lebih tinggi.
+:::
+
+### Indeks Treynor
+
+**Indeks Treynor** mengukur *excess return* per unit **risiko sistematis** (beta):
+
+$$T_p = \frac{R_p - R_f}{\beta_p}$$
+
+di mana:
+
+- $T_p$ = Indeks Treynor portofolio
+- $\beta_p$ = beta portofolio
+
+::: {.callout-note}
+## Interpretasi Indeks Treynor
+- Semakin **tinggi** nilai Treynor → semakin **baik** kinerja portofolio
+- Treynor mengukur *reward per unit of systematic risk*
+- Cocok untuk investor yang sudah **terdiversifikasi** (hanya risiko sistematis yang relevan)
+:::
+
+### Indeks Jensen (Jensen's Alpha)
+
+**Jensen's Alpha** mengukur selisih antara return aktual portofolio dengan return yang diharapkan menurut CAPM:
+
+$$\alpha_p = R_p - [R_f + \beta_p(R_m - R_f)]$$
+
+di mana:
+
+- $\alpha_p$ = Jensen's Alpha
+- $R_p$ = return aktual portofolio
+- $R_f + \beta_p(R_m - R_f)$ = return yang diharapkan menurut CAPM
+
+::: {.callout-note}
+## Interpretasi Jensen's Alpha
+- $\alpha_p > 0$ → portofolio ***outperform*** benchmark (kinerja di atas yang diharapkan)
+- $\alpha_p = 0$ → portofolio sesuai dengan yang diharapkan
+- $\alpha_p < 0$ → portofolio ***underperform*** benchmark (kinerja di bawah yang diharapkan)
+:::
+
+## Perbandingan Tiga Ukuran Kinerja {#perbandingan}
+
+| Aspek | Sharpe | Treynor | Jensen |
+|---|---|---|---|
+| **Ukuran risiko** | Risiko total ($\sigma$) | Risiko sistematis ($\beta$) | Risiko sistematis ($\beta$) |
+| **Cocok untuk** | Portofolio tunggal / belum diversifikasi | Portofolio terdiversifikasi | Portofolio terdiversifikasi |
+| **Hasil** | Rasio | Rasio | Selisih return (%) |
+| **Benchmark** | Bandingkan antar portofolio | Bandingkan antar portofolio | Bandingkan dengan nol |
+| **Dasar teori** | CML | SML | SML / CAPM |
