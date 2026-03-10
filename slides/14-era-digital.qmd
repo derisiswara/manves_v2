@@ -1,0 +1,211 @@
+---
+title: "Investasi di Era Digital & Financial Plan"
+subtitle: "Manajemen Investasi — Pertemuan 14"
+author: "EKM 19608 — Perbanas Institute"
+format:
+  revealjs:
+    theme: moon
+    slide-number: true
+    transition: slide
+    chalkboard: true
+    footer: "Manajemen Investasi | Pertemuan 14"
+    css: slides-style.css
+    smaller: false
+    scrollable: true
+---
+
+## Agenda Pertemuan Terakhir {.center}
+
+1. Fintech & Investasi Digital
+2. Robo-Advisor & P2P Lending
+3. Kripto: Halal atau Haram?
+4. Investasi ESG & Syariah
+5. Financial Plan Pribadi
+6. Rangkuman Semester
+
+---
+
+## Revolusi Fintech Investasi 🚀
+
+| Platform | Fungsi |
+|---|---|
+| **Bibit / Ajaib** | Reksadana & saham |
+| **Bareksa** | Reksadana & SBN |
+| **Stockbit** | Saham & komunitas |
+| **Pluang** | Multi-aset (emas, saham US) |
+| **e-SBN (Kemenkeu)** | Obligasi negara retail |
+
+. . .
+
+> Investasi kini bisa dimulai dari **Rp 10.000** — tidak ada alasan menunda!
+
+---
+
+## Robo-Advisor 🤖
+
+> Algoritma yang **otomatis** memilih & merebalancing portofolio
+
+### Cara Kerja
+1. Isi profil risiko (kuesioner)
+2. Sistem rekomendasikan alokasi
+3. Otomatis rebalancing berkala
+
+. . .
+
+### Contoh di Indonesia
+- **Bibit** → robo-advisor reksadana
+- **Ajaib Reksa** → serupa
+- Cocok untuk: pemula, yang tidak punya waktu analisis
+
+---
+
+## P2P Lending ⚠️
+
+| Aspek | Keterangan |
+|---|---|
+| Return | Tinggi (8–18% p.a.) |
+| Risiko | **SANGAT TINGGI** — gagal bayar |
+| Regulasi | OJK (pastikan terdaftar) |
+| Tips | Diversifikasi ke banyak peminjam |
+
+. . .
+
+### Peringatan
+- Banyak platform **ilegal** → cek di OJK!
+- Tidak ada jaminan pengembalian
+- Bukan pengganti tabungan/deposito
+
+---
+
+## Kripto: Status di Indonesia 🪙
+
+:::: {.columns}
+::: {.column width="50%"}
+### Legal ✅
+- Sebagai **komoditas** (diawasi Bappebti/OJK)
+- Platform resmi: Tokocrypto, Indodax, Pintu
+
+### Bukan Alat Pembayaran ❌
+- Tidak boleh untuk transaksi jual-beli
+:::
+::: {.column width="50%"}
+### Risiko 🚨
+- Volatilitas **ekstrem** (>50% dalam sebulan)
+- Tidak ada underlying value (untuk sebagian besar koin)
+- Penipuan & rug pull
+:::
+::::
+
+. . .
+
+> Kripto = **spekulasi tinggi**, bukan investasi inti portofolio
+
+---
+
+## Investasi ESG 🌿
+
+> **E**nvironmental, **S**ocial, **G**overnance
+
+| Pilar | Contoh Kriteria |
+|---|---|
+| Environment | Emisi karbon, energi bersih |
+| Social | Hak pekerja, diversity |
+| Governance | Transparansi, anti-korupsi |
+
+. . .
+
+### Di Indonesia
+- **Indeks ESG IDX** — saham-saham ESG-rated
+- Reksadana ESG mulai bermunculan
+- Tren global: investor besar **wajib** pertimbangkan ESG
+
+---
+
+## Investasi Syariah ☪️
+
+| Aspek | Keterangan |
+|---|---|
+| Saham | **Jakarta Islamic Index (JII)** |
+| Obligasi | **Sukuk** (negara & korporasi) |
+| Reksadana | Reksadana syariah |
+| Prinsip | Bebas riba, gharar, maysir |
+
+. . .
+
+- Diawasi oleh **DPS** (Dewan Pengawas Syariah)
+- Return **kompetitif** — tidak kalah dari konvensional
+
+---
+
+## Financial Plan: Aturan 50-30-20 💰
+
+| Alokasi | Peruntukan | Contoh (Gaji 5 jt) |
+|:---:|---|:---:|
+| **50%** | Kebutuhan pokok | 2,5 jt |
+| **30%** | Keinginan | 1,5 jt |
+| **20%** | Tabungan & investasi | 1,0 jt |
+
+. . .
+
+### Prioritas Investasi
+1. 💊 Dana darurat (3–6 bulan pengeluaran)
+2. 🛡️ Asuransi kesehatan
+3. 📈 Investasi jangka panjang
+4. 🎯 Tujuan spesifik (DP rumah, pendidikan)
+
+---
+
+## Proyek Akhir: Rencana Investasi Rp 50 Juta 🎓
+
+**Kelompok (3–4 orang)**
+
+| Komponen | Bobot |
+|---|:---:|
+| Profil risiko anggota | 15% |
+| Pemilihan aset & alokasi | 25% |
+| Analisis fundamental/teknikal | 25% |
+| Evaluasi risiko & mitigasi | 15% |
+| Presentasi & pertahanan argumen | 20% |
+
+. . .
+
+> Presentasi **10 menit** + tanya jawab **5 menit**
+> Anggota bisa ditanya langsung tentang kontribusinya!
+
+---
+
+## Rangkuman Semester 📚 {.smaller}
+
+| Minggu | Topik | Skill Utama |
+|:---:|---|---|
+| 1 | Kenapa Investasi | Peta keuangan pribadi |
+| 2 | Produk Investasi | Perbandingan risk-return |
+| 3 | Pasar Modal | Simulasi order |
+| 4 | Return & Risiko | Hitung return & σ |
+| 5 | Diversifikasi | Bangun portofolio |
+| 6 | Laporan Keuangan | Baca rasio |
+| 7 | Analisis Fundamental | Valuasi saham |
+| 9 | Analisis Teknikal | Baca grafik |
+| 10 | Reksadana & ETF | Pilih reksadana |
+| 11 | Obligasi | Hitung YTM |
+| 12 | Derivatif | Hedging case |
+| 13 | Evaluasi & Behavioral | Sharpe Ratio & bias |
+| 14 | Era Digital & Plan | Financial plan |
+
+---
+
+## Pesan Penutup 🎯 {.center}
+
+> **Investasi terbaik adalah investasi pada diri sendiri.**
+> Pengetahuan dari kuliah ini = pondasi keuangan seumur hidup.
+
+. . .
+
+### 3 Prinsip Abadi:
+1. **Mulai sedini mungkin** — waktu = aset terbesar
+2. **Diversifikasi** — jangan taruh telur di satu keranjang
+3. **Disiplin** — konsistensi mengalahkan timing
+
+. . .
+
+> Terima kasih & sukses selalu! 🙏

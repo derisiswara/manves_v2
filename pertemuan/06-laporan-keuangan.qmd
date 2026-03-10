@@ -1,0 +1,157 @@
+---
+title: "Membaca Laporan Keuangan untuk Investasi"
+subtitle: "Pertemuan 06"
+description: "Laporan keuangan 101, rasio keuangan kunci, cara baca laporan emiten, red flag, dan latihan perbandingan."
+---
+
+## Laporan Keuangan 101 {#lap-keuangan}
+
+Sebelum membeli saham, investor harus bisa **membaca laporan keuangan** perusahaan. Ini adalah "rapor" perusahaan yang menunjukkan kondisi keuangannya.
+
+### Tiga Laporan Utama
+
+| Laporan | Apa yang Ditunjukkan | Analogi |
+|---------|---------------------|---------|
+| **Neraca (Balance Sheet)** | Posisi aset, utang, dan ekuitas pada satu titik waktu | "Foto keuangan" perusahaan |
+| **Laba Rugi (Income Statement)** | Pendapatan, biaya, dan laba selama satu periode | "Rapor semester" perusahaan |
+| **Arus Kas (Cash Flow)** | Aliran uang masuk dan keluar | "Rekening koran" perusahaan |
+
+### Mana yang Paling Penting untuk Investor?
+
+- **Laba Rugi** → apakah perusahaan menghasilkan uang?
+- **Neraca** → apakah perusahaan sehat secara finansial?
+- **Arus Kas** → apakah perusahaan benar-benar menerima uang tunai?
+
+::: {.callout-tip}
+## Tips
+Perusahaan bisa menunjukkan laba besar di laporan laba rugi, tapi jika arus kasnya negatif, itu tanda bahaya. **Cash is king!**
+:::
+
+## Rasio Keuangan Kunci {#rasio-keuangan}
+
+Rasio keuangan membantu kita **membandingkan** perusahaan secara apple-to-apple, terlepas dari ukuran perusahaan.
+
+### 1. Return on Equity (ROE)
+
+$$\text{ROE} = \frac{\text{Laba Bersih}}{\text{Ekuitas}} \times 100\%$$
+
+- Mengukur **seberapa efisien** perusahaan menggunakan modal pemegang saham
+- ROE > 15% = bagus | ROE > 20% = sangat bagus
+- Contoh: BBCA ROE ~20% → setiap Rp 100 modal menghasilkan Rp 20 laba
+
+### 2. Return on Assets (ROA)
+
+$$\text{ROA} = \frac{\text{Laba Bersih}}{\text{Total Aset}} \times 100\%$$
+
+- Mengukur **efisiensi penggunaan seluruh aset**
+- ROA > 5% = bagus untuk kebanyakan sektor
+
+### 3. Debt to Equity Ratio (DER)
+
+$$\text{DER} = \frac{\text{Total Utang}}{\text{Ekuitas}}$$
+
+- Mengukur **proporsi utang** terhadap modal sendiri
+- DER < 1 = utang lebih kecil dari modal (relatif aman)
+- DER > 2 = perusahaan sangat bergantung pada utang (hati-hati)
+
+::: {.callout-warning}
+## Pengecualian
+Perusahaan perbankan biasanya memiliki DER tinggi (>5) karena **bisnis intinya adalah mengelola uang orang lain**. Bandingkan DER dengan perusahaan **sejenis/satu sektor**.
+:::
+
+### 4. Net Profit Margin (NPM)
+
+$$\text{NPM} = \frac{\text{Laba Bersih}}{\text{Pendapatan}} \times 100\%$$
+
+- Mengukur berapa persen **pendapatan yang menjadi laba**
+- NPM > 10% = bagus | NPM > 20% = sangat bagus
+
+### 5. Price to Earnings Ratio (PER)
+
+$$\text{PER} = \frac{\text{Harga Saham}}{\text{Earnings per Share (EPS)}}$$
+
+- Mengukur **berapa kali lipat** harga saham dibanding labanya
+- PER rendah → saham *relatif* murah | PER tinggi → saham *relatif* mahal
+- Harus dibandingkan dengan PER rata-rata **sektor yang sama**
+
+### 6. Price to Book Value (PBV)
+
+$$\text{PBV} = \frac{\text{Harga Saham}}{\text{Book Value per Share}}$$
+
+- Mengukur harga saham relatif terhadap **nilai buku**
+- PBV < 1 → harga di bawah nilai buku (bisa undervalued atau ada masalah)
+- PBV > 3 → pasar menghargai perusahaan jauh di atas aset bersihnya
+
+### Ringkasan Rasio
+
+| Rasio | Rumus | Interpretasi |
+|-------|-------|--------------|
+| ROE | Laba Bersih / Ekuitas | Efisiensi modal → makin tinggi makin baik |
+| ROA | Laba Bersih / Total Aset | Efisiensi aset → makin tinggi makin baik |
+| DER | Total Utang / Ekuitas | Leverage → makin rendah makin aman |
+| NPM | Laba Bersih / Pendapatan | Profitabilitas → makin tinggi makin baik |
+| PER | Harga / EPS | Valuasi → bandingkan dengan sektor sejenis |
+| PBV | Harga / Book Value | Valuasi → < 1 bisa murah, > 3 bisa mahal |
+
+## Cara Baca Laporan Keuangan Emiten {#cara-baca}
+
+### Sumber Data
+
+1. **IDX (idx.co.id)** — laporan keuangan resmi setiap emiten
+2. **RTI Business (rti.co.id)** — ringkasan rasio keuangan
+3. **Stockbit** — analisis dan diskusi komunitas
+4. **Annual Report** — laporan tahunan perusahaan (lebih lengkap)
+
+### Langkah Membaca
+
+1. Buka website emiten atau idx.co.id → cari laporan keuangan
+2. Lihat **tren laba bersih** 3–5 tahun terakhir → naik atau turun?
+3. Cek **DER** → apakah utang masih terkendali?
+4. Hitung **ROE** → apakah perusahaan efisien menghasilkan laba?
+5. Lihat **arus kas operasi** → apakah positif dan bertumbuh?
+
+## Red Flag 🚩 {#red-flag}
+
+Tanda-tanda bahaya yang harus diwaspadai di laporan keuangan:
+
+| Red Flag | Penjelasan |
+|----------|------------|
+| **Utang melonjak drastis** | DER naik tajam tanpa peningkatan pendapatan |
+| **Laba turun terus** | 3+ tahun berturut-turut laba menurun |
+| **Arus kas operasi negatif** | Perusahaan "untung di atas kertas" tapi kas keluar |
+| **Piutang membesar** | Banyak penjualan belum dibayar → potensi bad debt |
+| **Persediaan menumpuk** | Produk tidak laku, mengikat modal kerja |
+| **Audit disclaimer/adverse** | Auditor ragu atau menolak memberikan opini wajar |
+
+::: {.callout-important}
+## Prinsip Penting
+Angka bagus belum tentu saham bagus! Perusahaan dengan rasio keuangan prima bisa saja sahamnya **kemahalan** (overvalued). Sebaliknya, perusahaan biasa bisa jadi **murah** (undervalued). Kita perlu menggabungkan analisis kualitas DAN valuasi.
+:::
+
+## Aktivitas Minggu Ini {#aktivitas}
+
+### Tugas: Bedah Laporan Keuangan Emiten
+
+::: {.callout-important}
+## Tugas Individu
+Analisis laporan keuangan 2 emiten sejenis dan buat perbandingan.
+
+**Instruksi:**
+
+1. Pilih 2 emiten di sektor yang sama (misal: BBCA vs BMRI, UNVR vs ICBP, TLKM vs EXCL)
+2. Download laporan keuangan tahunan terbaru dari idx.co.id (screenshot halaman download)
+3. Hitung 5 rasio kunci: ROE, ROA, DER, NPM, Current Ratio — hitungan tulis tangan
+4. Buat tabel perbandingan ke-2 emiten
+5. Tulis kesimpulan: dari segi laporan keuangan, emiten mana yang lebih sehat? Kenapa?
+
+**Format:** Tulis tangan hitungan rasio + tabel perbandingan + screenshot sumber. Maks 4 halaman.
+:::
+
+### Rubrik Penilaian
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Kebenaran perhitungan rasio | 30% |
+| Kualitas analisis perbandingan | 30% |
+| Kesimpulan dan argumentasi | 25% |
+| Kelengkapan bukti sumber data | 15% |

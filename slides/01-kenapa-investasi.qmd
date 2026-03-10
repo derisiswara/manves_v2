@@ -1,0 +1,491 @@
+---
+title: "Kenapa Harus Investasi?"
+subtitle: "Manajemen Investasi — Pertemuan 01"
+author: "EKM 19608 — Perbanas Institute"
+format:
+  revealjs:
+    theme: moon
+    slide-number: true
+    transition: slide
+    chalkboard: true
+    footer: "Manajemen Investasi | Pertemuan 01"
+    logo: ""
+    css: slides-style.css
+    highlight-style: github
+    code-line-numbers: false
+    smaller: false
+    scrollable: true
+---
+
+## Agenda Hari Ini {.center}
+
+1. Investasi vs Menabung vs Spekulasi
+2. Tujuan Investasi
+3. Filosofi Investasi
+4. Time Value of Money & Compounding
+5. Inflasi: Musuh Diam-Diam
+6. Profil Risiko Investor
+
+---
+
+## Ice-Breaking 🧊
+
+> **Survei cepat:**
+
+- Siapa yang sudah punya rekening tabungan?
+- Siapa yang pernah beli reksadana, saham, etc?
+- Siapa yang punya celengan? 😄
+
+**Isi Google Form!**
+
+. . .
+
+**Hari ini kita bahas kenapa menabung saja TIDAK CUKUP.**
+
+---
+
+## Investasi vs Menabung vs Spekulasi
+
+| Aspek | Menabung | Investasi | Spekulasi |
+|-------|:--------:|:---------:|:---------:|
+| Tujuan | Simpan aman | Kembangkan | Untung cepat |
+| Jangka | Pendek | Menengah–Panjang | Sangat pendek |
+| Risiko | Sangat rendah | Terukur | Sangat tinggi |
+| Return | 1–2%/tahun | 5–30%/tahun | Tidak pasti |
+
+. . .
+
+> **Menabung** = menyimpan | **Investasi** = mengembangkan | **Spekulasi** = bertaruh
+
+---
+
+## Istilah Dasar Investasi (Wajib Paham) 🧩
+
+| Istilah | Definisi Singkat | Rumus/Intuisi |
+|---|---|---|
+| **Return** | Tingkat keuntungan investasi | $\frac{\text{Nilai akhir} - \text{Nilai awal}}{\text{Nilai awal}}$ |
+| **Risk (Risiko)** | Potensi hasil meleset dari harapan | Makin besar fluktuasi, makin tinggi risiko |
+| **Expected Return** | Return rata-rata yang diharapkan | Berdasar data historis/asumsi |
+| **Inflasi** | Kenaikan harga umum barang/jasa | Menurunkan daya beli uang |
+| **Compounding** | Keuntungan menghasilkan keuntungan lagi | "Bunga berbunga" |
+| **Horizon Investasi** | Jangka waktu mencapai tujuan | Makin panjang, makin bisa toleran fluktuasi |
+
+. . .
+
+> Target pertemuan ini: bukan hafal rumus saja, tapi paham **arti ekonominya**.
+
+---
+
+## Kapan Masing-Masing Tepat?
+
+:::: {.columns}
+::: {.column width="33%"}
+### Menabung ✅
+- Dana darurat
+- Kebutuhan < 1 tahun
+- Uang yang **tidak boleh** rugi
+:::
+::: {.column width="33%"}
+### Investasi ✅
+- Tujuan 3–30 tahun
+- Siap dengan fluktuasi
+- Mau belajar & sabar
+:::
+::: {.column width="34%"}
+### Spekulasi ⚠️
+- Uang "kelebihan"
+- Siap kehilangan 100%
+- Bukan strategi utama!
+:::
+::::
+
+---
+
+## Tujuan Investasi
+
+:::: {.columns}
+
+::: {.column width="50%"}
+### Jangka Pendek (1–3 th)
+- 🏥 Dana darurat
+- ✈️ Liburan
+- 📱 Gadget baru
+:::
+
+::: {.column width="50%"}
+### Jangka Panjang (5–30 th)
+- 🏠 Beli rumah
+- 💍 Menikah
+- 🧓 Pensiun
+- 🎓 Pendidikan anak
+:::
+
+::::
+
+. . .
+
+> **Tanpa tujuan yang jelas, investasi hanya jadi judi yang lebih sopan.**
+
+---
+
+## Time Value of Money ⏰
+
+> **Uang hari ini lebih berharga dari uang yang sama di masa depan.**
+
+$$FV = PV \times (1 + r)^n$$
+
+- $PV$ = nilai sekarang (*Present Value*)
+- $r$ = tingkat return per periode
+- $n$ = jumlah periode (tahun)
+- $FV$ = nilai di masa depan (*Future Value*)
+
+---
+
+## Contoh: Rp 10 Juta Hari Ini 💰 {.smaller}
+
+Berapa nilainya dalam **10 tahun** di skenario berbeda?
+
+| Skenario | Rate | Perhitungan | Hasil |
+|----------|:----:|-------------|------:|
+| Tabungan biasa | 1,5% | $10.000.000 \times (1{,}015)^{10}$ | Rp 11.605.408 |
+| Deposito | 4% | $10.000.000 \times (1{,}04)^{10}$ | Rp 14.802.443 |
+| Reksadana campuran | 8% | $10.000.000 \times (1{,}08)^{10}$ | Rp 21.589.250 |
+| Saham (historis IHSG) | 12% | $10.000.000 \times (1{,}12)^{10}$ | Rp 31.058.482 |
+
+. . .
+
+> Selisih tabungan vs saham: **Rp 19,4 juta** — dari modal yang sama!
+
+---
+
+## Kekuatan Compounding 📈 {.smaller}
+
+> *"Compound interest is the 8th wonder of the world."* — Albert Einstein
+
+$$FV = P \times \frac{(1 + r)^n - 1}{r}$$
+
+- $P$ = setoran per periode
+- $r$ = return per periode
+- $n$ = jumlah periode
+
+## Rp 500rb/bulan, selama 30 tahun
+
+| Return/tahun | Total Setor | Nilai Akhir | Keuntungan |
+|:------------:|:-----------:|:-----------:|:----------:|
+| 0% (celengan) | Rp 180 jt | Rp 180 jt | Rp 0 |
+| 5% | Rp 180 jt | Rp 416 jt | Rp 236 jt |
+| 10% | Rp 180 jt | Rp 1,13 miliar | Rp 953 jt |
+| 15% | Rp 180 jt | Rp 3,48 miliar | Rp 3,3 miliar |
+
+. . .
+
+> Compounding = **bunga berbunga** — keuntunganmu ikut menghasilkan keuntungan.
+
+---
+
+## Mulai Dini vs Menunda ⏱️ {.smaller}
+
+**Andi** mulai investasi umur 22, **Budi** mulai umur 32. Keduanya invest Rp 1 jt/bulan, return 10%/tahun, pensiun umur 55.
+
+| | Andi (mulai 22) | Budi (mulai 32) |
+|---|:---:|:---:|
+| Lama investasi | 33 tahun | 23 tahun |
+| Total disetor | Rp 396 jt | Rp 276 jt |
+| **Nilai di umur 55** | **Rp 3,28 miliar** | **Rp 1,14 miliar** |
+| Selisih | — | **−Rp 2,14 miliar** |
+
+. . .
+
+> **10 tahun lebih awal** menghasilkan perbedaan **Rp 2,14 miliar** — meski Andi hanya setor Rp 120 jt lebih banyak.
+
+> Waktu adalah aset terpenting dalam investasi!
+
+---
+
+## Inflasi: Musuh Diam-Diam 💸
+
+Inflasi rata-rata Indonesia: **~5% per tahun**
+
+### Harga barang dulu vs sekarang
+
+| Item | 2015 | 2025 | Kenaikan |
+|------|:----:|:----:|:--------:|
+| Nasi Padang | Rp 15.000 | Rp 25.000 | +67% |
+| Kopi susu | Rp 15.000 | Rp 28.000 | +87% |
+| Kos-kosan/bln | Rp 800.000 | Rp 1.400.000 | +75% |
+| Bensin/liter | Rp 7.400 | Rp 13.300 | +80% |
+
+. . .
+
+> Harga **naik terus** — pertanyaannya: apakah uangmu **ikut tumbuh**?
+
+---
+
+## Daya Beli Uangmu Menyusut 📉
+
+### Rp 10 juta hari ini, berapa **daya belinya** di masa depan?
+
+$$\text{Nilai Riil} = \frac{PV}{(1 + \text{inflasi})^n}$$
+
+| Tahun | Nilai Nominal | Daya Beli Riil (inflasi 5%) |
+|:-----:|:-------------:|:---------------------------:|
+| 0 | Rp 10.000.000 | Rp 10.000.000 |
+| 5 | Rp 10.000.000 | Rp 7.835.262 |
+| 10 | Rp 10.000.000 | Rp 6.139.133 |
+| 20 | Rp 10.000.000 | Rp 3.768.895 |
+
+. . .
+
+> Uang Rp 10 juta yang **disimpan di bawah kasur** → daya belinya tinggal **Rp 3,7 juta** dalam 20 tahun!
+
+---
+
+## Return Riil = Return − Inflasi 🧮
+
+| Instrumen | Return Nominal | Inflasi | **Return Riil** |
+|-----------|:--------------:|:-------:|:---------------:|
+| Tabungan | 1,5% | 5% | **−3,5%** ❌ |
+| Deposito | 4% | 5% | **−1%** ❌ |
+| Obligasi negara | 6,5% | 5% | **+1,5%** ✅ |
+| Reksadana saham | 12% | 5% | **+7%** ✅ |
+| Saham (historis) | 15% | 5% | **+10%** ✅ |
+
+. . .
+
+> Tabungan & deposito → return riil **negatif**! Uangmu diam-diam **menyusut**.
+
+> Investasi = **satu-satunya cara** mengalahkan inflasi secara konsisten.
+
+---
+
+## Profil Risiko Investor
+
+| Tipe | Instrumen Cocok | Porsi Saham |
+|------|-----------------|:-----------:|
+| 🟢 **Konservatif** | Deposito, obligasi, RD pasar uang | 10–30% |
+| 🟡 **Moderat** | RD campuran, obligasi, saham blue chip | 30–60% |
+| 🔴 **Agresif** | Saham, RD saham, ETF | 60–90% |
+
+---
+
+## Faktor Penentu Profil Risiko
+
+:::: {.columns}
+::: {.column width="50%"}
+### Faktor Objektif
+- **Usia** — muda → bisa lebih agresif
+- **Pendapatan** — stabil → lebih berani
+- **Tanggungan** — banyak → hati-hati
+- **Dana darurat** — sudah ada? → lebih fleksibel
+:::
+::: {.column width="50%"}
+### Faktor Subjektif
+- **Toleransi rugi** — bisa tidur nyenyak?
+- **Pengetahuan** — paham → lebih percaya diri
+- **Pengalaman** — pernah rugi → lebih realistis
+- **Temperamen** — panik saat turun 10%?
+:::
+::::
+
+. . .
+
+> Profil risiko **bisa berubah** seiring waktu — evaluasi berkala!
+
+---
+
+## Filosofi Investasi 📖 {.center}
+
+> Sebelum bicara *cara* investasi, kita perlu bicara **filosofi**-nya dulu.
+
+Insight dari **Wuddy Warsono** — investor & manajer investasi berpengalaman.
+
+Sumber: [YouTube](http://www.youtube.com/watch?v=8Phq1pFV7SI)
+
+---
+
+## #1 — Risiko Dulu, Baru Return 🛡️
+
+> *"Tugas utama seorang investor bukan mencari untung setinggi-tingginya, melainkan mengelola risiko."*
+
+. . .
+
+### Mindset Kebanyakan Pemula
+
+❌ "Saham apa yang bisa kasih cuan 100%?"
+
+### Mindset Investor Sejati
+
+✅ "Berapa besar kerugian yang bisa saya tanggung?"
+
+. . .
+
+> Pertanyaan pertama selalu: **seberapa besar risiko yang bisa ditoleransi** — baru bicara imbal hasil.
+
+---
+
+## #2 — Berpikir Independen 🧠
+
+> *"Investor muda perlu memiliki kemampuan berpikir sendiri, tidak sekadar ikut arus."*
+
+. . .
+
+:::: {.columns}
+::: {.column width="50%"}
+### Ikut Arus ❌
+- Beli karena viral di TikTok
+- "Semua orang beli, pasti bagus"
+- Keputusan berbasis **emosi**
+:::
+::: {.column width="50%"}
+### Berpikir Mandiri ✅
+- Analisis data sendiri
+- Punya tesis investasi
+- Keputusan berbasis **logika**
+:::
+::::
+
+. . .
+
+> Kalau semua orang sudah beli → **siapa yang tersisa untuk beli di harga lebih tinggi?**
+
+---
+
+## #3 — Berdamai dengan Waktu ⏳
+
+> *"Investasi adalah pernyataan bahwa kita bersedia bertanggung jawab atas masa depan kita."*
+
+. . .
+
+- **Menabung** = kepastian (bunga tetap, dijamin LPS)
+- **Investasi** = mempercayai proses & masa depan yang **tidak pasti**
+
+. . .
+
+> Investasi mengajarkan kita **kesabaran** — menerima bahwa hasil besar membutuhkan waktu.
+
+---
+
+## #4 — Investor Bahagia 😊
+
+> *"Proses investasi haruslah sesuatu yang bisa dinikmati — joyful."*
+
+. . .
+
+Apa yang kita lakukan selama **10–20 tahun** akan membentuk siapa kita di masa depan.
+
+- Jika prosesnya menyiksa → tidak akan bertahan lama
+- Jika prosesnya dinikmati → konsistensi datang alami
+
+. . .
+
+### Caranya?
+- Investasi di bidang yang **kamu pahami & minati**
+- Jangan terlalu sering cek portofolio
+- Nikmati proses **belajar**, bukan hanya hasilnya
+
+---
+
+## #5 — Hidup Tidak Hanya Soal Menunda 🌍
+
+> *"Delayed gratification itu penting, tapi jangan ekstrem — tetap nikmati hidup."*
+
+. . .
+
+### Investasi Pengalaman
+
+- **Traveling** membuka wawasan & membangun intuisi
+- Pengalaman hidup membantu pengambilan keputusan investasi
+- Investasikan juga untuk **kesehatan** — syarat utama menikmati *compounding* 30–40 tahun!
+
+. . .
+
+> Tubuhmu adalah aset paling berharga — **kalau tidak sehat, tidak bisa menikmati hasilnya.**
+
+---
+
+## #6 — Membaca & Berpikir Kritis 📚
+
+> *"Membaca adalah syarat penting untuk memahami dunia secara luas."*
+
+. . .
+
+- Investor terbaik dunia → **pembaca voracious**
+  - Warren Buffett: 5–6 jam/hari membaca
+  - Charlie Munger: "buku berjalan"
+- Alokasi waktu membaca → keputusan yang **lebih masuk akal**
+
+. . .
+
+> Kamu tidak perlu jenius — cukup **rajin membaca** dan **berpikir kritis**.
+
+---
+
+## #7 — Value Investing & Beruang 399 🐻 {.smaller}
+
+> *"Sesuatu yang dianggap berbahaya kadang justru bisa melindungi — jika dikelola dengan benar."*
+
+. . .
+
+### Metafora Beruang Grizzly 399
+
+- Beruang grizzly terkenal di Yellowstone
+- Banyak yang takut → tapi yang paham perilakunya justru **aman**
+
+. . .
+
+### Dalam Investasi
+
+- Aset yang dianggap "menakutkan" (murah, tidak populer) → sering jadi **peluang terbaik**
+- Kuncinya: **due diligence** yang mendalam
+- Beli saat orang lain **tidak tertarik** — jual saat semua orang menginginkannya
+
+. . .
+
+> *"Be fearful when others are greedy, and greedy when others are fearful."* — Warren Buffett
+
+---
+
+## Rangkuman Filosofi Investasi
+
+| # | Prinsip | Inti |
+|:-:|---------|------|
+| 1 | Risiko dulu, baru return | Kelola risiko sebelum mengejar untung |
+| 2 | Berpikir independen | Jangan ikut-ikutan tanpa analisis |
+| 3 | Berdamai dengan waktu | Terima ketidakpastian, percaya proses |
+| 4 | Investor bahagia | Nikmati prosesnya, bukan cuma hasilnya |
+| 5 | Jangan ekstrem menunda | Investasi pengalaman & kesehatan |
+| 6 | Membaca & kritis | Keputusan baik butuh wawasan luas |
+| 7 | Value investing | Peluang ada di tempat yang "menakutkan" |
+
+---
+
+
+## Tugas Minggu Ini 📝
+
+**Tugas Perhitungan: Rencana Investasi Pribadi (bebas skenario)**
+
+1. Tentukan targetmu sendiri (contoh: dana laptop, dana nikah, dana DP rumah)
+2. Tentukan rencana setoranmu sendiri (mingguan/bulanan) dan horizon waktu
+3. Tentukan ekspektasi returnmu sendiri 
+4. Hitung dengan rumus di slide
+  - **Future Value lump sum**: $FV = PV \times (1+r)^n$
+  - **Future Value anuitas biasa**: $FV = P \times \frac{(1+r)^n - 1}{r}$
+5. Buat beberapa skenario sesuai target, horizon, dan return yang berbeda.
+
+. . .
+
+> Format bebas (1–2 halaman), fokus pada **logika asumsi** + **ketepatan perhitungan**.
+
+---
+
+## Takeaway 🎯 {.center}
+
+1. Menabung saja **tidak cukup** — inflasi menggerus daya beli
+2. Investasi = **mengembangkan** kekayaan dengan risiko terukur
+3. Kelola **risiko dulu**, baru bicara return
+4. **Compounding** butuh waktu — mulai sedini mungkin
+5. Nikmati prosesnya — jadilah **investor bahagia**
+
+. . .
+
+> **Minggu depan:** Mengenal produk-produk investasi 🏦

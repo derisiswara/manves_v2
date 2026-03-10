@@ -1,0 +1,171 @@
+---
+title: "Mengenal Produk-Produk Investasi"
+subtitle: "Pertemuan 02"
+description: "Mengenal berbagai instrumen investasi: deposito, obligasi, saham, reksadana, emas, properti, dan perbandingan risk-return."
+---
+
+## Peta Produk Investasi {#peta-produk}
+
+Di Indonesia, tersedia beragam produk investasi yang bisa dipilih sesuai profil risiko dan tujuan keuangan. Mari kenali satu per satu.
+
+## Deposito dan Tabungan Berjangka {#deposito}
+
+Deposito adalah simpanan di bank dengan jangka waktu dan bunga yang telah disepakati di awal.
+
+### Karakteristik
+
+- **Return:** 3–5% per tahun (tergantung bank dan tenor)
+- **Risiko:** Sangat rendah — dijamin LPS hingga Rp 2 miliar
+- **Likuiditas:** Rendah — ada penalti jika dicairkan sebelum jatuh tempo
+- **Minimal investasi:** Rp 1–10 juta (tergantung bank)
+
+### Kelebihan & Kekurangan
+
+| Kelebihan | Kekurangan |
+|-----------|------------|
+| Aman, dijamin LPS | Return rendah, sering kalah inflasi |
+| Bunga pasti (fixed) | Kena pajak bunga 20% |
+| Mudah dibuka di bank mana saja | Dana terkunci selama tenor |
+
+::: {.callout-note}
+## Analogi
+Deposito itu seperti "menitipkan uang ke bank dengan kontrak". Bank bayar kamu bunga sebagai imbalan atas pinjaman dana.
+:::
+
+## Obligasi / Sukuk {#obligasi}
+
+Obligasi adalah **surat utang** — kamu meminjamkan uang ke pemerintah atau perusahaan, dan mereka membayar bunga (kupon) secara berkala.
+
+### Jenis Obligasi di Indonesia
+
+| Jenis | Penerbit | Contoh | Kupon |
+|-------|----------|--------|:-----:|
+| Obligasi Pemerintah | Negara RI | ORI, SBR, SUN | 5–7% |
+| Sukuk Ritel | Negara RI (syariah) | SR, ST | 5–7% |
+| Obligasi Korporasi | Perusahaan | Obligasi ADMF, BBTN | 7–10% |
+
+### Cara Kerja
+
+1. Kamu **membeli obligasi** (meminjamkan uang)
+2. Penerbit **membayar kupon** setiap periode (bulanan/semesteran)
+3. Saat **jatuh tempo**, pokok uangmu dikembalikan
+
+::: {.callout-tip}
+## Analogi
+Obligasi itu seperti **meminjamkan uang ke teman**, tapi temannya pemerintah atau perusahaan besar. Mereka membayar bunga rutin sampai tanggal yang dijanjikan.
+:::
+
+## Saham {#saham}
+
+Saham adalah **bukti kepemilikan** atas suatu perusahaan. Membeli saham = menjadi pemilik sebagian perusahaan.
+
+### Keuntungan dari Saham
+
+1. **Capital gain** — harga saham naik dari harga beli
+2. **Dividen** — pembagian keuntungan perusahaan ke pemegang saham
+
+### Contoh
+
+- Beli 1 lot (100 lembar) saham **BBCA** seharga Rp 9.000/lembar = Rp 900.000
+- Artinya kamu memiliki sebagian kecil dari **Bank Central Asia**
+- Jika harga naik ke Rp 10.000 dan kamu jual → capital gain Rp 100.000
+
+### Risiko
+
+- **Capital loss** — harga saham turun
+- **Likuidasi** — perusahaan bangkrut (kasus langka untuk emiten besar)
+- **Volatilitas** — harga bisa naik-turun tajam dalam jangka pendek
+
+| Karakteristik | Detail |
+|---------------|--------|
+| Return potensial | Tinggi (bisa 10–30%+ per tahun) |
+| Risiko | Tinggi |
+| Likuiditas | Tinggi (bisa jual kapan saja di jam bursa) |
+| Minimal investasi | ~Rp 100.000 (1 lot saham murah) |
+
+## Reksadana {#reksadana}
+
+Reksadana adalah **wadah** yang menghimpun dana dari banyak investor, lalu dikelola oleh **Manajer Investasi** profesional.
+
+### Jenis Reksadana
+
+| Jenis | Isi Portofolio | Risk-Return | Cocok Untuk |
+|-------|----------------|:-----------:|-------------|
+| Pasar Uang | Deposito, SBI | Rendah | Dana darurat |
+| Pendapatan Tetap | Obligasi ≥80% | Rendah–Sedang | 1–3 tahun |
+| Campuran | Saham + Obligasi | Sedang | 3–5 tahun |
+| Saham | Saham ≥80% | Tinggi | >5 tahun |
+| Indeks | Mengikuti indeks (LQ45, IDX30) | Tinggi | Investasi pasif |
+
+### Keuntungan Reksadana
+
+- **Dikelola profesional** — tidak perlu analisis sendiri
+- **Diversifikasi otomatis** — dana disebar ke banyak aset
+- **Terjangkau** — mulai dari Rp 10.000
+- **Likuid** — bisa dicairkan kapan saja (T+1 s.d. T+7)
+
+::: {.callout-tip}
+## Analogi
+Reksadana itu seperti **patungan investasi**. Kamu dan ratusan investor lain mengumpulkan uang, lalu diserahkan ke manajer investasi yang ahli untuk dikelola.
+:::
+
+## Emas dan Properti {#emas-properti}
+
+### Emas
+
+- Investasi **safe haven** — nilainya cenderung naik saat krisis
+- Bisa beli fisik (logam mulia Antam) atau digital (Tokopedia Emas, Pegadaian)
+- Return jangka panjang: **8–12% per tahun** (historis)
+- Tidak memberikan pendapatan rutin (passive income)
+
+### Properti
+
+- Investasi berwujud nyata (tanah, rumah, apartemen)
+- Return dari **kenaikan harga** + **pendapatan sewa**
+- Butuh modal besar dan tidak likuid
+- Cocok untuk investor dengan dana besar dan horizon jangka panjang
+
+## Perbandingan Risk-Return {#perbandingan}
+
+::: {.callout-important}
+## Prinsip Utama: High Risk, High Return
+Semakin tinggi potensi keuntungan suatu instrumen, semakin tinggi pula risikonya. Tidak ada investasi yang memberikan return tinggi tanpa risiko.
+:::
+
+| Instrumen | Return per Tahun | Risiko | Likuiditas | Modal Awal |
+|-----------|:----------------:|:------:|:----------:|:----------:|
+| Tabungan | 1–2% | Sangat Rendah | Sangat Tinggi | Rp 0 |
+| Deposito | 3–5% | Rendah | Rendah | Rp 1 juta |
+| Emas | 8–12% | Sedang | Sedang | Rp 50.000 |
+| Obligasi Pemerintah | 5–7% | Rendah | Sedang | Rp 1 juta |
+| Reksadana | 5–20% | Bervariasi | Tinggi | Rp 10.000 |
+| Saham | 10–30%+ | Tinggi | Tinggi | Rp 100.000 |
+| Properti | 5–15% | Sedang | Rendah | Rp 50+ juta |
+
+## Aktivitas Minggu Ini {#aktivitas}
+
+### Eksplorasi Platform Investasi
+
+::: {.callout-important}
+## Tugas Individu
+Daftar dan eksplorasi minimal 2 platform investasi digital, lalu buat review perbandingan.
+
+**Instruksi:**
+
+1. Download dan daftar di 2 platform investasi (Bibit, Bareksa, Stockbit, IPOT, Ajaib, dll.)
+2. Screenshot halaman utama dashboard (harus terlihat nama akunmu)
+3. Eksplorasi fitur: cari reksadana, lihat saham, baca laporan keuangan
+4. Buat tabel perbandingan: kemudahan penggunaan, fitur edukasi, biaya, produk yang tersedia
+5. Tulis 1 paragraf: platform mana yang kamu lebih suka dan kenapa?
+
+**Format:** Dokumen Word/PDF dengan screenshot berlabel + tabel perbandingan. Maks 3 halaman.
+:::
+
+### Rubrik Penilaian
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Bukti pendaftaran dan eksplorasi (screenshot) | 30% |
+| Kualitas tabel perbandingan | 30% |
+| Refleksi personal tentang preferensi | 25% |
+| Ketepatan waktu pengumpulan | 15% |

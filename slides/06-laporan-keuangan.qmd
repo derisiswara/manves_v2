@@ -1,0 +1,140 @@
+---
+title: "Membaca Laporan Keuangan untuk Investasi"
+subtitle: "Manajemen Investasi — Pertemuan 06"
+author: "EKM 19608 — Perbanas Institute"
+format:
+  revealjs:
+    theme: moon
+    slide-number: true
+    transition: slide
+    chalkboard: true
+    footer: "Manajemen Investasi | Pertemuan 06"
+    css: slides-style.css
+    smaller: false
+    scrollable: true
+---
+
+## Agenda Hari Ini {.center}
+
+1. Laporan Keuangan 101
+2. Rasio Keuangan Kunci
+3. Cara Baca Laporan Emiten
+4. Red Flag 🚩
+5. Latihan Perbandingan
+
+---
+
+## Laporan Keuangan 101
+
+| Laporan | Apa yang Ditunjukkan | Analogi |
+|---------|---------------------|---------|
+| **Neraca** | Aset, utang, ekuitas | "Foto keuangan" |
+| **Laba Rugi** | Pendapatan, biaya, laba | "Rapor semester" |
+| **Arus Kas** | Aliran uang masuk/keluar | "Rekening koran" |
+
+. . .
+
+> 💡 Perusahaan bisa "untung di atas kertas" tapi arus kas negatif → **Cash is king!**
+
+---
+
+## Rasio Keuangan (1/2) {.smaller}
+
+### Profitabilitas
+
+| Rasio | Rumus | Benchmark |
+|-------|-------|-----------|
+| **ROE** | Laba Bersih / Ekuitas | >15% bagus |
+| **ROA** | Laba Bersih / Total Aset | >5% bagus |
+| **NPM** | Laba Bersih / Pendapatan | >10% bagus |
+
+. . .
+
+### Leverage
+
+| Rasio | Rumus | Benchmark |
+|-------|-------|-----------|
+| **DER** | Total Utang / Ekuitas | <1 aman (kecuali bank) |
+
+---
+
+## Rasio Keuangan (2/2) {.smaller}
+
+### Valuasi
+
+| Rasio | Rumus | Interpretasi |
+|-------|-------|--------------|
+| **PER** | Harga / EPS | Rendah = relatif murah |
+| **PBV** | Harga / Book Value | <1 bisa undervalued |
+
+. . .
+
+### Contoh
+- BBCA ROE ~**20%** → setiap Rp 100 modal → Rp 20 laba 💪
+- BBCA PER ~**25x** → investor bayar 25 kali lipat laba → mahal tapi berkualitas
+
+---
+
+## Cara Baca Laporan Emiten
+
+### Sumber Data
+- **idx.co.id** — laporan keuangan resmi
+- **Stockbit / RTI** — ringkasan rasio
+- **Annual Report** — lebih lengkap
+
+. . .
+
+### Langkah Praktis
+1. Lihat **tren laba bersih** 3–5 tahun
+2. Cek **DER** → utang terkendali?
+3. Hitung **ROE** → efisien?
+4. Lihat **arus kas operasi** → positif?
+
+---
+
+## Red Flag 🚩
+
+| Tanda Bahaya | Penjelasan |
+|:------------:|------------|
+| 💣 Utang melonjak | DER naik tajam tanpa revenue growth |
+| 📉 Laba turun 3+ tahun | Tren negatif berkepanjangan |
+| 💸 Arus kas negatif | "Untung" tapi uang keluar |
+| 📋 Piutang membesar | Banyak penjualan belum dibayar |
+| 📦 Persediaan menumpuk | Produk tidak laku |
+
+---
+
+## Penting! ⚡
+
+> **Angka bagus ≠ saham bagus!**
+
+- Perusahaan prima bisa **kemahalan** (overvalued)
+- Perusahaan biasa bisa **murah** (undervalued)
+- Kita perlu: **kualitas + valuasi**
+
+. . .
+
+> Ini yang akan kita bahas minggu depan! 🎯
+
+---
+
+## Tugas Minggu Ini 📝
+
+**Bedah Laporan Keuangan Emiten**
+
+1. Pilih **2 emiten sejenis** (BBCA vs BMRI, UNVR vs ICBP)
+2. Download laporan dari idx.co.id
+3. Hitung **5 rasio** (ROE, ROA, DER, NPM, CR) — **tulis tangan**
+4. Buat tabel perbandingan
+5. Kesimpulan: mana yang lebih sehat?
+
+---
+
+## Takeaway 🎯 {.center}
+
+1. Laporan keuangan = "rapor" perusahaan
+2. **6 rasio kunci**: ROE, ROA, DER, NPM, PER, PBV
+3. Waspadai **red flag** di laporan keuangan
+4. Angka bagus + harga wajar = **investasi bagus**
+
+> **Minggu depan:** Analisis Fundamental — Berapa Harga Wajar? 💎

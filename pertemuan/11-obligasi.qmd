@@ -1,0 +1,174 @@
+---
+title: "Obligasi: Investasi \"Kalem\" tapi Penting"
+subtitle: "Pertemuan 11"
+description: "Konsep obligasi, jenis obligasi Indonesia, hubungan harga-suku bunga, YTM, rating obligasi, dan cara beli via e-SBN."
+---
+
+## Apa Itu Obligasi? {#konsep-obligasi}
+
+**Obligasi** adalah surat utang jangka menengah-panjang yang diterbitkan oleh pemerintah atau perusahaan, yang memberikan **kupon** (bunga) secara berkala dan mengembalikan **pokok** saat jatuh tempo.
+
+### Komponen Obligasi
+
+| Komponen | Penjelasan | Contoh |
+|----------|------------|--------|
+| **Face value (nilai nominal)** | Nilai pokok yang akan dikembalikan saat jatuh tempo | Rp 1.000.000 |
+| **Kupon** | Bunga yang dibayarkan secara berkala | 6,4% per tahun |
+| **Jatuh tempo (maturity)** | Tanggal pokok dikembalikan | 3 tahun, 5 tahun, 10 tahun |
+| **Penerbit (issuer)** | Pihak yang menerbitkan obligasi | Pemerintah RI, perusahaan |
+
+### Cara Kerja
+
+1. **Kamu membeli obligasi** → meminjamkan uang ke penerbit
+2. **Penerbit membayar kupon** → bunga berkala (bulanan/semesteran)
+3. **Saat jatuh tempo** → penerbit mengembalikan nilai nominal
+
+::: {.callout-tip}
+## Analogi
+Bayangkan kamu **meminjamkan uang Rp 1 juta ke teman**. Teman berjanji membayar bunga Rp 5.000 per bulan selama 3 tahun, dan setelah 3 tahun mengembalikan Rp 1 juta. Itulah cara kerja obligasi!
+:::
+
+## Jenis Obligasi di Indonesia {#jenis-obligasi}
+
+### Obligasi Pemerintah
+
+| Produk | Singkatan | Kupon | Jatuh Tempo | Min Investasi | Pajak |
+|--------|:---------:|:-----:|:-----------:|:-------------:|:-----:|
+| Obligasi Negara Ritel | ORI | Fixed | 3 tahun | Rp 1 juta | 10% |
+| Saving Bond Ritel | SBR | Floating (min) | 2–4 tahun | Rp 1 juta | 10% |
+| Sukuk Tabungan | ST | Floating (min) | 2 tahun | Rp 1 juta | 10% |
+| Sukuk Ritel | SR | Fixed | 3 tahun | Rp 1 juta | 10% |
+| SUN (tradable) | FR | Fixed | Beragam | >Rp 1 miliar | 10% |
+
+### Obligasi Korporasi
+
+- Diterbitkan oleh **perusahaan** untuk mendanai ekspansi
+- Kupon biasanya **lebih tinggi** dari obligasi pemerintah (risk premium)
+- Risiko lebih tinggi (perusahaan bisa gagal bayar)
+- Contoh: Obligasi ADMF, BBTN, PNBN
+
+::: {.callout-warning}
+## Perbedaan Penting
+Obligasi pemerintah **dijamin negara** (practically risk-free untuk gagal bayar). Obligasi korporasi bergantung pada **kesehatan keuangan perusahaan** — bisa gagal bayar (default).
+:::
+
+## Hubungan Harga Obligasi dan Suku Bunga {#harga-suku-bunga}
+
+Salah satu konsep terpenting dalam investasi obligasi:
+
+> **Ketika suku bunga naik, harga obligasi turun. Ketika suku bunga turun, harga obligasi naik.**
+
+### Mengapa Begitu?
+
+| Situasi | Penjelasan |
+|---------|------------|
+| BI Rate **naik** dari 5% ke 7% | Obligasi lama (kupon 5%) jadi kurang menarik → harga turun agar yield menyesuaikan |
+| BI Rate **turun** dari 7% ke 5% | Obligasi lama (kupon 7%) jadi sangat menarik → harga naik karena banyak yang mau beli |
+
+### Ilustrasi
+
+Kamu punya obligasi kupon 6%. Tiba-tiba BI Rate naik ke 8%.
+
+- Investor baru bisa dapat deposito 8% tanpa risiko
+- Siapa yang mau beli obligasimu yang hanya bayar 6%?
+- Kamu harus **turunkan harga jual** agar yield naik mendekati 8%
+
+::: {.callout-note}
+Hubungan terbalik ini berlaku untuk obligasi yang **diperdagangkan di pasar sekunder**. Jika kamu memegang obligasi sampai jatuh tempo, kamu tetap mendapat kupon dan pokok penuh.
+:::
+
+## Yield to Maturity (YTM) {#ytm}
+
+**YTM** adalah total return yang akan kamu dapatkan jika membeli obligasi di harga tertentu dan **memegangnya sampai jatuh tempo**.
+
+### Rumus Sederhana (Aproksimasi)
+
+$$\text{YTM} \approx \frac{C + \frac{F - P}{n}}{\frac{F + P}{2}}$$
+
+Di mana:
+
+- $C$ = kupon per tahun (dalam rupiah)
+- $F$ = face value (nilai nominal)
+- $P$ = harga beli
+- $n$ = sisa tahun sampai jatuh tempo
+
+### Contoh Perhitungan
+
+Obligasi ORI dengan data:
+
+- Face value ($F$) = Rp 1.000.000
+- Kupon ($C$) = 6,4% × Rp 1.000.000 = Rp 64.000/tahun
+- Harga beli ($P$) = Rp 980.000 (beli di bawah par)
+- Sisa jatuh tempo ($n$) = 2 tahun
+
+$$\text{YTM} \approx \frac{64.000 + \frac{1.000.000 - 980.000}{2}}{\frac{1.000.000 + 980.000}{2}} = \frac{64.000 + 10.000}{990.000} = \frac{74.000}{990.000} = 7,47\%$$
+
+**Interpretasi:** Jika kamu beli di harga Rp 980.000 dan pegang sampai jatuh tempo, return efektifmu adalah **7,47% per tahun** — lebih tinggi dari kupon 6,4% karena kamu beli di bawah harga nominal.
+
+## Rating Obligasi {#rating}
+
+Rating obligasi menunjukkan **kemampuan bayar** penerbit, dinilai oleh lembaga pemeringkat seperti **Pefindo** (Indonesia) atau **Moody's/S&P/Fitch** (global).
+
+| Rating | Kategori | Risiko Gagal Bayar |
+|:------:|----------|:------------------:|
+| AAA | Kualitas tertinggi | Sangat rendah |
+| AA | Kualitas sangat baik | Rendah |
+| A | Kualitas baik | Rendah–sedang |
+| BBB | Kualitas cukup (investment grade) | Sedang |
+| BB | Spekulatif | Di atas rata-rata |
+| B | Sangat spekulatif | Tinggi |
+| CCC–C | Risiko sangat tinggi | Sangat tinggi |
+| D | Default (gagal bayar) | Sudah terjadi |
+
+::: {.callout-important}
+## Investment Grade vs Junk Bond
+- **Investment grade** (BBB ke atas): layak investasi, risiko rendah
+- **Non-investment grade / junk bond** (BB ke bawah): risiko tinggi, kupon juga tinggi sebagai kompensasi
+- Obligasi pemerintah Indonesia rating **BBB** (investment grade) dari S&P
+:::
+
+## Cara Beli Obligasi Ritel Pemerintah {#cara-beli}
+
+### Melalui e-SBN (Surat Berharga Negara Elektronik)
+
+1. **Daftar** di mitra distribusi resmi (bank/sekuritas yang ditunjuk Kemenkeu)
+2. **Registrasi** di website e-SBN saat masa penawaran dibuka
+3. **Pemesanan** — input jumlah yang ingin dibeli (min Rp 1 juta)
+4. **Pembayaran** — transfer sesuai jumlah pemesanan
+5. **Konfirmasi** — surat konfirmasi alokasi
+6. **Pencatatan** — obligasi tercatat di rekening efek KSEI
+
+### Jadwal Penerbitan
+
+ORI, SBR, ST, dan SR diterbitkan beberapa kali dalam setahun. Pantau jadwal di:
+
+- [kemenkeu.go.id](https://www.kemenkeu.go.id)
+- Aplikasi mitra distribusi (Bibit, Bareksa, bank)
+
+## Aktivitas Minggu Ini {#aktivitas}
+
+### Tugas: Perbandingan Obligasi Ritel vs Deposito
+
+::: {.callout-important}
+## Tugas Individu
+Bandingkan investasi di obligasi ritel pemerintah vs deposito bank.
+
+**Instruksi:**
+
+1. Cari info seri obligasi ritel terbaru dari kemenkeu.go.id atau e-SBN (screenshot)
+2. Cari suku bunga deposito dari 2 bank berbeda (screenshot website bank)
+3. Buat tabel perbandingan: return/kupon, pajak, risiko, likuiditas, minimum investasi
+4. Hitung: untuk dana Rp 20 juta, berapa pendapatan bersih (setelah pajak) per tahun?
+5. Tulis kesimpulan: untuk profil kamu, mana yang lebih cocok?
+
+**Format:** Tabel perbandingan + hitungan manual + screenshot sumber. Maks 3 halaman.
+:::
+
+### Rubrik Penilaian
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Keakuratan data dan sumber | 30% |
+| Kebenaran perhitungan bersih | 30% |
+| Kualitas tabel perbandingan | 20% |
+| Refleksi personal | 20% |

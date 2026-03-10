@@ -1,0 +1,164 @@
+---
+title: "Memahami Return dan Risiko"
+subtitle: "Pertemuan 04"
+description: "Konsep dasar return dan risiko investasi: cara menghitung, jenis risiko, hubungan risk-return, dan studi kasus."
+---
+
+## Apa Itu Return? {#return}
+
+**Return** adalah tingkat keuntungan atau pengembalian yang diperoleh dari suatu investasi. Return merupakan alasan utama seseorang berinvestasi.
+
+### Sumber Return
+
+| Sumber | Penjelasan | Contoh |
+|--------|------------|--------|
+| **Capital gain** | Selisih harga jual - harga beli | Beli BBCA Rp 8.000, jual Rp 9.500 |
+| **Dividen** | Pembagian laba perusahaan | BBCA bagi dividen Rp 500/lembar |
+| **Kupon** | Bunga obligasi yang dibayar periodik | ORI kupon 6,4% per tahun |
+| **Bagi hasil** | Keuntungan instrumen syariah | Sukuk ritel, reksadana syariah |
+
+### Cara Menghitung Return Sederhana
+
+$$R = \frac{P_t - P_{t-1}}{P_{t-1}} \times 100\%$$
+
+Di mana:
+
+- $R$ = Return
+- $P_t$ = Harga pada waktu $t$ (harga jual)
+- $P_{t-1}$ = Harga pada waktu $t-1$ (harga beli)
+
+### Contoh Perhitungan
+
+Kamu membeli saham BBRI di harga Rp 4.500 dan menjualnya di harga Rp 5.200.
+
+$$R = \frac{5.200 - 4.500}{4.500} \times 100\% = \frac{700}{4.500} \times 100\% = 15,56\%$$
+
+### Jika Ada Dividen
+
+$$R_{total} = \frac{(P_t - P_{t-1}) + D_t}{P_{t-1}} \times 100\%$$
+
+Jika selama memegang saham kamu juga menerima dividen Rp 200:
+
+$$R_{total} = \frac{(5.200 - 4.500) + 200}{4.500} \times 100\% = \frac{900}{4.500} \times 100\% = 20\%$$
+
+## Apa Itu Risiko? {#risiko}
+
+**Risiko** bukan hanya tentang rugi. Risiko adalah **ketidakpastian** — yaitu kemungkinan bahwa return aktual berbeda dari return yang diharapkan.
+
+::: {.callout-important}
+## Definisi Kunci
+Risiko = Ketidakpastian. Saham bisa naik lebih tinggi dari perkiraan (risiko positif) atau turun lebih rendah (risiko negatif). Yang kita ukur adalah **seberapa besar penyimpangan** dari rata-rata.
+:::
+
+### Mengukur Risiko: Standar Deviasi
+
+$$\sigma = \sqrt{\frac{\sum_{i=1}^{n}(R_i - \bar{R})^2}{n-1}}$$
+
+Di mana:
+
+- $\sigma$ = standar deviasi (ukuran risiko)
+- $R_i$ = return periode ke-$i$
+- $\bar{R}$ = rata-rata return
+- $n$ = jumlah periode
+
+**Interpretasi:** Semakin besar standar deviasi, semakin besar fluktuasi return, semakin tinggi risikonya.
+
+## Risiko Sistematik vs Spesifik {#jenis-risiko}
+
+| Jenis | Nama Lain | Sumber | Bisa Dihilangkan? | Contoh |
+|-------|-----------|--------|:-----------------:|--------|
+| **Sistematik** | Risiko pasar | Faktor ekonomi makro | ❌ Tidak | Inflasi, resesi, perubahan suku bunga |
+| **Spesifik** | Risiko unik | Faktor internal perusahaan | ✅ Ya, dengan diversifikasi | Skandal manajemen, produk gagal |
+
+### Risiko Sistematik (Market Risk)
+
+Mempengaruhi **seluruh pasar** dan tidak bisa dihindari:
+
+- Kenaikan suku bunga BI
+- Resesi ekonomi
+- Perang, pandemi, krisis global
+- Perubahan kebijakan pemerintah
+
+### Risiko Spesifik (Unique Risk)
+
+Hanya mempengaruhi **perusahaan tertentu** dan bisa dikurangi dengan diversifikasi:
+
+- CEO mengundurkan diri
+- Produk di-recall
+- Gagal bayar utang
+- Kompetitor baru yang agresif
+
+## Hubungan Risk-Return {#risk-return}
+
+::: {.callout-warning}
+## High Risk, High Return — Beneran?
+Secara teori dan bukti empiris jangka panjang, memang benar bahwa instrumen berisiko tinggi cenderung memberikan return lebih tinggi. **TAPI**, itu dalam jangka panjang dan rata-rata. Dalam jangka pendek, high risk bisa berarti **high loss**.
+:::
+
+### Spektrum Risk-Return
+
+```
+Return ↑
+    |                           Saham small-cap ●
+    |                      Saham blue-chip ●
+    |                 Reksadana saham ●
+    |            Emas ●
+    |       Obligasi ●
+    |  Deposito ●
+    | Tabungan ●
+    +----------------------------------------→ Risiko
+```
+
+### Prinsip Penting
+
+1. **Tidak ada free lunch** — return tinggi selalu diiringi risiko tinggi
+2. **Risk premium** — selisih return investasi berisiko vs investasi bebas risiko
+3. **Diversifikasi** bisa mengurangi risiko spesifik, tapi TIDAK bisa menghilangkan risiko sistematik
+
+## Studi Kasus {#studi-kasus}
+
+### Perbandingan Return 5 Tahun Terakhir
+
+| Instrumen | Return 5 Tahun | Risiko (Volatilitas) | Catatan |
+|-----------|:--------------:|:--------------------:|---------|
+| Deposito | ~25% kumulatif | Sangat Rendah | Return stabil tapi rendah |
+| Emas (Antam) | ~60% kumulatif | Sedang | Naik signifikan saat krisis |
+| BBCA | ~40% kumulatif | Sedang | Blue chip stabil |
+| GOTO | -70% kumulatif | Sangat Tinggi | Saham tech volatile |
+| IHSG | ~15% kumulatif | Tinggi | Cermin pasar keseluruhan |
+
+::: {.callout-note}
+## Pelajaran
+- BBCA (blue chip) memberikan return baik dengan volatilitas moderat
+- GOTO (saham pertumbuhan tinggi) volatilitasnya sangat tinggi dan hasilnya negatif
+- Deposito aman tapi return rendah
+- Emas menjadi **safe haven** saat ketidakpastian tinggi
+:::
+
+## Aktivitas Minggu Ini {#aktivitas}
+
+### Latihan Excel: Hitung Return Saham
+
+::: {.callout-important}
+## Tugas Individu
+Ambil data harga saham riil dan hitung return secara manual.
+
+**Instruksi:**
+
+1. Pilih 2 saham yang kamu beli di tugas Minggu 3
+2. Ambil data harga penutupan harian selama 1 bulan terakhir dari Yahoo Finance / Stockbit (screenshot sumber data)
+3. Hitung: (a) return harian, (b) rata-rata return, (c) return kumulatif 1 bulan
+4. Perhitungan WAJIB tulis tangan di kertas, lalu foto/scan
+5. Jawab: dari 2 saham ini, mana yang returnnya lebih baik? Kenapa menurutmu?
+
+**Format:** Foto hitungan tangan + screenshot sumber data + jawaban refleksi. Maks 3 halaman.
+:::
+
+### Rubrik Penilaian
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Kebenaran perhitungan return | 35% |
+| Kelengkapan data dan sumber (screenshot) | 25% |
+| Kualitas refleksi perbandingan | 25% |
+| Kerapian dan kejelasan hitungan tangan | 15% |

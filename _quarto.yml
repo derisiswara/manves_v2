@@ -3,7 +3,8 @@ project:
   output-dir: docs
 
 website:
-  title: "Manajemen Investasi dan Portofolio"
+  title: "Manajemen Investasi"
+  description: "EKM 19608 — Program Studi S1 Manajemen, Perbanas Institute"
   navbar:
     background: primary
     left:
@@ -11,35 +12,67 @@ website:
         href: index.qmd
       - text: "Materi"
         menu:
-          - text: "01 — Gambaran Umum Investasi"
-            href: pertemuan/01-gambaran-umum.qmd
-          - text: "02 — Analisis Makro, Fundamental & Teknikal"
-            href: pertemuan/02-analisis-makro-fundamental.qmd
-          - text: "03 — Teori Portofolio Markowitz"
-            href: pertemuan/03-teori-portofolio-markowitz.qmd
-          - text: "04 — Capital Asset Pricing Model (CAPM)"
-            href: pertemuan/04-capm.qmd
-          - text: "05 — Pasar Modal yang Efisien"
-            href: pertemuan/05-pasar-modal-efisien.qmd
-          - text: "06 — Penilaian Saham Biasa"
-            href: pertemuan/06-penilaian-saham.qmd
-          - text: "07 — Penilaian Obligasi"
-            href: pertemuan/07-penilaian-obligasi.qmd
+          - text: "01 — Kenapa Harus Investasi?"
+            href: pertemuan/01-kenapa-investasi.qmd
+          - text: "02 — Mengenal Produk-Produk Investasi"
+            href: pertemuan/02-produk-investasi.qmd
+          - text: "03 — Pasar Modal Indonesia"
+            href: pertemuan/03-pasar-modal.qmd
+          - text: "04 — Memahami Return dan Risiko"
+            href: pertemuan/04-return-risiko.qmd
+          - text: "05 — Diversifikasi & Portofolio"
+            href: pertemuan/05-diversifikasi-portofolio.qmd
+          - text: "06 — Membaca Laporan Keuangan"
+            href: pertemuan/06-laporan-keuangan.qmd
+          - text: "07 — Analisis Fundamental"
+            href: pertemuan/07-analisis-fundamental.qmd
           - text: "---"
-          - text: "09 — Risiko dan Return"
-            href: pertemuan/09-risiko-return.qmd
-          - text: "10 — Model Tunggal (Single Model)"
-            href: pertemuan/10-model-tunggal.qmd
-          - text: "11 — Model Multifaktor"
-            href: pertemuan/11-model-multifaktor.qmd
-          - text: "12 — Teori Arbitrage Pricing (APT)"
-            href: pertemuan/12-arbitrage-pricing.qmd
-          - text: "13 — Evaluasi Kinerja Portofolio"
-            href: pertemuan/13-evaluasi-kinerja.qmd
-          - text: "14 — Waran dan Sekuritas Konvertibel"
-            href: pertemuan/14-waran.qmd
-      - text: "Latihan"
+          - text: "09 — Analisis Teknikal"
+            href: pertemuan/09-analisis-teknikal.qmd
+          - text: "10 — Reksadana dan ETF"
+            href: pertemuan/10-reksadana-etf.qmd
+          - text: "11 — Obligasi"
+            href: pertemuan/11-obligasi.qmd
+          - text: "12 — Derivatif & Manajemen Risiko"
+            href: pertemuan/12-derivatif.qmd
+          - text: "13 — Evaluasi Kinerja & Behavioral Finance"
+            href: pertemuan/13-evaluasi-behavioral.qmd
+          - text: "14 — Investasi Era Digital & Financial Plan"
+            href: pertemuan/14-era-digital.qmd
+      - text: "Slides"
         menu:
+          - text: "01 — Kenapa Harus Investasi?"
+            href: slides/01-kenapa-investasi.qmd
+          - text: "02 — Mengenal Produk-Produk Investasi"
+            href: slides/02-produk-investasi.qmd
+          - text: "03 — Pasar Modal Indonesia"
+            href: slides/03-pasar-modal.qmd
+          - text: "04 — Memahami Return dan Risiko"
+            href: slides/04-return-risiko.qmd
+          - text: "05 — Diversifikasi & Portofolio"
+            href: slides/05-diversifikasi-portofolio.qmd
+          - text: "06 — Membaca Laporan Keuangan"
+            href: slides/06-laporan-keuangan.qmd
+          - text: "07 — Analisis Fundamental"
+            href: slides/07-analisis-fundamental.qmd
+          - text: "---"
+          - text: "09 — Analisis Teknikal"
+            href: slides/09-analisis-teknikal.qmd
+          - text: "10 — Reksadana dan ETF"
+            href: slides/10-reksadana-etf.qmd
+          - text: "11 — Obligasi"
+            href: slides/11-obligasi.qmd
+          - text: "12 — Derivatif & Manajemen Risiko"
+            href: slides/12-derivatif.qmd
+          - text: "13 — Evaluasi Kinerja & Behavioral Finance"
+            href: slides/13-evaluasi-behavioral.qmd
+          - text: "14 — Investasi Era Digital & Financial Plan"
+            href: slides/14-era-digital.qmd
+      - text: "Tugas"
+        menu:
+          - text: "Desain Tugas & Penilaian"
+            href: tugas/desain-tugas.qmd
+          - text: "---"
           - text: "Latihan UTS"
             href: latihan/latihan-uts.qmd
           - text: "Latihan UAS"

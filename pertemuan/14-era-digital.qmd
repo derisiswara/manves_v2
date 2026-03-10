@@ -1,0 +1,194 @@
+---
+title: "Investasi di Era Digital & Perencanaan Keuangan Pribadi"
+subtitle: "Pertemuan 14"
+description: "Fintech investasi, ESG investing, investasi syariah, financial planning sederhana, dan presentasi proyek kelompok."
+---
+
+## Fintech Investasi di Indonesia {#fintech}
+
+Teknologi telah mengubah lanskap investasi secara dramatis. Berikut fintech investasi yang tersedia di Indonesia:
+
+### Robo-Advisor
+
+**Robo-advisor** adalah layanan yang secara otomatis mengelola portofolio investasimu berdasarkan profil risiko.
+
+| Platform | Cara Kerja | Biaya |
+|----------|------------|:-----:|
+| **Bibit** | Isi kuis profil risiko → rekomendasi alokasi reksadana otomatis | 0% (dari reksadana) |
+| **Bareksa** | Pilih profil → rekomendasi portofolio | 0% (dari reksadana) |
+| **IPOT** | Portfolio tracker + rekomendasi | Komisi broker |
+
+### P2P Lending
+
+**Peer-to-peer lending** menghubungkan peminjam langsung dengan pemberi pinjaman tanpa bank.
+
+| Aspek | Detail |
+|-------|--------|
+| Return | 8–18% per tahun |
+| Risiko | **Tinggi** — peminjam bisa gagal bayar |
+| Regulasi | Terdaftar OJK (wajib cek!) |
+| Contoh | Investree, Amartha, Akseleran |
+
+::: {.callout-warning}
+## Hati-hati!
+Banyak P2P lending **ilegal** yang menawarkan return tidak masuk akal. Selalu cek di website **OJK** apakah platform terdaftar dan berizin.
+:::
+
+### Crypto: Legal kah?
+
+| Aspek | Status di Indonesia |
+|-------|---------------------|
+| **Legalitas** | Legal sebagai **komoditas** (bukan alat pembayaran), diawasi **Bappebti/OJK** |
+| **Platform legal** | Indodax, Tokocrypto, Pintu, Reku |
+| **Risiko** | **Sangat tinggi** — volatilitas ekstrem |
+| **Pajak** | PPh Final 0,1% + PPN 0,11% per transaksi |
+
+::: {.callout-important}
+## Peringatan
+Crypto **bukan** alat pembayaran yang sah di Indonesia. Investasi crypto hanya cocok untuk **dana yang siap hilang** dan investor yang memahami teknologi blockchain.
+:::
+
+## ESG Investing {#esg}
+
+**ESG** = **Environmental, Social, Governance** — investasi yang mempertimbangkan faktor lingkungan, sosial, dan tata kelola perusahaan.
+
+### Tiga Pilar ESG
+
+| Pilar | Contoh Kriteria |
+|-------|-----------------|
+| **Environmental** 🌍 | Emisi karbon, pengelolaan limbah, energi terbarukan |
+| **Social** 👥 | Kesejahteraan karyawan, kesetaraan gender, dampak komunitas |
+| **Governance** 🏛️ | Transparansi, anti-korupsi, independensi dewan komisaris |
+
+### ESG di Indonesia
+
+- **IDX ESG Leaders** — indeks saham BEI yang memenuhi kriteria ESG
+- Reksadana ESG: beberapa MI mulai menawarkan produk reksadana berbasis ESG
+- Tren global: investor besar (dana pensiun, sovereign wealth fund) semakin **menghindari** perusahaan dengan skor ESG buruk
+
+## Investasi Syariah {#syariah}
+
+Indonesia sebagai negara dengan populasi Muslim terbesar memiliki ekosistem investasi syariah yang berkembang.
+
+### Prinsip Investasi Syariah
+
+- **Halal** — tidak berinvestasi di perusahaan yang terlibat riba, judi, alkohol, rokok, senjata
+- **Bagi hasil** — keuntungan dan kerugian ditanggung bersama
+- **Tidak spekulatif** — menghindari gharar (ketidakjelasan) dan maysir (judi)
+
+### Produk Investasi Syariah di Indonesia
+
+| Produk | Keterangan | Contoh |
+|--------|------------|--------|
+| **Saham Syariah** | Saham yang masuk Daftar Efek Syariah (DES) | BBCA, UNVR, TLKM (banyak emiten besar masuk) |
+| **Sukuk Ritel** | Obligasi syariah pemerintah | SR, ST |
+| **Reksadana Syariah** | Reksadana yang hanya investasi di instrumen syariah | Beragam produk di Bibit/Bareksa |
+| **Jakarta Islamic Index (JII)** | 30 saham syariah paling likuid | Indeks acuan saham syariah |
+
+::: {.callout-note}
+## Fakta Menarik
+Banyak saham "blue chip" Indonesia masuk dalam Daftar Efek Syariah (DES). Jadi investasi syariah bukan berarti pilihan terbatas — justru mencakup sebagian besar emiten terbaik!
+:::
+
+## Menyusun Financial Plan Sederhana {#financial-plan}
+
+### Alokasi Gaji Pertama untuk Investasi
+
+Panduan alokasi sederhana menggunakan aturan **50-30-20**:
+
+| Alokasi | Persentase | Contoh (Gaji Rp 5 juta) |
+|---------|:----------:|:-----------------------:|
+| **Kebutuhan** (needs) | 50% | Rp 2.500.000 |
+| **Keinginan** (wants) | 30% | Rp 1.500.000 |
+| **Tabungan & Investasi** | 20% | Rp 1.000.000 |
+
+### Langkah Menyusun Financial Plan
+
+#### 1. Tentukan Tujuan Keuangan
+
+| Jangka | Horizon | Contoh Tujuan | Instrumen |
+|--------|:-------:|---------------|-----------|
+| Pendek | <1 tahun | Dana darurat | Tabungan, reksadana pasar uang |
+| Menengah | 1–5 tahun | DP rumah, nikah | Reksadana campuran, obligasi |
+| Panjang | >5 tahun | Pensiun, pendidikan anak | Saham, reksadana saham |
+
+#### 2. Bangun Dana Darurat Dulu
+
+- **Lajang:** 3–6 bulan pengeluaran
+- **Menikah:** 6–9 bulan pengeluaran
+- **Punya anak:** 9–12 bulan pengeluaran
+- Simpan di instrumen **likuid** (tabungan, reksadana pasar uang)
+
+#### 3. Alokasikan Sesuai Profil Risiko
+
+Gunakan hasil kuis profil risiko dari Minggu 1 sebagai panduan.
+
+#### 4. Investasi Rutin (DCA)
+
+Otomatiskan investasi bulanan agar konsisten dan tidak terpengaruh emosi.
+
+#### 5. Review Berkala
+
+Evaluasi portofolio setiap **6–12 bulan** dan sesuaikan jika perlu.
+
+### Contoh Financial Plan Mahasiswa
+
+| Komponen | Alokasi | Instrumen |
+|----------|:-------:|-----------|
+| Dana darurat (3 bulan) | Prioritas pertama | Reksadana pasar uang |
+| Investasi jangka panjang | Rp 200.000/bulan | Reksadana saham (DCA) |
+| Belajar investasi | Rp 100.000/bulan | Virtual trading / saham murah |
+| Tabungan tujuan | Rp 200.000/bulan | Emas digital / deposito |
+
+## Rangkuman Semester {#rangkuman}
+
+### Peta Materi
+
+| Minggu | Topik | Skill yang Dipelajari |
+|:------:|-------|----------------------|
+| 1 | Kenapa investasi? | Memahami urgensi investasi, profil risiko |
+| 2 | Produk investasi | Mengenal semua instrumen |
+| 3 | Pasar modal | Memahami ekosistem BEI |
+| 4 | Return & risiko | Menghitung return, memahami risiko |
+| 5 | Diversifikasi | Menyusun portofolio |
+| 6 | Laporan keuangan | Membaca dan menganalisis lapkeu |
+| 7 | Analisis fundamental | Valuasi saham |
+| 9 | Analisis teknikal | Membaca chart |
+| 10 | Reksadana & ETF | Memilih reksadana, DCA |
+| 11 | Obligasi | Memahami fixed income |
+| 12 | Derivatif | Memahami hedging |
+| 13 | Evaluasi & behavioral | Mengukur kinerja, mengenali bias |
+| 14 | Era digital & planning | Merencanakan keuangan |
+
+## Proyek Kelompok: Portofolio Rp 50 Juta {#proyek-akhir}
+
+::: {.callout-important}
+## Presentasi Proyek Akhir
+
+**Ketentuan:**
+
+1. Kelompok 3–4 orang
+2. Profil investor ditentukan via undian di kelas
+3. Dana investasi: Rp 50 juta, alokasi ke minimal 4 jenis instrumen
+4. Setiap instrumen didukung analisis (fundamental/teknikal/perbandingan produk)
+5. Wajib: alokasi aset, justifikasi pemilihan, proyeksi return 1 tahun, analisis risiko
+6. Format: presentasi **10 menit + tanya jawab 5 menit** + laporan tertulis maks 8 halaman
+7. Setiap anggota wajib menguasai SEMUA bagian
+
+**Rubrik:**
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Kesesuaian portofolio dengan profil investor | 20% |
+| Kualitas analisis per instrumen | 25% |
+| Diversifikasi dan manajemen risiko | 15% |
+| Kemampuan presentasi lisan | 15% |
+| Kemampuan menjawab pertanyaan (per individu) | 15% |
+| Kerapian laporan dan konsistensi data | 10% |
+:::
+
+## Persiapan UAS {#persiapan-uas}
+
+- **Cakupan:** Minggu 9–14 + konsep inti dari Minggu 1–7
+- **Format:** Pilihan ganda + essay + studi kasus
+- **Materi utama setelah UTS:** Analisis teknikal, reksadana, obligasi, derivatif, evaluasi kinerja, behavioral finance

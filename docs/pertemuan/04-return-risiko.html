@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Konsep dasar return dan risiko investasi: cara menghitung, jenis risiko, hubungan risk-return, dan studi kasus.">
+
+<title>Memahami Return dan Risiko – Manajemen Investasi</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-597958c53c93a607afca12fd375c57ed.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-7ac2f9da8c2617a4fdd15004b4601015.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-597958c53c93a607afca12fd375c57ed.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-7e5b54916349f3e3ac0a4b69b610fb13.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c249eed7ddef9cecbef6d31ce12e065b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-7e5b54916349f3e3ac0a4b69b610fb13.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Tidak ada hasil",
+    "search-matching-documents-text": "dokumen cocok",
+    "search-copy-link-title": "Salin tautan untuk mencari",
+    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
+    "search-more-match-text": "kecocokan lainnya di dokumen ini",
+    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
+    "search-clear-button-title": "Hapus",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Batal",
+    "search-submit-button-title": "Kirim",
+    "search-label": "Mencari"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Manajemen Investasi</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Mencari"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Beranda</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-materi" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Materi</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-materi">    
+        <li>
+    <a class="dropdown-item" href="../pertemuan/01-kenapa-investasi.html">
+ <span class="dropdown-text">01 — Kenapa Harus Investasi?</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/02-produk-investasi.html">
+ <span class="dropdown-text">02 — Mengenal Produk-Produk Investasi</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/03-pasar-modal.html">
+ <span class="dropdown-text">03 — Pasar Modal Indonesia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/04-return-risiko.html">
+ <span class="dropdown-text">04 — Memahami Return dan Risiko</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/05-diversifikasi-portofolio.html">
+ <span class="dropdown-text">05 — Diversifikasi &amp; Portofolio</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/06-laporan-keuangan.html">
+ <span class="dropdown-text">06 — Membaca Laporan Keuangan</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/07-analisis-fundamental.html">
+ <span class="dropdown-text">07 — Analisis Fundamental</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../pertemuan/09-analisis-teknikal.html">
+ <span class="dropdown-text">09 — Analisis Teknikal</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/10-reksadana-etf.html">
+ <span class="dropdown-text">10 — Reksadana dan ETF</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/11-obligasi.html">
+ <span class="dropdown-text">11 — Obligasi</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/12-derivatif.html">
+ <span class="dropdown-text">12 — Derivatif &amp; Manajemen Risiko</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/13-evaluasi-behavioral.html">
+ <span class="dropdown-text">13 — Evaluasi Kinerja &amp; Behavioral Finance</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pertemuan/14-era-digital.html">
+ <span class="dropdown-text">14 — Investasi Era Digital &amp; Financial Plan</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-slides" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Slides</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-slides">    
+        <li>
+    <a class="dropdown-item" href="../slides/01-kenapa-investasi.html">
+ <span class="dropdown-text">01 — Kenapa Harus Investasi?</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/02-produk-investasi.html">
+ <span class="dropdown-text">02 — Mengenal Produk-Produk Investasi</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/03-pasar-modal.html">
+ <span class="dropdown-text">03 — Pasar Modal Indonesia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/04-return-risiko.html">
+ <span class="dropdown-text">04 — Memahami Return dan Risiko</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/05-diversifikasi-portofolio.html">
+ <span class="dropdown-text">05 — Diversifikasi &amp; Portofolio</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/06-laporan-keuangan.html">
+ <span class="dropdown-text">06 — Membaca Laporan Keuangan</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/07-analisis-fundamental.html">
+ <span class="dropdown-text">07 — Analisis Fundamental</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../slides/09-analisis-teknikal.html">
+ <span class="dropdown-text">09 — Analisis Teknikal</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/10-reksadana-etf.html">
+ <span class="dropdown-text">10 — Reksadana dan ETF</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/11-obligasi.html">
+ <span class="dropdown-text">11 — Obligasi</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/12-derivatif.html">
+ <span class="dropdown-text">12 — Derivatif &amp; Manajemen Risiko</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/13-evaluasi-behavioral.html">
+ <span class="dropdown-text">13 — Evaluasi Kinerja &amp; Behavioral Finance</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../slides/14-era-digital.html">
+ <span class="dropdown-text">14 — Investasi Era Digital &amp; Financial Plan</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-tugas" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Tugas</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-tugas">    
+        <li>
+    <a class="dropdown-item" href="../tugas/desain-tugas.html">
+ <span class="dropdown-text">Desain Tugas &amp; Penilaian</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../latihan/latihan-uts.html">
+ <span class="dropdown-text">Latihan UTS</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../latihan/latihan-uas.html">
+ <span class="dropdown-text">Latihan UAS</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../referensi.html"> 
+<span class="menu-text">Referensi</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alihkan mode gelap"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#return" id="toc-return" class="nav-link active" data-scroll-target="#return"><span class="header-section-number">1</span> Apa Itu Return?</a>
+  <ul class="collapse">
+  <li><a href="#sumber-return" id="toc-sumber-return" class="nav-link" data-scroll-target="#sumber-return"><span class="header-section-number">1.1</span> Sumber Return</a></li>
+  <li><a href="#cara-menghitung-return-sederhana" id="toc-cara-menghitung-return-sederhana" class="nav-link" data-scroll-target="#cara-menghitung-return-sederhana"><span class="header-section-number">1.2</span> Cara Menghitung Return Sederhana</a></li>
+  <li><a href="#contoh-perhitungan" id="toc-contoh-perhitungan" class="nav-link" data-scroll-target="#contoh-perhitungan"><span class="header-section-number">1.3</span> Contoh Perhitungan</a></li>
+  <li><a href="#jika-ada-dividen" id="toc-jika-ada-dividen" class="nav-link" data-scroll-target="#jika-ada-dividen"><span class="header-section-number">1.4</span> Jika Ada Dividen</a></li>
+  </ul></li>
+  <li><a href="#risiko" id="toc-risiko" class="nav-link" data-scroll-target="#risiko"><span class="header-section-number">2</span> Apa Itu Risiko?</a>
+  <ul class="collapse">
+  <li><a href="#mengukur-risiko-standar-deviasi" id="toc-mengukur-risiko-standar-deviasi" class="nav-link" data-scroll-target="#mengukur-risiko-standar-deviasi"><span class="header-section-number">2.1</span> Mengukur Risiko: Standar Deviasi</a></li>
+  </ul></li>
+  <li><a href="#jenis-risiko" id="toc-jenis-risiko" class="nav-link" data-scroll-target="#jenis-risiko"><span class="header-section-number">3</span> Risiko Sistematik vs Spesifik</a>
+  <ul class="collapse">
+  <li><a href="#risiko-sistematik-market-risk" id="toc-risiko-sistematik-market-risk" class="nav-link" data-scroll-target="#risiko-sistematik-market-risk"><span class="header-section-number">3.1</span> Risiko Sistematik (Market Risk)</a></li>
+  <li><a href="#risiko-spesifik-unique-risk" id="toc-risiko-spesifik-unique-risk" class="nav-link" data-scroll-target="#risiko-spesifik-unique-risk"><span class="header-section-number">3.2</span> Risiko Spesifik (Unique Risk)</a></li>
+  </ul></li>
+  <li><a href="#risk-return" id="toc-risk-return" class="nav-link" data-scroll-target="#risk-return"><span class="header-section-number">4</span> Hubungan Risk-Return</a>
+  <ul class="collapse">
+  <li><a href="#spektrum-risk-return" id="toc-spektrum-risk-return" class="nav-link" data-scroll-target="#spektrum-risk-return"><span class="header-section-number">4.1</span> Spektrum Risk-Return</a></li>
+  <li><a href="#prinsip-penting" id="toc-prinsip-penting" class="nav-link" data-scroll-target="#prinsip-penting"><span class="header-section-number">4.2</span> Prinsip Penting</a></li>
+  </ul></li>
+  <li><a href="#studi-kasus" id="toc-studi-kasus" class="nav-link" data-scroll-target="#studi-kasus"><span class="header-section-number">5</span> Studi Kasus</a>
+  <ul class="collapse">
+  <li><a href="#perbandingan-return-5-tahun-terakhir" id="toc-perbandingan-return-5-tahun-terakhir" class="nav-link" data-scroll-target="#perbandingan-return-5-tahun-terakhir"><span class="header-section-number">5.1</span> Perbandingan Return 5 Tahun Terakhir</a></li>
+  </ul></li>
+  <li><a href="#aktivitas" id="toc-aktivitas" class="nav-link" data-scroll-target="#aktivitas"><span class="header-section-number">6</span> Aktivitas Minggu Ini</a>
+  <ul class="collapse">
+  <li><a href="#latihan-excel-hitung-return-saham" id="toc-latihan-excel-hitung-return-saham" class="nav-link" data-scroll-target="#latihan-excel-hitung-return-saham"><span class="header-section-number">6.1</span> Latihan Excel: Hitung Return Saham</a></li>
+  <li><a href="#rubrik-penilaian" id="toc-rubrik-penilaian" class="nav-link" data-scroll-target="#rubrik-penilaian"><span class="header-section-number">6.2</span> Rubrik Penilaian</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<div class="quarto-title-block"><div><h1 class="title">Memahami Return dan Risiko</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Kode</button></div></div>
+<p class="subtitle lead">Pertemuan 04</p>
+</div>
+
+<div>
+  <div class="description">
+    Konsep dasar return dan risiko investasi: cara menghitung, jenis risiko, hubungan risk-return, dan studi kasus.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="return" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="return"><span class="header-section-number">1</span> Apa Itu Return?</h2>
+<p><strong>Return</strong> adalah tingkat keuntungan atau pengembalian yang diperoleh dari suatu investasi. Return merupakan alasan utama seseorang berinvestasi.</p>
+<section id="sumber-return" class="level3" data-number="1.1">
+<h3 data-number="1.1" class="anchored" data-anchor-id="sumber-return"><span class="header-section-number">1.1</span> Sumber Return</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 42%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sumber</th>
+<th>Penjelasan</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Capital gain</strong></td>
+<td>Selisih harga jual - harga beli</td>
+<td>Beli BBCA Rp 8.000, jual Rp 9.500</td>
+</tr>
+<tr class="even">
+<td><strong>Dividen</strong></td>
+<td>Pembagian laba perusahaan</td>
+<td>BBCA bagi dividen Rp 500/lembar</td>
+</tr>
+<tr class="odd">
+<td><strong>Kupon</strong></td>
+<td>Bunga obligasi yang dibayar periodik</td>
+<td>ORI kupon 6,4% per tahun</td>
+</tr>
+<tr class="even">
+<td><strong>Bagi hasil</strong></td>
+<td>Keuntungan instrumen syariah</td>
+<td>Sukuk ritel, reksadana syariah</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="cara-menghitung-return-sederhana" class="level3" data-number="1.2">
+<h3 data-number="1.2" class="anchored" data-anchor-id="cara-menghitung-return-sederhana"><span class="header-section-number">1.2</span> Cara Menghitung Return Sederhana</h3>
+<p><span class="math display">\[R = \frac{P_t - P_{t-1}}{P_{t-1}} \times 100\%\]</span></p>
+<p>Di mana:</p>
+<ul>
+<li><span class="math inline">\(R\)</span> = Return</li>
+<li><span class="math inline">\(P_t\)</span> = Harga pada waktu <span class="math inline">\(t\)</span> (harga jual)</li>
+<li><span class="math inline">\(P_{t-1}\)</span> = Harga pada waktu <span class="math inline">\(t-1\)</span> (harga beli)</li>
+</ul>
+</section>
+<section id="contoh-perhitungan" class="level3" data-number="1.3">
+<h3 data-number="1.3" class="anchored" data-anchor-id="contoh-perhitungan"><span class="header-section-number">1.3</span> Contoh Perhitungan</h3>
+<p>Kamu membeli saham BBRI di harga Rp 4.500 dan menjualnya di harga Rp 5.200.</p>
+<p><span class="math display">\[R = \frac{5.200 - 4.500}{4.500} \times 100\% = \frac{700}{4.500} \times 100\% = 15,56\%\]</span></p>
+</section>
+<section id="jika-ada-dividen" class="level3" data-number="1.4">
+<h3 data-number="1.4" class="anchored" data-anchor-id="jika-ada-dividen"><span class="header-section-number">1.4</span> Jika Ada Dividen</h3>
+<p><span class="math display">\[R_{total} = \frac{(P_t - P_{t-1}) + D_t}{P_{t-1}} \times 100\%\]</span></p>
+<p>Jika selama memegang saham kamu juga menerima dividen Rp 200:</p>
+<p><span class="math display">\[R_{total} = \frac{(5.200 - 4.500) + 200}{4.500} \times 100\% = \frac{900}{4.500} \times 100\% = 20\%\]</span></p>
+</section>
+</section>
+<section id="risiko" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="risiko"><span class="header-section-number">2</span> Apa Itu Risiko?</h2>
+<p><strong>Risiko</strong> bukan hanya tentang rugi. Risiko adalah <strong>ketidakpastian</strong> — yaitu kemungkinan bahwa return aktual berbeda dari return yang diharapkan.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Penting</span>Definisi Kunci
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Risiko = Ketidakpastian. Saham bisa naik lebih tinggi dari perkiraan (risiko positif) atau turun lebih rendah (risiko negatif). Yang kita ukur adalah <strong>seberapa besar penyimpangan</strong> dari rata-rata.</p>
+</div>
+</div>
+<section id="mengukur-risiko-standar-deviasi" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="mengukur-risiko-standar-deviasi"><span class="header-section-number">2.1</span> Mengukur Risiko: Standar Deviasi</h3>
+<p><span class="math display">\[\sigma = \sqrt{\frac{\sum_{i=1}^{n}(R_i - \bar{R})^2}{n-1}}\]</span></p>
+<p>Di mana:</p>
+<ul>
+<li><span class="math inline">\(\sigma\)</span> = standar deviasi (ukuran risiko)</li>
+<li><span class="math inline">\(R_i\)</span> = return periode ke-<span class="math inline">\(i\)</span></li>
+<li><span class="math inline">\(\bar{R}\)</span> = rata-rata return</li>
+<li><span class="math inline">\(n\)</span> = jumlah periode</li>
+</ul>
+<p><strong>Interpretasi:</strong> Semakin besar standar deviasi, semakin besar fluktuasi return, semakin tinggi risikonya.</p>
+</section>
+</section>
+<section id="jenis-risiko" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="jenis-risiko"><span class="header-section-number">3</span> Risiko Sistematik vs Spesifik</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 20%">
+<col style="width: 15%">
+<col style="width: 35%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Jenis</th>
+<th>Nama Lain</th>
+<th>Sumber</th>
+<th style="text-align: center;">Bisa Dihilangkan?</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sistematik</strong></td>
+<td>Risiko pasar</td>
+<td>Faktor ekonomi makro</td>
+<td style="text-align: center;">❌ Tidak</td>
+<td>Inflasi, resesi, perubahan suku bunga</td>
+</tr>
+<tr class="even">
+<td><strong>Spesifik</strong></td>
+<td>Risiko unik</td>
+<td>Faktor internal perusahaan</td>
+<td style="text-align: center;">✅ Ya, dengan diversifikasi</td>
+<td>Skandal manajemen, produk gagal</td>
+</tr>
+</tbody>
+</table>
+<section id="risiko-sistematik-market-risk" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="risiko-sistematik-market-risk"><span class="header-section-number">3.1</span> Risiko Sistematik (Market Risk)</h3>
+<p>Mempengaruhi <strong>seluruh pasar</strong> dan tidak bisa dihindari:</p>
+<ul>
+<li>Kenaikan suku bunga BI</li>
+<li>Resesi ekonomi</li>
+<li>Perang, pandemi, krisis global</li>
+<li>Perubahan kebijakan pemerintah</li>
+</ul>
+</section>
+<section id="risiko-spesifik-unique-risk" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="risiko-spesifik-unique-risk"><span class="header-section-number">3.2</span> Risiko Spesifik (Unique Risk)</h3>
+<p>Hanya mempengaruhi <strong>perusahaan tertentu</strong> dan bisa dikurangi dengan diversifikasi:</p>
+<ul>
+<li>CEO mengundurkan diri</li>
+<li>Produk di-recall</li>
+<li>Gagal bayar utang</li>
+<li>Kompetitor baru yang agresif</li>
+</ul>
+</section>
+</section>
+<section id="risk-return" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="risk-return"><span class="header-section-number">4</span> Hubungan Risk-Return</h2>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Peringatan</span>High Risk, High Return — Beneran?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Secara teori dan bukti empiris jangka panjang, memang benar bahwa instrumen berisiko tinggi cenderung memberikan return lebih tinggi. <strong>TAPI</strong>, itu dalam jangka panjang dan rata-rata. Dalam jangka pendek, high risk bisa berarti <strong>high loss</strong>.</p>
+</div>
+</div>
+<section id="spektrum-risk-return" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="spektrum-risk-return"><span class="header-section-number">4.1</span> Spektrum Risk-Return</h3>
+<pre><code>Return ↑
+    |                           Saham small-cap ●
+    |                      Saham blue-chip ●
+    |                 Reksadana saham ●
+    |            Emas ●
+    |       Obligasi ●
+    |  Deposito ●
+    | Tabungan ●
+    +----------------------------------------→ Risiko</code></pre>
+</section>
+<section id="prinsip-penting" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="prinsip-penting"><span class="header-section-number">4.2</span> Prinsip Penting</h3>
+<ol type="1">
+<li><strong>Tidak ada free lunch</strong> — return tinggi selalu diiringi risiko tinggi</li>
+<li><strong>Risk premium</strong> — selisih return investasi berisiko vs investasi bebas risiko</li>
+<li><strong>Diversifikasi</strong> bisa mengurangi risiko spesifik, tapi TIDAK bisa menghilangkan risiko sistematik</li>
+</ol>
+</section>
+</section>
+<section id="studi-kasus" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="studi-kasus"><span class="header-section-number">5</span> Studi Kasus</h2>
+<section id="perbandingan-return-5-tahun-terakhir" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="perbandingan-return-5-tahun-terakhir"><span class="header-section-number">5.1</span> Perbandingan Return 5 Tahun Terakhir</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 27%">
+<col style="width: 37%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Instrumen</th>
+<th style="text-align: center;">Return 5 Tahun</th>
+<th style="text-align: center;">Risiko (Volatilitas)</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Deposito</td>
+<td style="text-align: center;">~25% kumulatif</td>
+<td style="text-align: center;">Sangat Rendah</td>
+<td>Return stabil tapi rendah</td>
+</tr>
+<tr class="even">
+<td>Emas (Antam)</td>
+<td style="text-align: center;">~60% kumulatif</td>
+<td style="text-align: center;">Sedang</td>
+<td>Naik signifikan saat krisis</td>
+</tr>
+<tr class="odd">
+<td>BBCA</td>
+<td style="text-align: center;">~40% kumulatif</td>
+<td style="text-align: center;">Sedang</td>
+<td>Blue chip stabil</td>
+</tr>
+<tr class="even">
+<td>GOTO</td>
+<td style="text-align: center;">-70% kumulatif</td>
+<td style="text-align: center;">Sangat Tinggi</td>
+<td>Saham tech volatile</td>
+</tr>
+<tr class="odd">
+<td>IHSG</td>
+<td style="text-align: center;">~15% kumulatif</td>
+<td style="text-align: center;">Tinggi</td>
+<td>Cermin pasar keseluruhan</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>Pelajaran
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>BBCA (blue chip) memberikan return baik dengan volatilitas moderat</li>
+<li>GOTO (saham pertumbuhan tinggi) volatilitasnya sangat tinggi dan hasilnya negatif</li>
+<li>Deposito aman tapi return rendah</li>
+<li>Emas menjadi <strong>safe haven</strong> saat ketidakpastian tinggi</li>
+</ul>
+</div>
+</div>
+</section>
+</section>
+<section id="aktivitas" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="aktivitas"><span class="header-section-number">6</span> Aktivitas Minggu Ini</h2>
+<section id="latihan-excel-hitung-return-saham" class="level3" data-number="6.1">
+<h3 data-number="6.1" class="anchored" data-anchor-id="latihan-excel-hitung-return-saham"><span class="header-section-number">6.1</span> Latihan Excel: Hitung Return Saham</h3>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Penting</span>Tugas Individu
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Ambil data harga saham riil dan hitung return secara manual.</p>
+<p><strong>Instruksi:</strong></p>
+<ol type="1">
+<li>Pilih 2 saham yang kamu beli di tugas Minggu 3</li>
+<li>Ambil data harga penutupan harian selama 1 bulan terakhir dari Yahoo Finance / Stockbit (screenshot sumber data)</li>
+<li>Hitung: (a) return harian, (b) rata-rata return, (c) return kumulatif 1 bulan</li>
+<li>Perhitungan WAJIB tulis tangan di kertas, lalu foto/scan</li>
+<li>Jawab: dari 2 saham ini, mana yang returnnya lebih baik? Kenapa menurutmu?</li>
+</ol>
+<p><strong>Format:</strong> Foto hitungan tangan + screenshot sumber data + jawaban refleksi. Maks 3 halaman.</p>
+</div>
+</div>
+</section>
+<section id="rubrik-penilaian" class="level3" data-number="6.2">
+<h3 data-number="6.2" class="anchored" data-anchor-id="rubrik-penilaian"><span class="header-section-number">6.2</span> Rubrik Penilaian</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Aspek</th>
+<th style="text-align: center;">Bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kebenaran perhitungan return</td>
+<td style="text-align: center;">35%</td>
+</tr>
+<tr class="even">
+<td>Kelengkapan data dan sumber (screenshot)</td>
+<td style="text-align: center;">25%</td>
+</tr>
+<tr class="odd">
+<td>Kualitas refleksi perbandingan</td>
+<td style="text-align: center;">25%</td>
+</tr>
+<tr class="even">
+<td>Kerapian dan kejelasan hitungan tangan</td>
+<td style="text-align: center;">15%</td>
+</tr>
+</tbody>
+</table>
+
+
+<!-- -->
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Disalin!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Disalin!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+    const viewSource = window.document.getElementById('quarto-view-source') ||
+                       window.document.getElementById('quarto-code-tools-source');
+    if (viewSource) {
+      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
+      viewSource.addEventListener("click", function(e) {
+        if (sourceUrl) {
+          // rstudio viewer pane
+          if (/\bcapabilities=\b/.test(window.location)) {
+            window.open(sourceUrl);
+          } else {
+            window.location.href = sourceUrl;
+          }
+        } else {
+          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
+          modal.show();
+        }
+        return false;
+      });
+    }
+    function toggleCodeHandler(show) {
+      return function(e) {
+        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
+        for (let i=0; i<detailsSrc.length; i++) {
+          const details = detailsSrc[i].parentElement;
+          if (show) {
+            details.open = true;
+          } else {
+            details.removeAttribute("open");
+          }
+        }
+        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
+        const fromCls = show ? "hidden" : "unhidden";
+        const toCls = show ? "unhidden" : "hidden";
+        for (let i=0; i<cellCodeDivs.length; i++) {
+          const codeDiv = cellCodeDivs[i];
+          if (codeDiv.classList.contains(fromCls)) {
+            codeDiv.classList.remove(fromCls);
+            codeDiv.classList.add(toCls);
+          } 
+        }
+        return false;
+      }
+    }
+    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
+    if (hideAllCode) {
+      hideAllCode.addEventListener("click", toggleCodeHandler(false));
+    }
+    const showAllCode = window.document.getElementById("quarto-show-all-code");
+    if (showAllCode) {
+      showAllCode.addEventListener("click", toggleCodeHandler(true));
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Kode Sumber</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Memahami Return dan Risiko"</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="an">subtitle:</span><span class="co"> "Pertemuan 04"</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="an">description:</span><span class="co"> "Konsep dasar return dan risiko investasi: cara menghitung, jenis risiko, hubungan risk-return, dan studi kasus."</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="fu">## Apa Itu Return? {#return}</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>**Return** adalah tingkat keuntungan atau pengembalian yang diperoleh dari suatu investasi. Return merupakan alasan utama seseorang berinvestasi.</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="fu">### Sumber Return</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Sumber <span class="pp">|</span> Penjelasan <span class="pp">|</span> Contoh <span class="pp">|</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="pp">|--------|------------|--------|</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> **Capital gain** <span class="pp">|</span> Selisih harga jual - harga beli <span class="pp">|</span> Beli BBCA Rp 8.000, jual Rp 9.500 <span class="pp">|</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> **Dividen** <span class="pp">|</span> Pembagian laba perusahaan <span class="pp">|</span> BBCA bagi dividen Rp 500/lembar <span class="pp">|</span></span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> **Kupon** <span class="pp">|</span> Bunga obligasi yang dibayar periodik <span class="pp">|</span> ORI kupon 6,4% per tahun <span class="pp">|</span></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> **Bagi hasil** <span class="pp">|</span> Keuntungan instrumen syariah <span class="pp">|</span> Sukuk ritel, reksadana syariah <span class="pp">|</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="fu">### Cara Menghitung Return Sederhana</span></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>$$R = \frac{P_t - P_{t-1}}{P_{t-1}} \times 100\%$$</span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>Di mana:</span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>$R$ = Return</span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>$P_t$ = Harga pada waktu $t$ (harga jual)</span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>$P_{t-1}$ = Harga pada waktu $t-1$ (harga beli)</span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a><span class="fu">### Contoh Perhitungan</span></span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>Kamu membeli saham BBRI di harga Rp 4.500 dan menjualnya di harga Rp 5.200.</span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a>$$R = \frac{5.200 - 4.500}{4.500} \times 100\% = \frac{700}{4.500} \times 100\% = 15,56\%$$</span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a><span class="fu">### Jika Ada Dividen</span></span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a>$$R_{total} = \frac{(P_t - P_{t-1}) + D_t}{P_{t-1}} \times 100\%$$</span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a>Jika selama memegang saham kamu juga menerima dividen Rp 200:</span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a>$$R_{total} = \frac{(5.200 - 4.500) + 200}{4.500} \times 100\% = \frac{900}{4.500} \times 100\% = 20\%$$</span>
+<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a><span class="fu">## Apa Itu Risiko? {#risiko}</span></span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a>**Risiko** bukan hanya tentang rugi. Risiko adalah **ketidakpastian** — yaitu kemungkinan bahwa return aktual berbeda dari return yang diharapkan.</span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a>::: {.callout-important}</span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a><span class="fu">## Definisi Kunci</span></span>
+<span id="cb2-50"><a href="#cb2-50" aria-hidden="true" tabindex="-1"></a>Risiko = Ketidakpastian. Saham bisa naik lebih tinggi dari perkiraan (risiko positif) atau turun lebih rendah (risiko negatif). Yang kita ukur adalah **seberapa besar penyimpangan** dari rata-rata.</span>
+<span id="cb2-51"><a href="#cb2-51" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-52"><a href="#cb2-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-53"><a href="#cb2-53" aria-hidden="true" tabindex="-1"></a><span class="fu">### Mengukur Risiko: Standar Deviasi</span></span>
+<span id="cb2-54"><a href="#cb2-54" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-55"><a href="#cb2-55" aria-hidden="true" tabindex="-1"></a>$$\sigma = \sqrt{\frac{\sum_{i=1}^{n}(R_i - \bar{R})^2}{n-1}}$$</span>
+<span id="cb2-56"><a href="#cb2-56" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-57"><a href="#cb2-57" aria-hidden="true" tabindex="-1"></a>Di mana:</span>
+<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>$\sigma$ = standar deviasi (ukuran risiko)</span>
+<span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>$R_i$ = return periode ke-$i$</span>
+<span id="cb2-61"><a href="#cb2-61" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>$\bar{R}$ = rata-rata return</span>
+<span id="cb2-62"><a href="#cb2-62" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>$n$ = jumlah periode</span>
+<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-64"><a href="#cb2-64" aria-hidden="true" tabindex="-1"></a>**Interpretasi:** Semakin besar standar deviasi, semakin besar fluktuasi return, semakin tinggi risikonya.</span>
+<span id="cb2-65"><a href="#cb2-65" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-66"><a href="#cb2-66" aria-hidden="true" tabindex="-1"></a><span class="fu">## Risiko Sistematik vs Spesifik {#jenis-risiko}</span></span>
+<span id="cb2-67"><a href="#cb2-67" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-68"><a href="#cb2-68" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Jenis <span class="pp">|</span> Nama Lain <span class="pp">|</span> Sumber <span class="pp">|</span> Bisa Dihilangkan? <span class="pp">|</span> Contoh <span class="pp">|</span></span>
+<span id="cb2-69"><a href="#cb2-69" aria-hidden="true" tabindex="-1"></a><span class="pp">|-------|-----------|--------|:-----------------:|--------|</span></span>
+<span id="cb2-70"><a href="#cb2-70" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> **Sistematik** <span class="pp">|</span> Risiko pasar <span class="pp">|</span> Faktor ekonomi makro <span class="pp">|</span> ❌ Tidak <span class="pp">|</span> Inflasi, resesi, perubahan suku bunga <span class="pp">|</span></span>
+<span id="cb2-71"><a href="#cb2-71" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> **Spesifik** <span class="pp">|</span> Risiko unik <span class="pp">|</span> Faktor internal perusahaan <span class="pp">|</span> ✅ Ya, dengan diversifikasi <span class="pp">|</span> Skandal manajemen, produk gagal <span class="pp">|</span></span>
+<span id="cb2-72"><a href="#cb2-72" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-73"><a href="#cb2-73" aria-hidden="true" tabindex="-1"></a><span class="fu">### Risiko Sistematik (Market Risk)</span></span>
+<span id="cb2-74"><a href="#cb2-74" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-75"><a href="#cb2-75" aria-hidden="true" tabindex="-1"></a>Mempengaruhi **seluruh pasar** dan tidak bisa dihindari:</span>
+<span id="cb2-76"><a href="#cb2-76" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-77"><a href="#cb2-77" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Kenaikan suku bunga BI</span>
+<span id="cb2-78"><a href="#cb2-78" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Resesi ekonomi</span>
+<span id="cb2-79"><a href="#cb2-79" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Perang, pandemi, krisis global</span>
+<span id="cb2-80"><a href="#cb2-80" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Perubahan kebijakan pemerintah</span>
+<span id="cb2-81"><a href="#cb2-81" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-82"><a href="#cb2-82" aria-hidden="true" tabindex="-1"></a><span class="fu">### Risiko Spesifik (Unique Risk)</span></span>
+<span id="cb2-83"><a href="#cb2-83" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-84"><a href="#cb2-84" aria-hidden="true" tabindex="-1"></a>Hanya mempengaruhi **perusahaan tertentu** dan bisa dikurangi dengan diversifikasi:</span>
+<span id="cb2-85"><a href="#cb2-85" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-86"><a href="#cb2-86" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>CEO mengundurkan diri</span>
+<span id="cb2-87"><a href="#cb2-87" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Produk di-recall</span>
+<span id="cb2-88"><a href="#cb2-88" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Gagal bayar utang</span>
+<span id="cb2-89"><a href="#cb2-89" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Kompetitor baru yang agresif</span>
+<span id="cb2-90"><a href="#cb2-90" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-91"><a href="#cb2-91" aria-hidden="true" tabindex="-1"></a><span class="fu">## Hubungan Risk-Return {#risk-return}</span></span>
+<span id="cb2-92"><a href="#cb2-92" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-93"><a href="#cb2-93" aria-hidden="true" tabindex="-1"></a>::: {.callout-warning}</span>
+<span id="cb2-94"><a href="#cb2-94" aria-hidden="true" tabindex="-1"></a><span class="fu">## High Risk, High Return — Beneran?</span></span>
+<span id="cb2-95"><a href="#cb2-95" aria-hidden="true" tabindex="-1"></a>Secara teori dan bukti empiris jangka panjang, memang benar bahwa instrumen berisiko tinggi cenderung memberikan return lebih tinggi. **TAPI**, itu dalam jangka panjang dan rata-rata. Dalam jangka pendek, high risk bisa berarti **high loss**.</span>
+<span id="cb2-96"><a href="#cb2-96" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-97"><a href="#cb2-97" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-98"><a href="#cb2-98" aria-hidden="true" tabindex="-1"></a><span class="fu">### Spektrum Risk-Return</span></span>
+<span id="cb2-99"><a href="#cb2-99" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-100"><a href="#cb2-100" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-101"><a href="#cb2-101" aria-hidden="true" tabindex="-1"></a><span class="in">Return ↑</span></span>
+<span id="cb2-102"><a href="#cb2-102" aria-hidden="true" tabindex="-1"></a><span class="in">    |                           Saham small-cap ●</span></span>
+<span id="cb2-103"><a href="#cb2-103" aria-hidden="true" tabindex="-1"></a><span class="in">    |                      Saham blue-chip ●</span></span>
+<span id="cb2-104"><a href="#cb2-104" aria-hidden="true" tabindex="-1"></a><span class="in">    |                 Reksadana saham ●</span></span>
+<span id="cb2-105"><a href="#cb2-105" aria-hidden="true" tabindex="-1"></a><span class="in">    |            Emas ●</span></span>
+<span id="cb2-106"><a href="#cb2-106" aria-hidden="true" tabindex="-1"></a><span class="in">    |       Obligasi ●</span></span>
+<span id="cb2-107"><a href="#cb2-107" aria-hidden="true" tabindex="-1"></a><span class="in">    |  Deposito ●</span></span>
+<span id="cb2-108"><a href="#cb2-108" aria-hidden="true" tabindex="-1"></a><span class="in">    | Tabungan ●</span></span>
+<span id="cb2-109"><a href="#cb2-109" aria-hidden="true" tabindex="-1"></a><span class="in">    +----------------------------------------→ Risiko</span></span>
+<span id="cb2-110"><a href="#cb2-110" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-111"><a href="#cb2-111" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-112"><a href="#cb2-112" aria-hidden="true" tabindex="-1"></a><span class="fu">### Prinsip Penting</span></span>
+<span id="cb2-113"><a href="#cb2-113" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-114"><a href="#cb2-114" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>**Tidak ada free lunch** — return tinggi selalu diiringi risiko tinggi</span>
+<span id="cb2-115"><a href="#cb2-115" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>**Risk premium** — selisih return investasi berisiko vs investasi bebas risiko</span>
+<span id="cb2-116"><a href="#cb2-116" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>**Diversifikasi** bisa mengurangi risiko spesifik, tapi TIDAK bisa menghilangkan risiko sistematik</span>
+<span id="cb2-117"><a href="#cb2-117" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-118"><a href="#cb2-118" aria-hidden="true" tabindex="-1"></a><span class="fu">## Studi Kasus {#studi-kasus}</span></span>
+<span id="cb2-119"><a href="#cb2-119" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-120"><a href="#cb2-120" aria-hidden="true" tabindex="-1"></a><span class="fu">### Perbandingan Return 5 Tahun Terakhir</span></span>
+<span id="cb2-121"><a href="#cb2-121" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-122"><a href="#cb2-122" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Instrumen <span class="pp">|</span> Return 5 Tahun <span class="pp">|</span> Risiko (Volatilitas) <span class="pp">|</span> Catatan <span class="pp">|</span></span>
+<span id="cb2-123"><a href="#cb2-123" aria-hidden="true" tabindex="-1"></a><span class="pp">|-----------|:--------------:|:--------------------:|---------|</span></span>
+<span id="cb2-124"><a href="#cb2-124" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Deposito <span class="pp">|</span> ~25% kumulatif <span class="pp">|</span> Sangat Rendah <span class="pp">|</span> Return stabil tapi rendah <span class="pp">|</span></span>
+<span id="cb2-125"><a href="#cb2-125" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Emas (Antam) <span class="pp">|</span> ~60% kumulatif <span class="pp">|</span> Sedang <span class="pp">|</span> Naik signifikan saat krisis <span class="pp">|</span></span>
+<span id="cb2-126"><a href="#cb2-126" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> BBCA <span class="pp">|</span> ~40% kumulatif <span class="pp">|</span> Sedang <span class="pp">|</span> Blue chip stabil <span class="pp">|</span></span>
+<span id="cb2-127"><a href="#cb2-127" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> GOTO <span class="pp">|</span> -70% kumulatif <span class="pp">|</span> Sangat Tinggi <span class="pp">|</span> Saham tech volatile <span class="pp">|</span></span>
+<span id="cb2-128"><a href="#cb2-128" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> IHSG <span class="pp">|</span> ~15% kumulatif <span class="pp">|</span> Tinggi <span class="pp">|</span> Cermin pasar keseluruhan <span class="pp">|</span></span>
+<span id="cb2-129"><a href="#cb2-129" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-130"><a href="#cb2-130" aria-hidden="true" tabindex="-1"></a>::: {.callout-note}</span>
+<span id="cb2-131"><a href="#cb2-131" aria-hidden="true" tabindex="-1"></a><span class="fu">## Pelajaran</span></span>
+<span id="cb2-132"><a href="#cb2-132" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>BBCA (blue chip) memberikan return baik dengan volatilitas moderat</span>
+<span id="cb2-133"><a href="#cb2-133" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>GOTO (saham pertumbuhan tinggi) volatilitasnya sangat tinggi dan hasilnya negatif</span>
+<span id="cb2-134"><a href="#cb2-134" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Deposito aman tapi return rendah</span>
+<span id="cb2-135"><a href="#cb2-135" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Emas menjadi **safe haven** saat ketidakpastian tinggi</span>
+<span id="cb2-136"><a href="#cb2-136" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-137"><a href="#cb2-137" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-138"><a href="#cb2-138" aria-hidden="true" tabindex="-1"></a><span class="fu">## Aktivitas Minggu Ini {#aktivitas}</span></span>
+<span id="cb2-139"><a href="#cb2-139" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-140"><a href="#cb2-140" aria-hidden="true" tabindex="-1"></a><span class="fu">### Latihan Excel: Hitung Return Saham</span></span>
+<span id="cb2-141"><a href="#cb2-141" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-142"><a href="#cb2-142" aria-hidden="true" tabindex="-1"></a>::: {.callout-important}</span>
+<span id="cb2-143"><a href="#cb2-143" aria-hidden="true" tabindex="-1"></a><span class="fu">## Tugas Individu</span></span>
+<span id="cb2-144"><a href="#cb2-144" aria-hidden="true" tabindex="-1"></a>Ambil data harga saham riil dan hitung return secara manual.</span>
+<span id="cb2-145"><a href="#cb2-145" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-146"><a href="#cb2-146" aria-hidden="true" tabindex="-1"></a>**Instruksi:**</span>
+<span id="cb2-147"><a href="#cb2-147" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-148"><a href="#cb2-148" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>Pilih 2 saham yang kamu beli di tugas Minggu 3</span>
+<span id="cb2-149"><a href="#cb2-149" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>Ambil data harga penutupan harian selama 1 bulan terakhir dari Yahoo Finance / Stockbit (screenshot sumber data)</span>
+<span id="cb2-150"><a href="#cb2-150" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>Hitung: (a) return harian, (b) rata-rata return, (c) return kumulatif 1 bulan</span>
+<span id="cb2-151"><a href="#cb2-151" aria-hidden="true" tabindex="-1"></a><span class="ss">4. </span>Perhitungan WAJIB tulis tangan di kertas, lalu foto/scan</span>
+<span id="cb2-152"><a href="#cb2-152" aria-hidden="true" tabindex="-1"></a><span class="ss">5. </span>Jawab: dari 2 saham ini, mana yang returnnya lebih baik? Kenapa menurutmu?</span>
+<span id="cb2-153"><a href="#cb2-153" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-154"><a href="#cb2-154" aria-hidden="true" tabindex="-1"></a>**Format:** Foto hitungan tangan + screenshot sumber data + jawaban refleksi. Maks 3 halaman.</span>
+<span id="cb2-155"><a href="#cb2-155" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb2-156"><a href="#cb2-156" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-157"><a href="#cb2-157" aria-hidden="true" tabindex="-1"></a><span class="fu">### Rubrik Penilaian</span></span>
+<span id="cb2-158"><a href="#cb2-158" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-159"><a href="#cb2-159" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Aspek <span class="pp">|</span> Bobot <span class="pp">|</span></span>
+<span id="cb2-160"><a href="#cb2-160" aria-hidden="true" tabindex="-1"></a><span class="pp">|-------|:-----:|</span></span>
+<span id="cb2-161"><a href="#cb2-161" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Kebenaran perhitungan return <span class="pp">|</span> 35% <span class="pp">|</span></span>
+<span id="cb2-162"><a href="#cb2-162" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Kelengkapan data dan sumber (screenshot) <span class="pp">|</span> 25% <span class="pp">|</span></span>
+<span id="cb2-163"><a href="#cb2-163" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Kualitas refleksi perbandingan <span class="pp">|</span> 25% <span class="pp">|</span></span>
+<span id="cb2-164"><a href="#cb2-164" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Kerapian dan kejelasan hitungan tangan <span class="pp">|</span> 15% <span class="pp">|</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+</div></div></div></div></div>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

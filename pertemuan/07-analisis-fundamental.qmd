@@ -1,0 +1,188 @@
+---
+title: "Analisis Fundamental: Berapa Harga Wajar Saham?"
+subtitle: "Pertemuan 07"
+description: "Pendekatan top-down, indikator makro, valuasi relatif (PER, PBV), Dividend Discount Model, dan konsep undervalued/overvalued."
+---
+
+## Pendekatan Top-Down {#top-down}
+
+Analisis fundamental menggunakan pendekatan **dari atas ke bawah** (top-down):
+
+```
+🌍 Ekonomi Makro
+    ↓
+🏭 Analisis Sektor / Industri
+    ↓
+🏢 Analisis Perusahaan
+    ↓
+📊 Valuasi Saham
+```
+
+### Logika Top-Down
+
+1. **Ekonomi makro baik** → investasi di saham menarik
+2. **Sektor tertentu prospektif** → pilih sektor yang akan tumbuh
+3. **Perusahaan terbaik di sektor** → pilih yang paling sehat dan murah
+4. **Hitung harga wajar** → putuskan beli atau tidak
+
+## Indikator Makro yang Perlu Diperhatikan {#indikator-makro}
+
+| Indikator | Penjelasan | Dampak ke Saham |
+|-----------|------------|-----------------|
+| **BI Rate** | Suku bunga acuan Bank Indonesia | BI Rate ↑ → saham cenderung ↓ (investasi beralih ke deposito) |
+| **Inflasi** | Kenaikan harga umum | Inflasi tinggi → daya beli ↓ → laba perusahaan tertekan |
+| **GDP Growth** | Pertumbuhan ekonomi | GDP tumbuh → konsumsi ↑ → pendapatan perusahaan ↑ |
+| **Kurs USD/IDR** | Nilai tukar rupiah | Rupiah melemah → biaya impor ↑ → laba perusahaan importir ↓ |
+| **Harga komoditas** | Minyak, CPO, batu bara, dll. | Komoditas ↑ → saham komoditas ↑, saham consumer ↓ |
+
+::: {.callout-tip}
+## Sumber Data Makro
+- **Bank Indonesia (bi.go.id)** — BI Rate, inflasi, kurs
+- **BPS (bps.go.id)** — GDP, inflasi sektoral
+- **Kemenkeu (kemenkeu.go.id)** — APBN, kebijakan fiskal
+:::
+
+## Valuasi Relatif {#valuasi-relatif}
+
+Valuasi relatif membandingkan **harga saham** dengan metrik keuangan, lalu dibandingkan dengan perusahaan sejenis.
+
+### Price to Earnings Ratio (PER)
+
+$$\text{PER} = \frac{\text{Harga Saham}}{\text{EPS}}$$
+
+**Cara Pakai:**
+
+1. Hitung PER perusahaan target
+2. Bandingkan dengan **PER rata-rata sektor**
+3. Jika PER perusahaan < PER sektor → *relatif* lebih murah
+4. Jika PER perusahaan > PER sektor → *relatif* lebih mahal
+
+**Estimasi Harga Wajar:**
+
+$$\text{Harga Wajar} = \text{EPS} \times \text{PER rata-rata sektor}$$
+
+### Price to Book Value (PBV)
+
+$$\text{PBV} = \frac{\text{Harga Saham}}{\text{BV per Share}}$$
+
+**Interpretasi:**
+
+- PBV < 1 → pasar menghargai di bawah nilai buku → bisa undervalued (atau ada masalah fundamental)
+- PBV 1–3 → wajar untuk kebanyakan sektor
+- PBV > 3 → pasar sangat optimis terhadap pertumbuhan masa depan
+
+### Jebakan Umum Valuasi Relatif ⚠️
+
+| Jebakan | Penjelasan |
+|---------|------------|
+| **Value trap** | PER/PBV rendah bukan karena murah, tapi karena laba akan terus turun |
+| **Membandingkan lintas sektor** | PER bank ≠ PER tech → harus sesama sektor |
+| **Mengabaikan pertumbuhan** | PER tinggi bisa wajar jika pertumbuhan laba tinggi |
+| **Data historis vs forward** | PER dengan laba tahun lalu vs estimasi laba tahun depan |
+
+## Dividend Discount Model (DDM) {#ddm}
+
+Untuk saham yang rutin membagikan dividen, kita bisa menggunakan **Gordon Growth Model** — versi sederhana dari DDM.
+
+### Rumus Gordon Growth Model
+
+$$P_0 = \frac{D_1}{r - g}$$
+
+Di mana:
+
+- $P_0$ = harga wajar saham hari ini
+- $D_1$ = dividen yang diharapkan tahun depan
+- $r$ = required rate of return (tingkat pengembalian yang diharapkan investor)
+- $g$ = tingkat pertumbuhan dividen (growth rate)
+
+### Contoh Perhitungan
+
+**Data BBRI:**
+
+- Dividen tahun ini ($D_0$) = Rp 250
+- Pertumbuhan dividen ($g$) = 8%
+- Required return ($r$) = 15%
+
+**Langkah 1:** Hitung $D_1$
+$$D_1 = D_0 \times (1 + g) = 250 \times 1,08 = \text{Rp 270}$$
+
+**Langkah 2:** Hitung harga wajar
+$$P_0 = \frac{270}{0,15 - 0,08} = \frac{270}{0,07} = \text{Rp 3.857}$$
+
+**Interpretasi:**
+
+- Jika harga pasar BBRI saat ini Rp 3.500 → **undervalued** (beli!)
+- Jika harga pasar BBRI saat ini Rp 4.500 → **overvalued** (tahan/jual)
+
+::: {.callout-warning}
+## Keterbatasan Gordon Growth Model
+- Hanya cocok untuk perusahaan yang **rutin membagi dividen**
+- Asumsi pertumbuhan dividen **konstan selamanya** — tidak realistis
+- Sangat sensitif terhadap perubahan kecil pada $r$ dan $g$
+- Jika $g > r$ → rumus tidak berlaku
+:::
+
+## Undervalued vs Overvalued {#valuasi}
+
+| Status | Definisi | Aksi |
+|--------|----------|------|
+| **Undervalued** | Harga pasar < harga wajar | Potensi beli → harga bisa naik ke harga wajar |
+| **Fairly valued** | Harga pasar ≈ harga wajar | Tahan → harga sudah mencerminkan nilai wajar |
+| **Overvalued** | Harga pasar > harga wajar | Pertimbangkan jual → harga bisa turun ke harga wajar |
+
+### Margin of Safety
+
+Benjamin Graham (mentor Warren Buffett) mengajarkan konsep **margin of safety**:
+
+> Beli saham hanya ketika harganya **jauh di bawah** harga wajar, sebagai perlindungan terhadap kesalahan analisis.
+
+$$\text{Margin of Safety} = \frac{\text{Harga Wajar} - \text{Harga Pasar}}{\text{Harga Wajar}} \times 100\%$$
+
+Umumnya investor value menginginkan margin of safety **minimal 20–30%**.
+
+## Studi Kasus: Valuasi Emiten Populer {#studi-kasus}
+
+### Contoh: Valuasi BBRI dengan PER Relatif
+
+| Data | Nilai |
+|------|------:|
+| EPS BBRI (TTM) | Rp 350 |
+| Harga saham BBRI | Rp 4.800 |
+| PER BBRI | 13,7x |
+| PER rata-rata sektor perbankan | 12,0x |
+| Harga wajar (PER sektor) | Rp 350 × 12 = **Rp 4.200** |
+
+**Kesimpulan:** Berdasarkan PER relatif, BBRI saat ini sedikit *overvalued* (harga pasar Rp 4.800 vs harga wajar Rp 4.200). Namun PER BBRI yang lebih tinggi dari rata-rata sektor bisa dijustifikasi jika pertumbuhan labanya juga lebih tinggi.
+
+::: {.callout-note}
+## Catatan Penting
+Valuasi bukan ilmu pasti. Ini adalah **estimasi** berdasarkan asumsi. Investor yang baik menggunakan beberapa metode valuasi dan mempertimbangkan faktor kualitatif (manajemen, competitive advantage, prospek industri).
+:::
+
+## Aktivitas Minggu Ini {#aktivitas}
+
+### Tugas: Valuasi Saham Sederhana
+
+::: {.callout-important}
+## Tugas Individu
+Lakukan valuasi saham menggunakan PER relatif dan/atau Gordon Growth Model.
+
+**Instruksi:**
+
+1. Pilih 1 emiten dari tugas Minggu 6 yang menurutmu lebih menarik
+2. Cari data: EPS, harga saham saat ini, rata-rata PER sektor (screenshot dari Stockbit/RTI)
+3. Hitung harga wajar menggunakan PER relatif: Harga Wajar = EPS × PER rata-rata sektor
+4. Untuk emiten yang rutin bagi dividen: coba hitung juga dengan Gordon Growth Model
+5. Kesimpulan: apakah saham ini undervalued atau overvalued? Rekomendasi: beli, tahan, atau jual?
+
+**Format:** Hitungan tulis tangan + screenshot data + kesimpulan. Maks 3 halaman.
+:::
+
+### Rubrik Penilaian
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Kebenaran perhitungan valuasi | 35% |
+| Kelengkapan dan keakuratan data input | 25% |
+| Konsistensi kesimpulan dengan hitungan | 25% |
+| Kerapian penyajian | 15% |

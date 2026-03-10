@@ -1,0 +1,136 @@
+---
+title: "Pasar Modal Indonesia"
+subtitle: "Manajemen Investasi — Pertemuan 03"
+author: "EKM 19608 — Perbanas Institute"
+format:
+  revealjs:
+    theme: moon
+    slide-number: true
+    transition: slide
+    chalkboard: true
+    footer: "Manajemen Investasi | Pertemuan 03"
+    css: slides-style.css
+    smaller: false
+    scrollable: true
+---
+
+## Agenda Hari Ini {.center}
+
+1. Bursa Efek Indonesia (BEI)
+2. Pemain Pasar Modal
+3. Cara Buka Rekening Saham
+4. Mekanisme Jual-Beli Saham
+5. Indeks Saham
+6. Jam Perdagangan & Settlement
+
+---
+
+## Bursa Efek Indonesia (BEI) 🏛️
+
+- Didirikan **1912** (Batavia) → aktif kembali **1977** → merger **2007**
+- **800+ emiten** tercatat
+- Fungsi: infrastruktur perdagangan, pengawasan, penyebaran informasi
+
+. . .
+
+### Fun Fact
+Dulu bursa menggunakan **papan tulis** untuk mencatat harga. Sekarang semua **elektronik** dan bisa diakses dari HP!
+
+---
+
+## Pemain Pasar Modal {.smaller}
+
+| Pihak | Peran |
+|-------|-------|
+| **Emiten** | Perusahaan yang menerbitkan saham/obligasi |
+| **Investor** | Pembeli efek (kamu!) |
+| **Broker** | Perantara jual-beli (Mandiri Sekuritas, dll.) |
+| **OJK** | Pengawas & regulator |
+| **KSEI** | Penyimpanan & penyelesaian |
+| **KPEI** | Kliring & penjaminan |
+| **BEI** | Penyelenggara perdagangan |
+
+. . .
+
+> **Alur:** Emiten → BEI → Investor (via Broker) → KSEI → KPEI → OJK
+
+---
+
+## Cara Buka Rekening Saham 📱
+
+1. **Pilih sekuritas** (Stockbit, Ajaib, IPOT, dll.)
+2. **Isi formulir** — KTP, data diri
+3. **Upload dokumen** — foto KTP, selfie
+4. **Verifikasi** (1–3 hari kerja)
+5. **RDN aktif** → deposit dana → mulai transaksi!
+
+. . .
+
+> 💡 Banyak yang **100% digital** dan tanpa minimal deposit
+
+---
+
+## Mekanisme Jual-Beli {.smaller}
+
+| Istilah | Penjelasan |
+|---------|------------|
+| **Lot** | 100 lembar saham |
+| **Bid** | Harga penawaran pembeli |
+| **Ask** | Harga penawaran penjual |
+| **Spread** | Selisih bid & ask |
+| **Market Order** | Beli/jual di harga pasar |
+| **Limit Order** | Beli/jual di harga yang ditentukan |
+
+---
+
+## Indeks Saham
+
+| Indeks | Jumlah | Keterangan |
+|--------|:------:|------------|
+| **IHSG** | Semua | Cermin keseluruhan pasar |
+| **LQ45** | 45 | Paling likuid |
+| **IDX30** | 30 | 30 terpilih dari LQ45 |
+| **JII** | 30 | Saham syariah paling likuid |
+
+. . .
+
+- IHSG naik → sentimen **positif** 📈
+- IHSG turun → sentimen **negatif** 📉
+
+---
+
+## Jam Perdagangan & Settlement
+
+| Sesi | Waktu (WIB) |
+|------|:-----------:|
+| Sesi I | 09:00 – 11:30 |
+| Sesi II | 13:30 – 14:50 |
+
+. . .
+
+### Settlement T+2
+Beli Senin → saham resmi berpindah **Rabu**
+Jual Senin → dana masuk RDN **Rabu**
+
+---
+
+## Tugas Minggu Ini 📝
+
+**Simulasi Buka Rekening & Pasang Order**
+
+1. Daftar di platform **virtual trading**
+2. Pasang **3 order beli** saham berbeda sektor
+3. Screenshot setiap order (kode saham, harga, lot, timestamp)
+4. Tulis alasan pemilihan setiap saham
+5. Screenshot portofolio akhir
+
+---
+
+## Takeaway 🎯 {.center}
+
+1. BEI = tempat jual-beli saham di Indonesia
+2. Buka rekening saham sekarang **mudah dan cepat**
+3. Pahami mekanisme jual-beli sebelum mulai
+4. IHSG = barometer kesehatan pasar saham
+
+> **Minggu depan:** Memahami Return dan Risiko 📊

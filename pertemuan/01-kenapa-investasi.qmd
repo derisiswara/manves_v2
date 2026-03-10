@@ -1,0 +1,153 @@
+---
+title: "Kenapa Harus Investasi?"
+subtitle: "Pertemuan 01"
+description: "Memahami alasan pentingnya investasi, perbedaan investasi vs menabung, time value of money, inflasi, dan profil risiko investor."
+---
+
+## Mengapa Harus Investasi? {#mengapa-investasi}
+
+Sebelum membahas teori dan teknik investasi, pertanyaan paling mendasar yang harus dijawab adalah: **kenapa kita harus berinvestasi?**
+
+Banyak orang merasa cukup dengan menabung di rekening bank. Namun, apakah uang yang disimpan di tabungan benar-benar "aman"? Mari kita bahas.
+
+### Investasi vs Menabung vs Spekulasi
+
+Tiga istilah ini sering dicampuradukkan, padahal maknanya sangat berbeda:
+
+| Aspek | Menabung | Investasi | Spekulasi |
+|-------|----------|-----------|-----------|
+| **Tujuan** | Menyimpan uang dengan aman | Mengembangkan kekayaan | Mencari keuntungan cepat |
+| **Jangka waktu** | Pendek | Menengah – panjang | Sangat pendek |
+| **Risiko** | Sangat rendah | Terukur | Sangat tinggi |
+| **Return** | Rendah (bunga tabungan) | Moderat – tinggi | Tidak pasti |
+| **Contoh** | Tabungan bank, celengan | Saham, reksadana, obligasi | Trading harian, crypto leverage |
+| **Basis keputusan** | Keamanan | Analisis | Prediksi / spekulasi |
+
+::: {.callout-tip}
+## Prinsip Dasar
+**Menabung** adalah menyimpan, **investasi** adalah mengembangkan, dan **spekulasi** adalah bertaruh. Ketiganya punya tempat masing-masing dalam perencanaan keuangan, tapi jangan sampai tertukar!
+:::
+
+### Tujuan Investasi
+
+Setiap orang punya alasan berbeda untuk berinvestasi. Beberapa tujuan umum:
+
+1. **Dana darurat** — memiliki cadangan 3–6 bulan pengeluaran
+2. **Membeli rumah** — mengumpulkan DP atau dana pembelian
+3. **Dana pensiun** — mempersiapkan masa tua yang nyaman
+4. **Dana pendidikan anak** — biaya pendidikan terus naik setiap tahun
+5. **Menikah** — mempersiapkan dana pesta dan kehidupan baru
+6. **Kebebasan finansial** — passive income melebihi pengeluaran
+
+## Time Value of Money {#time-value-of-money}
+
+Konsep paling fundamental dalam investasi: **uang hari ini lebih berharga daripada uang yang sama di masa depan.**
+
+### Mengapa?
+
+- Uang hari ini bisa diinvestasikan dan menghasilkan return
+- Inflasi menggerus daya beli uang seiring waktu
+- Ada ketidakpastian di masa depan
+
+### Contoh Sederhana
+
+Jika kamu punya Rp 1.000.000 hari ini dan menginvestasikannya dengan return 10% per tahun:
+
+| Tahun | Nilai |
+|:-----:|------:|
+| 0 | Rp 1.000.000 |
+| 1 | Rp 1.100.000 |
+| 2 | Rp 1.210.000 |
+| 5 | Rp 1.610.510 |
+| 10 | Rp 2.593.742 |
+
+$$FV = PV \times (1 + r)^n$$
+
+Di mana:
+
+- $FV$ = Future Value (nilai masa depan)
+- $PV$ = Present Value (nilai saat ini)
+- $r$ = tingkat return per periode
+- $n$ = jumlah periode
+
+## Inflasi: Musuh Diam-Diam Uangmu {#inflasi}
+
+Inflasi adalah kenaikan harga barang dan jasa secara umum dari waktu ke waktu. Inflasi membuat **daya beli** uangmu menurun.
+
+### Dampak Inflasi
+
+Dengan inflasi rata-rata 5% per tahun di Indonesia:
+
+| Item | Harga 2015 | Harga 2025 (estimasi) |
+|------|:----------:|:---------------------:|
+| Nasi Padang | Rp 15.000 | Rp 24.400 |
+| Kos-kosan | Rp 800.000/bln | Rp 1.300.000/bln |
+| Bensin per liter | Rp 7.300 | Rp 11.900 |
+
+::: {.callout-warning}
+## Tabungan vs Inflasi
+Jika bunga tabungan bank hanya **1–2% per tahun** sementara inflasi **4–5% per tahun**, maka uangmu di tabungan sebenarnya **menyusut** daya belinya setiap tahun! Inilah alasan utama mengapa menabung saja tidak cukup.
+:::
+
+### Return Riil
+
+$$\text{Return riil} \approx \text{Return nominal} - \text{Inflasi}$$
+
+Contoh: Jika deposito memberikan bunga 5% dan inflasi 4%, maka return riil hanya **1%**.
+
+## Profil Risiko Investor {#profil-risiko}
+
+Tidak semua orang cocok dengan jenis investasi yang sama. **Profil risiko** menentukan seberapa besar risiko yang sanggup kamu tanggung.
+
+### Tiga Tipe Investor
+
+| Tipe | Karakteristik | Instrumen Cocok | Porsi Saham |
+|------|---------------|-----------------|:-----------:|
+| **Konservatif** | Mengutamakan keamanan, tidak suka fluktuasi | Deposito, obligasi pemerintah, reksadana pasar uang | 10–30% |
+| **Moderat** | Siap menerima fluktuasi terbatas demi return lebih baik | Reksadana campuran, obligasi, saham blue chip | 30–60% |
+| **Agresif** | Siap menerima fluktuasi tinggi demi potensi return maksimal | Saham, reksadana saham, ETF | 60–90% |
+
+### Faktor yang Mempengaruhi Profil Risiko
+
+1. **Usia** — semakin muda, semakin agresif (punya waktu recovery)
+2. **Pendapatan** — pendapatan stabil memungkinkan profil lebih agresif
+3. **Tanggungan** — semakin banyak tanggungan, semakin konservatif
+4. **Pengetahuan** — pemahaman investasi mempengaruhi keberanian
+5. **Tujuan investasi** — jangka pendek cenderung konservatif, jangka panjang bisa lebih agresif
+
+::: {.callout-note}
+## Kuis Profil Risiko
+Coba kuis profil risiko di aplikasi **Bibit** atau **Bareksa** untuk mengetahui profil investormu! Hasilnya akan kita gunakan sebagai referensi sepanjang semester.
+:::
+
+## Aktivitas Minggu Ini {#aktivitas}
+
+### Mini-Kuis: "Profil Investor Kamu"
+
+Isi kuis profil risiko menggunakan Google Form yang dibagikan di kelas. Hasil kuis akan dibahas bersama.
+
+### Tugas Individu: Peta Keuangan Pribadi
+
+::: {.callout-important}
+## Detail Tugas
+Buat pemetaan kondisi keuangan pribadi saat ini dan target keuangan 5 tahun ke depan.
+
+**Instruksi:**
+
+1. Buat daftar semua sumber pemasukan dan pengeluaran bulanan (tulis tangan/Excel, screenshot)
+2. Hitung berapa persen yang bisa disisihkan untuk investasi
+3. Tulis 3 target keuangan realistis untuk 5 tahun ke depan
+4. Tentukan profil risiko kamu dan jelaskan kenapa
+5. Sertakan screenshot hasil kuis profil risiko dari Bibit/Bareksa
+
+**Format:** Tulis tangan di kertas A4 (foto/scan) + screenshot kuis. Maks 2 halaman.
+:::
+
+### Rubrik Penilaian
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Kelengkapan data keuangan pribadi | 30% |
+| Kerealistisan target keuangan | 25% |
+| Konsistensi profil risiko dengan penjelasan | 25% |
+| Kerapian dan kejujuran penyajian | 20% |

@@ -1,86 +1,79 @@
 ---
-title: "Manajemen Investasi dan Portofolio"
-subtitle: "Program Studi S1 Manajemen"
+title: "Manajemen Investasi"
+subtitle: "EKM 19608 — Program Studi S1 Manajemen, Perbanas Institute"
 number-sections: false
 ---
 
 ::: {.hero-section}
 ## Selamat Datang
 
-Mata kuliah **Manajemen Investasi dan Portofolio** membahas teori dan praktik pengelolaan investasi secara menyeluruh — mulai dari gambaran umum investasi, analisis makroekonomi, teori portofolio Markowitz, CAPM, hingga evaluasi kinerja portofolio dan instrumen derivatif.
-
-**Referensi Utama:** Adnyana, I M. (2020). *Manajemen Investasi dan Portofolio*. LPU-UNAS.
+Matakuliah **Manajemen Investasi** mempelajari teori dan praktik manajemen investasi di pasar keuangan domestik dan global. Materi dirancang agar mudah dipahami dengan pendekatan kontekstual menggunakan contoh-contoh dari pasar keuangan Indonesia, simulasi investasi, dan aktivitas hands-on yang relevan dengan kehidupan finansial mahasiswa.
 :::
 
 ## Deskripsi Mata Kuliah
 
-Mata kuliah ini dirancang untuk memberikan pemahaman komprehensif tentang manajemen investasi dan portofolio. Mahasiswa akan mempelajari proses keputusan investasi, analisis fundamental dan teknikal, pembentukan portofolio yang efisien dan optimal, serta evaluasi kinerja portofolio.
+Secara komprehensif, matakuliah ini menjelaskan paradigma konseptual dan aplikasi ekstensifnya dalam praktik. Pembahasan dimulai dari alasan pentingnya berinvestasi, mengenal produk investasi, memahami pasar modal Indonesia, menghitung return dan risiko, menyusun portofolio dengan diversifikasi, membaca laporan keuangan, melakukan valuasi saham, analisis teknikal, reksadana & ETF, obligasi, derivatif, evaluasi kinerja, behavioral finance, hingga investasi di era digital dan perencanaan keuangan pribadi.
 
-Pembahasan dimulai dari gambaran umum investasi, berlanjut ke analisis makroekonomi dan fundamental, teori portofolio Markowitz, CAPM, pasar modal yang efisien, penilaian saham dan obligasi, risiko dan return, model tunggal dan multifaktor, teori arbitrase, evaluasi kinerja portofolio, hingga waran dan sekuritas konvertibel.
+### Pendekatan Pembelajaran
 
-Seluruh materi disajikan dengan pendekatan **teori + perhitungan**, di mana setiap konsep dijelaskan secara naratif dan setiap formula disertai contoh perhitungan.
+1. **Kontekstual** — semua konsep dikaitkan dengan produk dan pasar Indonesia yang familiar
+2. **Praktik langsung** — simulasi trading, eksplorasi aplikasi investasi, latihan Excel
+3. **Visual-first** — infografis, chart, dan demo platform lebih banyak daripada rumus
+4. **Bertahap** — konsep dibangun dari sederhana ke kompleks secara gradual
+5. **Kolaboratif** — banyak diskusi kelompok dan proyek bersama
 
-## Capaian Pembelajaran Lulusan (CPL)
+## Capaian Pembelajaran Matakuliah (CPMK)
 
 Setelah menyelesaikan mata kuliah ini, mahasiswa diharapkan mampu:
 
-1. **Memahami** gambaran umum investasi, lingkungan investasi, dan proses investasi.
-2. **Menganalisis** kondisi makroekonomi serta menerapkan analisis fundamental dan teknikal.
-3. **Menerapkan** teori portofolio Markowitz untuk membentuk portofolio yang efisien dan optimal.
-4. **Menganalisis** hubungan risiko dan return menggunakan CAPM, model tunggal, dan model multifaktor.
-5. **Menghitung** nilai intrinsik saham biasa dan obligasi menggunakan berbagai model penilaian.
-6. **Mengevaluasi** kinerja portofolio menggunakan Indeks Sharpe, Treynor, dan Jensen.
-7. **Memahami** konsep waran, sekuritas konvertibel, dan teori arbitrase.
+1. **Memahami** alasan pentingnya investasi dan membedakan jenis-jenis produk investasi.
+2. **Memahami** mekanisme pasar modal Indonesia dan peran lembaga terkait.
+3. **Menghitung** return dan risiko investasi secara sederhana.
+4. **Menyusun** portofolio investasi dengan prinsip diversifikasi.
+5. **Membaca** laporan keuangan dan melakukan valuasi saham sederhana.
+6. **Mengevaluasi** kinerja investasi dan menerapkan prinsip perencanaan keuangan pribadi.
 
 ## Jadwal Pertemuan
 
 ::: {.schedule-table}
 
-| Pertemuan | Topik | Referensi |
-|:---------:|-------|-----------|
-| 1 | Gambaran Umum Investasi | Adnyana, BAB I |
-| 2 | Analisis Makroekonomi, Fundamental & Teknikal | Adnyana, BAB II |
-| 3 | Teori Portofolio dengan Pendekatan Markowitz | Adnyana, BAB III |
-| 4 | Capital Asset Pricing Model (CAPM) | Adnyana, BAB IV |
-| 5 | Pasar Modal yang Efisien | Adnyana, BAB V |
-| 6 | Penilaian Saham Biasa | Adnyana, BAB VI |
-| 7 | Penilaian Obligasi | Adnyana, BAB VII |
-| **8** | **Ujian Tengah Semester (UTS)** | **Materi Pertemuan 1–7** |
-| 9 | Risiko dan Return | Adnyana, BAB VIII |
-| 10 | Model Tunggal (Single Model) | Adnyana, BAB IX |
-| 11 | Model Multifaktor | Adnyana, BAB X |
-| 12 | Teori Pembentukan Harga Arbitrase (APT) | Adnyana, BAB XI |
-| 13 | Evaluasi Kinerja Portofolio | Adnyana, BAB XII |
-| 14 | Waran dan Sekuritas Konvertibel | Adnyana, BAB XIII |
-| **15** | **Minggu Tenang** | **—** |
-| **16** | **Ujian Akhir Semester (UAS)** | **Materi Pertemuan 9–14** |
+| Mg | Topik | Metode |
+|:--:|-------|--------|
+| 1 | Kenapa Harus Investasi? | Diskusi interaktif, kuis profil risiko |
+| 2 | Mengenal Produk-Produk Investasi | Ceramah visual, demo aplikasi |
+| 3 | Pasar Modal Indonesia: Siapa Saja Pemainnya? | Ceramah, video edukasi BEI |
+| 4 | Memahami Return dan Risiko (Konsep Dasar) | Ceramah, latihan Excel |
+| 5 | Diversifikasi & Portofolio | Simulasi portofolio, diskusi kelompok |
+| 6 | Membaca Laporan Keuangan untuk Investasi | Live demo, latihan perbandingan |
+| 7 | Analisis Fundamental: Berapa Harga Wajar Saham? | Ceramah, latihan valuasi |
+| **8** | **Ujian Tengah Semester (UTS)** | **Minggu 1–7** |
+| 9 | Analisis Teknikal: Membaca Grafik Harga Saham | Demo live charting, praktik |
+| 10 | Reksadana dan ETF: Investasi Praktis untuk Pemula | Demo Bibit/Bareksa |
+| 11 | Obligasi: Investasi "Kalem" tapi Penting | Simulasi yield, demo e-SBN |
+| 12 | Mengenal Derivatif dan Manajemen Risiko | Studi kasus hedging |
+| 13 | Mengukur Kinerja Investasi & Behavioral Finance | Kuis interaktif bias |
+| 14 | Investasi di Era Digital & Perencanaan Keuangan | Presentasi kelompok |
 
 :::
 
 ## Sistem Penilaian
 
-| Komponen | Bobot |
-|----------|:-----:|
-| Ujian Tengah Semester (UTS) | 30% |
-| Tugas & Partisipasi | 25% |
-| Ujian Akhir Semester (UAS) | 45% |
-| **Total** | **100%** |
+| Komponen | Bobot | Keterangan |
+|----------|:-----:|------------|
+| Ujian Tengah Semester (UTS) | 25% | PG, essay singkat, studi kasus sederhana |
+| Ujian Akhir Semester (UAS) | 25% | Minggu 9–14 + konsep inti 1–7 |
+| Tugas Individu | 20% | Latihan mingguan: hitung return, analisis rasio, valuasi |
+| Proyek Kelompok | 20% | "Portofolio Investasi Rp 50 Juta" — presentasi minggu 14 |
+| Partisipasi & Kehadiran | 10% | Keaktifan diskusi, kuis interaktif |
+| **Total** | **100%** | |
 
-### Ketentuan Tambahan
+### Proyek Kelompok
 
-- **UTS** mencakup materi Pertemuan 1–7 (gambaran umum, analisis makro/fundamental/teknikal, teori portofolio Markowitz, CAPM, pasar modal efisien, penilaian saham, penilaian obligasi).
-- **UAS** mencakup materi Pertemuan 9–14 (risiko & return, model tunggal, multifaktor, APT, evaluasi kinerja, waran).
-- **Tugas** terdiri dari latihan perhitungan dan studi kasus yang dikumpulkan secara berkala.
-- Kehadiran minimal **75%** dari total pertemuan merupakan syarat mengikuti UAS.
+Setiap kelompok (3–4 orang) menyusun portofolio investasi senilai **Rp 50 juta** untuk profil investor tertentu (ditentukan via undian). Portofolio harus mencakup minimal 3 jenis instrumen (saham, obligasi/sukuk, reksadana, emas, dll.) dengan justifikasi berbasis analisis. Presentasi di minggu 14 dengan format **pitch 10 menit + tanya jawab 5 menit**.
 
-## Prasyarat
+## Navigasi
 
-Mahasiswa disarankan telah menempuh mata kuliah:
-
-- Pengantar Manajemen Keuangan
-- Statistika Bisnis
-- Matematika Ekonomi
-
-## Navigasi Materi
-
-Gunakan menu **Materi** di navbar atas untuk mengakses materi setiap pertemuan. Menu **Latihan** menyediakan kompilasi soal latihan untuk persiapan UTS dan UAS. Halaman **Referensi** memuat daftar pustaka lengkap yang digunakan.
+- **Materi** — akses materi setiap pertemuan
+- **Slides** — presentasi revealjs untuk setiap pertemuan
+- **Tugas** — desain tugas & penilaian, latihan UTS dan UAS
+- **Referensi** — daftar pustaka lengkap

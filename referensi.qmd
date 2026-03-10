@@ -1,91 +1,83 @@
 ---
 title: "Referensi"
-subtitle: "Daftar Pustaka Mata Kuliah Manajemen Investasi dan Portofolio"
+subtitle: "Daftar Pustaka Mata Kuliah Manajemen Investasi"
 number-sections: false
 ---
 
-## Referensi Utama
+## Buku Utama
 
-### Adnyana (2020)
+### Tandelilin (2017)
 
-> Adnyana, I M. (2020). *Manajemen Investasi dan Portofolio*. Lembaga Penerbitan Universitas Nasional (LPU-UNAS). Jakarta. ISBN: 978-623-7376-46-0.
+> Tandelilin, E. (2017). *Pasar Modal: Manajemen Portofolio dan Investasi*. Kanisius. Yogyakarta.
 
-Buku ini merupakan **rujukan utama** untuk seluruh materi perkuliahan. Buku ini membahas secara mendalam proses manajemen investasi, mulai dari gambaran umum investasi, analisis fundamental dan teknikal, teori portofolio Markowitz, CAPM, pasar modal yang efisien, penilaian saham dan obligasi, risiko dan return, model tunggal dan multifaktor, teori arbitrase, evaluasi kinerja portofolio, hingga waran dan sekuritas konvertibel.
-
----
-
-## Referensi Pendukung
-
-### Bodie, Kane & Marcus (2014)
-
-> Bodie, Z., Kane, A., & Marcus, A. J. (2014). *Investments* (9th ed.). McGraw-Hill. Terjemahan: Haratarto, R. B., & Dalimunthe, Z. (2014). *Manajemen Portofolio dan Investasi*. Salemba Empat. Jakarta.
-
-Buku teks klasik yang menyajikan teori investasi secara komprehensif dengan pendekatan yang modern.
+Buku utama yang membahas teori dan praktik manajemen portofolio serta investasi di pasar modal Indonesia secara komprehensif.
 
 ---
 
-### Brigham & Houston (2011)
+### Hartono (2017)
 
-> Brigham, E. F., & Houston, J. F. (2011). *Dasar-dasar Manajemen Keuangan*. Salemba Empat. Jakarta.
+> Hartono, J. (2017). *Teori Portofolio dan Analisis Investasi* (Edisi 11). BPFE Yogyakarta.
 
-Referensi untuk konsep dasar manajemen keuangan yang menjadi fondasi dalam manajemen investasi.
-
----
-
-### Jones, Utama, Frensidy, Ekaputra & Budiman (2009)
-
-> Jones, C. P., Utama, S., Frensidy, B., Ekaputra, I. A., & Budiman, R. U. (2009). *Investment: Analysis and Management (An Indonesian Adaptation)*. 
-
-Adaptasi Indonesia dari buku investasi internasional yang relevan dengan konteks pasar modal Indonesia.
+Referensi klasik berbahasa Indonesia untuk teori portofolio, analisis investasi, dan valuasi sekuritas.
 
 ---
 
-### Fabozzi (2011)
+## Buku Pendukung
 
-> Fabozzi, F. J. (2011). *Investment Management*. Prentice-Hall, Inc. Englewood Cliffs, New Jersey.
+### Bodie, Kane & Marcus (2024)
 
-Buku komprehensif tentang manajemen investasi dari perspektif praktisi dan akademisi.
+> Bodie, Z., Kane, A., & Marcus, A.J. (2024). *Investments* (13th ed.). McGraw-Hill.
 
----
-
-### Gitman & Zutter (2015)
-
-> Gitman, L. J., & Zutter, C. J. (2015). *Principles of Managerial Finance* (Global ed., 14th ed.).
-
-Referensi tambahan untuk prinsip-prinsip keuangan manajerial.
+Buku teks internasional terkini yang menyajikan teori investasi secara komprehensif dan modern.
 
 ---
 
-### Husnan (2009)
+### Halim (2015)
 
-> Husnan, S. (2009). *Dasar-Dasar Teori Portofolio dan Analisis Sekuritas*. UPP STIM YKPN. Yogyakarta.
+> Halim, A. (2015). *Analisis Investasi dan Aplikasinya*. Salemba Empat. Jakarta.
 
-Buku berbahasa Indonesia yang membahas teori portofolio dan analisis sekuritas secara mendalam.
+Referensi tambahan dengan pendekatan aplikatif untuk analisis investasi di Indonesia.
 
 ---
 
-### Miller & Jordan (2009)
+### Zulfikar (2016)
 
-> Miller Jr., W. T., & Jordan, B. D. (2009). *Fundamentals of Investment: Valuation and Management*. McGraw-Hill Irwin.
+> Zulfikar. (2016). *Pengantar Pasar Modal dengan Pendekatan Statistika*. Deepublish.
 
-Referensi untuk dasar-dasar investasi termasuk valuasi dan manajemen portofolio.
+Pengantar pasar modal dengan sudut pandang kuantitatif dan statistika.
+
+---
+
+## Sumber Online & Platform
+
+| Sumber | URL | Kegunaan |
+|--------|-----|----------|
+| IDX | [idx.co.id](https://idx.co.id) | Data emiten, laporan keuangan, edukasi pasar modal |
+| Stockbit | [stockbit.com](https://stockbit.com) | Platform analisis saham dan komunitas |
+| RTI Business | [rti.co.id](https://rti.co.id) | Data pasar dan analisis |
+| Bibit | [bibit.id](https://bibit.id) | Platform reksadana dan robo-advisor |
+| Bareksa | [bareksa.com](https://bareksa.com) | Marketplace reksadana dan obligasi |
+| Bank Indonesia | [bi.go.id](https://bi.go.id) | Data makroekonomi, BI Rate, inflasi |
+| OJK | [ojk.go.id](https://ojk.go.id) | Regulasi, edukasi literasi keuangan |
+| TradingView | [tradingview.com](https://tradingview.com) | Charting dan analisis teknikal |
+| e-SBN | [kemenkeu.go.id](https://www.kemenkeu.go.id) | Obligasi ritel pemerintah |
 
 ---
 
 ## Peta Referensi per Pertemuan
 
-| Pertemuan | Topik | Referensi |
-|:---------:|-------|-----------|
-| 1 | Gambaran Umum Investasi | Adnyana, BAB I |
-| 2 | Analisis Makro, Fundamental & Teknikal | Adnyana, BAB II |
-| 3 | Teori Portofolio Markowitz | Adnyana, BAB III |
-| 4 | CAPM | Adnyana, BAB IV |
-| 5 | Pasar Modal yang Efisien | Adnyana, BAB V |
-| 6 | Penilaian Saham Biasa | Adnyana, BAB VI |
-| 7 | Penilaian Obligasi | Adnyana, BAB VII |
-| 9 | Risiko dan Return | Adnyana, BAB VIII |
-| 10 | Model Tunggal (Single Model) | Adnyana, BAB IX |
-| 11 | Model Multifaktor | Adnyana, BAB X |
-| 12 | Teori Arbitrase (APT) | Adnyana, BAB XI |
-| 13 | Evaluasi Kinerja Portofolio | Adnyana, BAB XII |
-| 14 | Waran dan Sekuritas Konvertibel | Adnyana, BAB XIII |
+| Mg | Topik | Referensi Utama |
+|:--:|-------|-----------------|
+| 1 | Kenapa Harus Investasi? | Tandelilin Bab 1; Hartono Bab 1 |
+| 2 | Mengenal Produk-Produk Investasi | Tandelilin Bab 2; Halim Bab 1–2 |
+| 3 | Pasar Modal Indonesia | Tandelilin Bab 3; Hartono Bab 2 |
+| 4 | Memahami Return dan Risiko | Tandelilin Bab 5; Bodie et al. Ch. 5 |
+| 5 | Diversifikasi & Portofolio | Tandelilin Bab 6; Bodie et al. Ch. 7 |
+| 6 | Membaca Laporan Keuangan | Tandelilin Bab 8; Halim Bab 4 |
+| 7 | Analisis Fundamental | Tandelilin Bab 8–9; Hartono Bab 8 |
+| 9 | Analisis Teknikal | Tandelilin Bab 10; Zulfikar Bab 6 |
+| 10 | Reksadana dan ETF | Tandelilin Bab 4; Halim Bab 5 |
+| 11 | Obligasi | Tandelilin Bab 11; Bodie et al. Ch. 14 |
+| 12 | Derivatif & Manajemen Risiko | Tandelilin Bab 12; Bodie et al. Ch. 20 |
+| 13 | Evaluasi Kinerja & Behavioral Finance | Tandelilin Bab 13; Bodie et al. Ch. 24 |
+| 14 | Investasi Era Digital & Financial Plan | Halim Bab 8; Berbagai sumber online |

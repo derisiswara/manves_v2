@@ -1,0 +1,163 @@
+---
+title: "Pasar Modal Indonesia: Siapa Saja Pemainnya?"
+subtitle: "Pertemuan 03"
+description: "Memahami Bursa Efek Indonesia, pemain pasar modal, mekanisme jual-beli saham, indeks, dan settlement."
+---
+
+## Bursa Efek Indonesia (BEI) {#bei}
+
+**Bursa Efek Indonesia** (Indonesia Stock Exchange / IDX) adalah lembaga yang menyelenggarakan dan menyediakan sistem perdagangan efek di Indonesia.
+
+### Sejarah Singkat
+
+- **1912** — Bursa efek pertama di Indonesia didirikan di Batavia oleh pemerintah Hindia Belanda
+- **1977** — Bursa Efek Jakarta diaktifkan kembali
+- **2007** — Bursa Efek Jakarta dan Bursa Efek Surabaya merger menjadi **Bursa Efek Indonesia (BEI)**
+- Saat ini terdapat **800+ emiten** yang tercatat di BEI
+
+### Fungsi BEI
+
+1. Menyediakan **infrastruktur perdagangan** efek
+2. Menjaga perdagangan yang **teratur, wajar, dan efisien**
+3. Melakukan **pengawasan** terhadap anggota bursa dan emiten
+4. Menyebarluaskan **informasi** pasar kepada publik
+
+## Pemain Pasar Modal {#pemain-pasar}
+
+Pasar modal melibatkan banyak pihak dengan peran masing-masing:
+
+### Struktur Pasar Modal Indonesia
+
+| Pihak | Peran | Contoh |
+|-------|-------|--------|
+| **Emiten** | Perusahaan yang menerbitkan saham/obligasi | BBCA, TLKM, UNVR |
+| **Investor** | Pembeli efek (individu/institusi) | Kamu! Dana pensiun, asuransi |
+| **Broker / Sekuritas** | Perantara jual-beli efek | Mandiri Sekuritas, BNI Sekuritas, Mirae Asset |
+| **OJK** | Pengawas dan regulator pasar modal | Otoritas Jasa Keuangan |
+| **KSEI** | Lembaga penyimpanan dan penyelesaian efek | Kustodian Sentral Efek Indonesia |
+| **KPEI** | Lembaga kliring dan penjaminan | Kliring Penjaminan Efek Indonesia |
+| **BEI** | Penyelenggara perdagangan | Bursa Efek Indonesia |
+
+::: {.callout-note}
+## Alur Sederhana
+**Emiten** → menerbitkan saham → dijual di **BEI** → dibeli **investor** melalui **broker** → dicatat di **KSEI** → dijamin oleh **KPEI** → diawasi **OJK**
+:::
+
+## Cara Buka Rekening Saham {#buka-rekening}
+
+Untuk bisa membeli saham di BEI, kamu perlu membuka **Rekening Dana Nasabah (RDN)** melalui perusahaan sekuritas.
+
+### Langkah-Langkah
+
+1. **Pilih perusahaan sekuritas** — bisa online (Stockbit, Ajaib, IPOT, Bibit) atau konvensional (Mandiri Sekuritas, BNI Sekuritas)
+2. **Isi formulir pendaftaran** — data diri, NPWP (opsional), rekening bank
+3. **Upload dokumen** — KTP, foto selfie, tanda tangan
+4. **Verifikasi** — biasanya 1–3 hari kerja
+5. **RDN aktif** — rekening khusus untuk transaksi saham terbuka
+6. **Deposit dana** — transfer ke RDN untuk mulai bertransaksi
+
+::: {.callout-tip}
+## Tips
+Banyak sekuritas online yang bisa dibuka **100% digital** dan tanpa minimal deposit. Beberapa menawarkan fitur virtual trading untuk latihan tanpa risiko.
+:::
+
+## Mekanisme Jual-Beli Saham {#mekanisme}
+
+### Istilah Penting
+
+| Istilah | Penjelasan |
+|---------|------------|
+| **Lot** | Satuan perdagangan = 100 lembar saham |
+| **Bid** | Harga yang ditawarkan pembeli |
+| **Ask / Offer** | Harga yang ditawarkan penjual |
+| **Spread** | Selisih antara bid dan ask |
+| **Fraksi harga** | Kelipatan minimum perubahan harga |
+| **Order book** | Daftar antrian order beli dan jual |
+
+### Fraksi Harga
+
+| Rentang Harga | Fraksi | Maks Perubahan |
+|:-------------:|:------:|:--------------:|
+| < Rp 200 | Rp 1 | Rp 10 |
+| Rp 200 – Rp 500 | Rp 2 | Rp 20 |
+| Rp 500 – Rp 2.000 | Rp 5 | Rp 50 |
+| Rp 2.000 – Rp 5.000 | Rp 10 | Rp 100 |
+| > Rp 5.000 | Rp 25 | Rp 250 |
+
+### Jenis Order
+
+1. **Market Order** — beli/jual di harga pasar saat ini (eksekusi cepat)
+2. **Limit Order** — beli/jual di harga yang kamu tentukan (belum tentu tereksekusi)
+
+## Mengenal Indeks Saham {#indeks}
+
+Indeks saham adalah **ukuran statistik** yang mencerminkan pergerakan harga sekelompok saham.
+
+### Indeks Utama di BEI
+
+| Indeks | Jumlah Saham | Keterangan |
+|--------|:------------:|------------|
+| **IHSG** | Semua emiten | Indeks Harga Saham Gabungan — cermin keseluruhan pasar |
+| **LQ45** | 45 | Saham paling likuid dan berkapitalisasi besar |
+| **IDX30** | 30 | 30 saham terpilih dari LQ45 |
+| **IDX80** | 80 | 80 saham berlikuiditas tinggi |
+| **Jakarta Islamic Index (JII)** | 30 | Saham syariah paling likuid |
+| **IDX BUMN20** | 20 | Saham BUMN dan afiliasinya |
+
+### Apa Arti Indeks Naik atau Turun?
+
+- **IHSG naik** → secara rata-rata, harga saham di BEI naik → sentimen pasar positif
+- **IHSG turun** → secara rata-rata, harga saham turun → sentimen pasar negatif
+- IHSG bukan berarti SEMUA saham naik/turun, tapi rata-rata tertimbang
+
+## Jam Perdagangan dan Settlement {#jam-perdagangan}
+
+### Jam Perdagangan BEI (Senin–Jumat)
+
+| Sesi | Waktu (WIB) |
+|------|:-----------:|
+| Pra-pembukaan | 08:45 – 09:00 |
+| Sesi I | 09:00 – 11:30 |
+| Istirahat | 11:30 – 13:30 |
+| Sesi II | 13:30 – 14:50 |
+| Pra-penutupan | 14:50 – 15:00 |
+| Pasca-penutupan | 15:00 – 15:15 |
+
+### Settlement T+2
+
+Penyelesaian transaksi saham menggunakan sistem **T+2**, artinya:
+
+- **T** = Hari transaksi (hari kamu beli/jual)
+- **T+2** = 2 hari kerja setelah transaksi, dana/saham berpindah secara resmi
+
+::: {.callout-note}
+Jika kamu jual saham di hari Senin (T), dana akan masuk ke RDN kamu pada hari **Rabu** (T+2).
+:::
+
+## Aktivitas Minggu Ini {#aktivitas}
+
+### Simulasi: Pasang Order Beli/Jual
+
+::: {.callout-important}
+## Tugas Individu
+Lakukan simulasi trading menggunakan virtual trading atau demo account.
+
+**Instruksi:**
+
+1. Daftar di platform virtual trading (Stockbit Virtual Trading / IDX Virtual Trading)
+2. Pasang 3 order beli saham yang berbeda sektor (misal: banking, consumer, tech)
+3. Screenshot setiap order: kode saham, harga bid, jumlah lot, timestamp
+4. Tulis alasan singkat (2–3 kalimat) untuk setiap saham: kenapa pilih saham ini?
+5. Screenshot portofolio akhir setelah semua order tereksekusi
+
+**Format:** Screenshot berlabel + penjelasan singkat per saham. Maks 3 halaman.
+:::
+
+### Rubrik Penilaian
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Kelengkapan screenshot (order + portofolio) | 30% |
+| Diversifikasi sektor (minimal 3 sektor berbeda) | 25% |
+| Kualitas alasan pemilihan saham | 30% |
+| Kerapian penyajian | 15% |

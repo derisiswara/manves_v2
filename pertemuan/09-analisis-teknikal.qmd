@@ -1,0 +1,164 @@
+---
+title: "Analisis Teknikal: Membaca Grafik Harga Saham"
+subtitle: "Pertemuan 09"
+description: "Dasar analisis teknikal: candlestick chart, trend, support & resistance, Moving Average, golden cross & death cross."
+---
+
+## Apa Itu Analisis Teknikal? {#analisis-teknikal}
+
+**Analisis teknikal** adalah metode analisis saham yang berfokus pada **pergerakan harga dan volume** di masa lalu untuk memprediksi arah harga di masa depan.
+
+### Beda dengan Analisis Fundamental
+
+| Aspek | Fundamental | Teknikal |
+|-------|-------------|----------|
+| **Fokus** | Nilai intrinsik perusahaan | Pola pergerakan harga |
+| **Data** | Laporan keuangan, ekonomi makro | Chart harga, volume |
+| **Pertanyaan** | "Berapa nilai wajar saham ini?" | "Kapan waktu terbaik beli/jual?" |
+| **Horizon** | Jangka panjang | Pendek – menengah |
+| **Tools** | Rasio keuangan, DDM | Chart patterns, indikator |
+
+::: {.callout-note}
+## Kombinasi Ideal
+Banyak investor sukses **menggabungkan** keduanya: fundamental untuk memilih **saham apa** yang dibeli, teknikal untuk menentukan **kapan** membeli dan menjual.
+:::
+
+## Membaca Candlestick Chart {#candlestick}
+
+Candlestick chart adalah jenis chart yang paling populer untuk analisis teknikal.
+
+### Anatomi Candlestick
+
+Setiap "candle" menunjukkan 4 informasi harga dalam satu periode:
+
+| Bagian | Keterangan |
+|--------|------------|
+| **Body (badan)** | Rentang antara harga buka dan harga tutup |
+| **Upper shadow (sumbu atas)** | Harga tertinggi dalam periode tersebut |
+| **Lower shadow (sumbu bawah)** | Harga terendah dalam periode tersebut |
+| **Warna hijau/putih** | Harga tutup > harga buka (naik/bullish) |
+| **Warna merah/hitam** | Harga tutup < harga buka (turun/bearish) |
+
+### Pola Candlestick Penting
+
+| Pola | Bentuk | Arti |
+|------|--------|------|
+| **Doji** | Body sangat kecil, shadow panjang | Ketidakpastian pasar |
+| **Hammer** | Body kecil di atas, lower shadow panjang | Potensi reversal naik (bullish) |
+| **Shooting Star** | Body kecil di bawah, upper shadow panjang | Potensi reversal turun (bearish) |
+| **Engulfing Bullish** | Candle hijau besar "menelan" candle merah sebelumnya | Sinyal beli kuat |
+| **Engulfing Bearish** | Candle merah besar "menelan" candle hijau sebelumnya | Sinyal jual kuat |
+
+## Konsep Trend {#trend}
+
+**Trend** adalah arah pergerakan harga secara umum dalam suatu periode waktu.
+
+### Tiga Jenis Trend
+
+| Trend | Ciri | Strategi |
+|-------|------|----------|
+| **Uptrend** 📈 | Higher highs & higher lows (puncak dan lembah makin tinggi) | Cari peluang beli |
+| **Downtrend** 📉 | Lower highs & lower lows (puncak dan lembah makin rendah) | Hindari atau jual |
+| **Sideways** ↔️ | Harga bergerak dalam range terbatas | Beli di support, jual di resistance |
+
+::: {.callout-important}
+## Prinsip Utama
+**"The trend is your friend."** — Jangan melawan arah trend. Beli saat uptrend, jual saat downtrend.
+:::
+
+## Support dan Resistance {#support-resistance}
+
+### Support ("Lantai" Harga)
+
+- Level harga di mana **tekanan beli cukup kuat** untuk menghentikan penurunan
+- Harga cenderung "memantul" naik dari level ini
+- Jika support ditembus → sinyal bearish kuat
+
+### Resistance ("Plafon" Harga)
+
+- Level harga di mana **tekanan jual cukup kuat** untuk menghentikan kenaikan
+- Harga cenderung "memantul" turun dari level ini
+- Jika resistance ditembus → sinyal bullish kuat
+
+### Cara Identifikasi
+
+1. Cari level harga yang **berkali-kali disentuh** tapi tidak ditembus
+2. Semakin sering level diuji, semakin **kuat** level tersebut
+3. Support yang ditembus bisa menjadi **resistance baru**, dan sebaliknya
+
+## Moving Average (MA) {#moving-average}
+
+**Moving Average** adalah rata-rata harga selama $n$ periode terakhir, yang bergerak (berubah) setiap hari.
+
+### Jenis MA yang Umum
+
+| MA | Kegunaan |
+|----|----------|
+| **MA 20** | Trend jangka pendek (~1 bulan perdagangan) |
+| **MA 50** | Trend jangka menengah (~2,5 bulan) |
+| **MA 200** | Trend jangka panjang (~1 tahun) |
+
+### Cara Baca
+
+- Harga **di atas MA** → trend naik (bullish)
+- Harga **di bawah MA** → trend turun (bearish)
+- MA jangka pendek **di atas** MA jangka panjang → momentum positif
+
+## Golden Cross dan Death Cross {#sinyal}
+
+Dua sinyal paling terkenal dari Moving Average:
+
+### Golden Cross ✅
+
+- **MA jangka pendek (MA 20/50)** memotong **MA jangka panjang (MA 200) dari bawah ke atas**
+- Sinyal **bullish** — potensi uptrend dimulai
+- Sering menjadi sinyal **beli**
+
+### Death Cross ❌
+
+- **MA jangka pendek (MA 20/50)** memotong **MA jangka panjang (MA 200) dari atas ke bawah**
+- Sinyal **bearish** — potensi downtrend dimulai
+- Sering menjadi sinyal **jual**
+
+::: {.callout-warning}
+## Peringatan
+Golden cross dan death cross adalah **lagging indicator** — sinyal muncul SETELAH pergerakan harga terjadi. Jangan jadikan satu-satunya dasar keputusan. Gunakan bersama indikator lain dan analisis fundamental.
+:::
+
+## Platform Charting {#platform}
+
+| Platform | Kelebihan | Akses |
+|----------|-----------|-------|
+| **TradingView** | Chart paling lengkap, gratis | tradingview.com |
+| **Stockbit** | Terintegrasi diskusi & data emiten Indonesia | stockbit.com |
+| **Yahoo Finance** | Simple, data historis lengkap | finance.yahoo.com |
+| **IPOT** | Trading + charting dalam satu platform | indopremier.com |
+
+## Aktivitas Minggu Ini {#aktivitas}
+
+### Tugas: Analisis Teknikal Saham Pilihanmu
+
+::: {.callout-important}
+## Tugas Individu
+Analisis chart saham menggunakan tools teknikal dasar.
+
+**Instruksi:**
+
+1. Buka TradingView atau Stockbit charting untuk 1 saham pilihanmu
+2. Identifikasi: (a) trend saat ini, (b) support & resistance terdekat
+3. Pasang indikator MA 20 dan MA 50 — screenshot chart dengan indikator
+4. Identifikasi: apakah ada golden cross atau death cross dalam 3 bulan terakhir?
+5. Tulis rekomendasi teknikal: apakah saat ini waktu yang tepat untuk beli?
+6. Screenshot harus menampilkan tanggal dan nama saham
+
+**Format:** Screenshot chart beranotasi (gambar panah/garis manual) + analisis tertulis. Maks 3 halaman.
+:::
+
+### Rubrik Penilaian
+
+| Aspek | Bobot |
+|-------|:-----:|
+| Ketepatan identifikasi trend | 25% |
+| Ketepatan support/resistance | 25% |
+| Analisis Moving Average dan sinyal | 25% |
+| Kualitas rekomendasi dan argumentasi | 25% |
