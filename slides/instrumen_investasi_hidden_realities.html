@@ -1,0 +1,189 @@
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .container { font-family: var(--font-sans); max-width: 680px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+  .tab { padding: 6px 12px; border-radius: var(--border-radius-md); border: 1px solid var(--color-border-tertiary); background: var(--color-background-secondary); color: var(--color-text-secondary); cursor: pointer; font-size: 13px; font-family: var(--font-sans); transition: all .2s; }
+  .tab.active { background: #534AB7; color: #fff; border-color: #534AB7; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .card { background: var(--color-background-secondary); border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 20px; margin-bottom: 12px; }
+  .card-title { font-size: 16px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 4px; }
+  .card-sub { font-size: 13px; color: var(--color-text-secondary); margin-bottom: 12px; }
+  .row { display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+  .metric { flex: 1; min-width: 120px; padding: 12px; border-radius: var(--border-radius-md); }
+  .metric-label { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .metric-value { font-size: 20px; font-weight: 500; font-family: var(--font-mono); }
+  .metric-note { font-size: 11px; margin-top: 2px; }
+  .m-green { background: #EAF3DE; color: #3B6D11; }
+  .m-red { background: #FCEBEB; color: #A32D2D; }
+  .m-amber { background: #FAEEDA; color: #854F0B; }
+  .m-blue { background: #E6F1FB; color: #185FA5; }
+  .m-purple { background: #EEEDFE; color: #534AB7; }
+  @media (prefers-color-scheme: dark) {
+    .m-green { background: #27500A; color: #C0DD97; }
+    .m-red { background: #501313; color: #F7C1C1; }
+    .m-amber { background: #412402; color: #FAC775; }
+    .m-blue { background: #042C53; color: #B5D4F4; }
+    .m-purple { background: #26215C; color: #CECBF6; }
+  }
+  .trap { padding: 12px 16px; border-left: 3px solid #E24B4A; background: var(--color-background-secondary); border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0; margin-bottom: 8px; font-size: 13px; color: var(--color-text-primary); line-height: 1.6; }
+  .trap-title { font-weight: 500; color: #A32D2D; margin-bottom: 2px; }
+  @media (prefers-color-scheme: dark) { .trap-title { color: #F09595; } }
+  .insight { padding: 12px 16px; border-left: 3px solid #1D9E75; background: var(--color-background-secondary); border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0; margin-bottom: 8px; font-size: 13px; color: var(--color-text-primary); line-height: 1.6; }
+  .insight-title { font-weight: 500; color: #0F6E56; margin-bottom: 2px; }
+  @media (prefers-color-scheme: dark) { .insight-title { color: #5DCAA5; } }
+  .bar-container { margin: 8px 0; }
+  .bar-row { display: flex; align-items: center; margin-bottom: 6px; font-size: 12px; }
+  .bar-label { width: 110px; color: var(--color-text-secondary); flex-shrink: 0; }
+  .bar-track { flex: 1; height: 18px; background: var(--color-background-tertiary); border-radius: 9px; overflow: hidden; position: relative; }
+  .bar-fill { height: 100%; border-radius: 9px; display: flex; align-items: center; justify-content: flex-end; padding-right: 6px; font-size: 10px; font-weight: 500; color: #fff; min-width: 30px; }
+  .section-label { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin: 16px 0 8px; }
+  .formula { font-family: var(--font-mono); font-size: 12px; background: var(--color-background-tertiary); padding: 10px 14px; border-radius: var(--border-radius-md); color: var(--color-text-primary); margin: 8px 0; line-height: 1.8; }
+</style>
+<div class="container">
+  <div class="tabs">
+    <button class="tab active" onclick="showPanel('deposito')">Deposito</button>
+    <button class="tab" onclick="showPanel('obligasi')">Obligasi</button>
+    <button class="tab" onclick="showPanel('saham')">Saham</button>
+    <button class="tab" onclick="showPanel('reksadana')">Reksadana</button>
+    <button class="tab" onclick="showPanel('emas')">Emas & Properti</button>
+  </div>
+
+  <!-- DEPOSITO -->
+  <div id="deposito" class="panel active">
+    <div class="card">
+      <div class="card-title">Deposito — yang tidak diceritakan brosur</div>
+      <div class="card-sub">Simulasi deposito Rp100 juta, tenor 12 bulan</div>
+      <div class="row">
+        <div class="metric m-green"><div class="metric-label">Bunga nominal</div><div class="metric-value">4.25%</div><div class="metric-note">Rata-rata bank besar 2024</div></div>
+        <div class="metric m-red"><div class="metric-label">Pajak bunga 20%</div><div class="metric-value">−0.85%</div><div class="metric-note">PPh final, tidak bisa dikreditkan</div></div>
+        <div class="metric m-red"><div class="metric-label">Inflasi ~3%</div><div class="metric-value">−3.00%</div><div class="metric-note">Daya beli tergerus</div></div>
+      </div>
+      <div class="formula">
+        Nominal: Rp100jt × 4.25% = Rp4.250.000<br>
+        Setelah pajak: Rp4.250.000 × 0.80 = <b>Rp3.400.000</b><br>
+        Real return (setelah inflasi): 4.25% × 0.80 − 3% = <b>+0.40%</b><br>
+        <span style="color: var(--color-text-danger)">→ Nyaris nol. Deposito = penyimpan nilai, bukan penumbuh kekayaan.</span>
+      </div>
+      <div class="trap"><div class="trap-title">Jebakan 1: Penalty break</div>Cairkan sebelum jatuh tempo? Bunga hangus atau dipotong 50%. Likuiditas ≠ seperti tabungan.</div>
+      <div class="trap"><div class="trap-title">Jebakan 2: LPS ceiling</div>Dijamin hanya sampai Rp2 miliar per bank per nasabah. Di atas itu? Risiko penuh di tangan Anda.</div>
+      <div class="trap"><div class="trap-title">Jebakan 3: Opportunity cost</div>Uang terkunci 6-12 bulan. Kalau ada peluang investasi lebih baik muncul, Anda tidak bisa pindah tanpa penalti.</div>
+    </div>
+  </div>
+
+  <!-- OBLIGASI -->
+  <div id="obligasi" class="panel">
+    <div class="card">
+      <div class="card-title">Obligasi — bukan sekadar "meminjamkan uang"</div>
+      <div class="card-sub">Dua realitas berbeda: hold vs trade</div>
+      <div class="row">
+        <div class="metric m-blue"><div class="metric-label">Kupon SBN Ritel</div><div class="metric-value">6.4%</div><div class="metric-note">ORI/SR series 2024</div></div>
+        <div class="metric m-red"><div class="metric-label">Pajak kupon 10%</div><div class="metric-value">−0.64%</div><div class="metric-note">PPh final atas kupon</div></div>
+        <div class="metric m-amber"><div class="metric-label">Harga bisa turun</div><div class="metric-value">~5-8%</div><div class="metric-note">Jika yield naik 100bps</div></div>
+      </div>
+      <div class="section-label">Inverse relationship: yield naik → harga turun</div>
+      <div class="bar-container">
+        <div class="bar-row"><div class="bar-label">Yield turun 1%</div><div class="bar-track"><div class="bar-fill" style="width:75%; background:#1D9E75">Harga +7%</div></div></div>
+        <div class="bar-row"><div class="bar-label">Yield tetap</div><div class="bar-track"><div class="bar-fill" style="width:50%; background:#888780">Harga ±0</div></div></div>
+        <div class="bar-row"><div class="bar-label">Yield naik 1%</div><div class="bar-track"><div class="bar-fill" style="width:75%; background:#E24B4A">Harga −7%</div></div></div>
+      </div>
+      <div class="trap"><div class="trap-title">Jebakan 1: Capital loss di secondary market</div>SBN Ritel bisa dijual sebelum jatuh tempo, tapi di harga pasar. Kalau BI Rate naik setelah Anda beli, harga obligasi Anda turun — capital loss bisa lebih besar dari kupon yang sudah diterima.</div>
+      <div class="trap"><div class="trap-title">Jebakan 2: Durasi = sensitivitas</div>Obligasi tenor panjang (10-30 tahun) jauh lebih sensitif terhadap perubahan yield. FR seri panjang bisa swing ±15% dalam setahun.</div>
+      <div class="insight"><div class="insight-title">Yang jarang dibahas</div>Kalau hold to maturity, Anda memang aman dari capital loss. Tapi Anda kehilangan opportunity cost jika yield naik — uang Anda terkunci di kupon lama yang lebih rendah.</div>
+    </div>
+  </div>
+
+  <!-- SAHAM -->
+  <div id="saham" class="panel">
+    <div class="card">
+      <div class="card-title">Saham — realitas return yang sebenarnya</div>
+      <div class="card-sub">Bukan cuma "beli murah jual mahal"</div>
+      <div class="row">
+        <div class="metric m-green"><div class="metric-label">IHSG avg return</div><div class="metric-value">~11%</div><div class="metric-note">CAGR 20 tahun (nominal IDR)</div></div>
+        <div class="metric m-red"><div class="metric-label">Max drawdown</div><div class="metric-value">−60%</div><div class="metric-note">Krisis 2008</div></div>
+        <div class="metric m-amber"><div class="metric-label">Biaya tersembunyi</div><div class="metric-value">1-3%</div><div class="metric-note">Fee + spread + pajak/tahun</div></div>
+      </div>
+      <div class="section-label">Anatomi biaya transaksi saham</div>
+      <div class="bar-container">
+        <div class="bar-row"><div class="bar-label">Fee beli</div><div class="bar-track"><div class="bar-fill" style="width:30%; background:#534AB7">0.15-0.25%</div></div></div>
+        <div class="bar-row"><div class="bar-label">Fee jual</div><div class="bar-track"><div class="bar-fill" style="width:35%; background:#534AB7">0.25-0.35%</div></div></div>
+        <div class="bar-row"><div class="bar-label">Pajak jual (PPh)</div><div class="bar-track"><div class="bar-fill" style="width:15%; background:#E24B4A">0.1%</div></div></div>
+        <div class="bar-row"><div class="bar-label">Pajak dividen</div><div class="bar-track"><div class="bar-fill" style="width:25%; background:#E24B4A">10% final</div></div></div>
+        <div class="bar-row"><div class="bar-label">Bid-ask spread</div><div class="bar-track"><div class="bar-fill" style="width:40%; background:#D85A30">0.5-2% (saham kecil)</div></div></div>
+      </div>
+      <div class="trap"><div class="trap-title">Jebakan 1: Survivorship bias di IHSG</div>IHSG "selalu naik" karena saham yang bangkrut dikeluarkan dari indeks. Saham individu bisa ke nol — dan banyak yang memang ke nol.</div>
+      <div class="trap"><div class="trap-title">Jebakan 2: Dividend yield trap</div>Dividen yield tinggi bisa berarti harga sudah jatuh drastis. Perusahaan yang bagi dividen besar tahun ini belum tentu bertahan tahun depan.</div>
+      <div class="trap"><div class="trap-title">Jebakan 3: "Rata-rata turun" (averaging down)</div>Beli saham turun untuk menurunkan average cost? Ini hanya masuk akal kalau fundamental masih bagus. Kalau fundamental memburuk, Anda menambah uang di kapal yang tenggelam.</div>
+      <div class="insight"><div class="insight-title">Realitas return retail investor</div>Studi menunjukkan median retail investor underperform indeks 3-5% per tahun karena timing yang salah, overtrading, dan bias perilaku. Return "11% CAGR" itu milik indeks, bukan milik Anda secara otomatis.</div>
+    </div>
+  </div>
+
+  <!-- REKSADANA -->
+  <div id="reksadana" class="panel">
+    <div class="card">
+      <div class="card-title">Reksadana — biaya yang memakan return</div>
+      <div class="card-sub">Simulasi: investasi Rp10 juta selama 10 tahun</div>
+      <div class="row">
+        <div class="metric m-green"><div class="metric-label">Return kotor</div><div class="metric-value">10%</div><div class="metric-note">Asumsi reksadana saham</div></div>
+        <div class="metric m-red"><div class="metric-label">Expense ratio</div><div class="metric-value">2-3%</div><div class="metric-note">Rata-rata RD saham Indo</div></div>
+        <div class="metric m-amber"><div class="metric-label">Return bersih</div><div class="metric-value">7-8%</div><div class="metric-note">Setelah management fee</div></div>
+      </div>
+      <div class="section-label">Dampak expense ratio terhadap hasil akhir (10 tahun)</div>
+      <div class="bar-container">
+        <div class="bar-row"><div class="bar-label">ER 0.5% (ETF)</div><div class="bar-track"><div class="bar-fill" style="width:95%; background:#1D9E75">Rp24.8 jt</div></div></div>
+        <div class="bar-row"><div class="bar-label">ER 1.5%</div><div class="bar-track"><div class="bar-fill" style="width:85%; background:#BA7517">Rp22.6 jt</div></div></div>
+        <div class="bar-row"><div class="bar-label">ER 2.5%</div><div class="bar-track"><div class="bar-fill" style="width:75%; background:#D85A30">Rp20.6 jt</div></div></div>
+        <div class="bar-row"><div class="bar-label">ER 3.5%</div><div class="bar-track"><div class="bar-fill" style="width:68%; background:#E24B4A">Rp18.8 jt</div></div></div>
+      </div>
+      <div class="formula">
+        Selisih ER 0.5% vs 3.5% dalam 10 tahun:<br>
+        Rp24.8jt − Rp18.8jt = <b>Rp6 juta hilang</b> ke fee manager<br>
+        <span style="color: var(--color-text-danger)">→ 60% dari modal awal Anda dimakan biaya.</span>
+      </div>
+      <div class="trap"><div class="trap-title">Jebakan 1: "Tidak ada biaya" di platform digital</div>Aplikasi bilang gratis? Fee subscription dan fee redemption mungkin 0, tapi expense ratio tetap berjalan setiap hari di dalam NAB. Anda tidak melihatnya, tapi Anda membayarnya.</div>
+      <div class="trap"><div class="trap-title">Jebakan 2: Benchmark yang kabur</div>Banyak RD saham underperform IHSG secara konsisten setelah fee. Tanyakan: apakah return RD ini mengalahkan ETF indeks sederhana?</div>
+      <div class="trap"><div class="trap-title">Jebakan 3: Churning oleh MI</div>Manager yang terlalu sering trading menaikkan biaya transaksi yang ditanggung NAB (dan Anda). Turnover ratio tinggi = biaya tersembunyi tinggi.</div>
+    </div>
+  </div>
+
+  <!-- EMAS & PROPERTI -->
+  <div id="emas" class="panel">
+    <div class="card">
+      <div class="card-title">Emas — bukan "selalu naik"</div>
+      <div class="card-sub">Dan properti bukan "investasi pasti untung"</div>
+      <div class="section-label">Emas</div>
+      <div class="row">
+        <div class="metric m-green"><div class="metric-label">Return nominal 20th</div><div class="metric-value">~8%</div><div class="metric-note">Dalam IDR, termasuk depresiasi rupiah</div></div>
+        <div class="metric m-amber"><div class="metric-label">Spread beli-jual</div><div class="metric-value">3-5%</div><div class="metric-note">Antam, toko emas</div></div>
+        <div class="metric m-red"><div class="metric-label">Flat period</div><div class="metric-value">20 thn</div><div class="metric-note">1980-2000 emas stagnan (USD)</div></div>
+      </div>
+      <div class="trap"><div class="trap-title">Jebakan 1: Spread = break-even lama</div>Beli emas Antam spread ~3-5%. Artinya harga harus naik 3-5% dulu sebelum Anda balik modal. Untuk emas toko, spread bisa 10%+.</div>
+      <div class="trap"><div class="trap-title">Jebakan 2: Emas tidak menghasilkan cashflow</div>Tidak ada dividen, tidak ada kupon. Return murni dari capital gain. Selama menunggu, uang Anda tidak bekerja.</div>
+      <div class="trap"><div class="trap-title">Jebakan 3: Storage & asuransi</div>Emas fisik butuh brankas atau safe deposit box. Biaya Rp300rb-1jt/tahun yang jarang dihitung sebagai pengurang return.</div>
+      <div class="section-label" style="margin-top:20px">Properti</div>
+      <div class="row">
+        <div class="metric m-green"><div class="metric-label">Kenaikan harga</div><div class="metric-value">5-8%</div><div class="metric-note">Rata-rata tahunan, lokasi premium</div></div>
+        <div class="metric m-red"><div class="metric-label">Biaya tersembunyi</div><div class="metric-value">5-10%</div><div class="metric-note">Notaris, BPHTB, PPN, broker</div></div>
+        <div class="metric m-amber"><div class="metric-label">Maintenance</div><div class="metric-value">1-3%</div><div class="metric-note">Per tahun dari nilai properti</div></div>
+      </div>
+      <div class="bar-container">
+        <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:6px">Biaya saat beli properti Rp1 miliar:</div>
+        <div class="bar-row"><div class="bar-label">BPHTB</div><div class="bar-track"><div class="bar-fill" style="width:60%; background:#E24B4A">Rp25-50 jt</div></div></div>
+        <div class="bar-row"><div class="bar-label">Notaris/AJB</div><div class="bar-track"><div class="bar-fill" style="width:30%; background:#D85A30">Rp10-15 jt</div></div></div>
+        <div class="bar-row"><div class="bar-label">PPN (jika baru)</div><div class="bar-track"><div class="bar-fill" style="width:90%; background:#A32D2D">Rp110 jt (11%)</div></div></div>
+        <div class="bar-row"><div class="bar-label">KPR interest</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:#501313">Total bunga 1.5-2× harga</div></div></div>
+      </div>
+      <div class="trap"><div class="trap-title">Jebakan terbesar: Ilusi "harga selalu naik"</div>Harga properti nominal naik, tapi setelah dikurangi inflasi, biaya transaksi (5-10% masuk+keluar), maintenance tahunan (1-3%), PBB, dan biaya KPR — real return properti sering hanya 1-3% per tahun. Lebih rendah dari yang orang kira.</div>
+      <div class="insight"><div class="insight-title">Properti vs saham: likuiditas</div>Menjual rumah butuh 3-12 bulan. Saham bisa dijual dalam detik. Ini "biaya" yang tidak pernah muncul di perhitungan return.</div>
+    </div>
+  </div>
+</div>
+<script>
+function showPanel(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>

@@ -389,35 +389,35 @@
     "href": "slides/02-produk-investasi.html#agenda-hari-ini",
     "title": "Mengenal Produk-Produk Investasi",
     "section": "Agenda Hari Ini",
-    "text": "Agenda Hari Ini\n\nDeposito & Tabungan Berjangka\nObligasi / Sukuk\nSaham\nReksadana\nEmas & Properti\nPerbandingan Risk-Return"
+    "text": "Agenda Hari Ini\n\nReview & Istilah Baru\nDeposito — Aman tapi…\nObligasi — Meminjamkan Uang ke Negara\nSaham — Jadi Pemilik Perusahaan\nReksadana — Investasi Gotong Royong\nEmas & Properti\nSimulasi: Rp 10 Juta di Masing-Masing Produk"
   },
   {
     "objectID": "slides/02-produk-investasi.html#deposito",
     "href": "slides/02-produk-investasi.html#deposito",
     "title": "Mengenal Produk-Produk Investasi",
-    "section": "Deposito 🏦",
-    "text": "Deposito 🏦\nSimpanan di bank dengan jangka waktu & bunga tetap.\n\n\n\nAspek\nDetail\n\n\n\n\nReturn\n3–5% per tahun\n\n\nRisiko\nSangat rendah (dijamin LPS)\n\n\nLikuiditas\nRendah (penalti jika cairkan dini)\n\n\nPajak\n20% atas bunga\n\n\n\n\n\nAman, tapi sering kalah inflasi."
+    "section": "1. Deposito 🏦",
+    "text": "1. Deposito 🏦\nSimpanan di bank dengan bunga tetap & jangka waktu tertentu.\n\n\n\nAspek\nDetail\n\n\n\n\nReturn\n3–5% per tahun\n\n\nRisiko\nSangat rendah (dijamin LPS s.d. Rp 2 M)\n\n\nLikuiditas\nRendah — penalti jika dicairkan dini\n\n\nPajak bunga\n20%\n\n\n\n\nAman dan pasti — tapi apakah cukup? Mari hitung."
   },
   {
     "objectID": "slides/02-produk-investasi.html#obligasi-sukuk",
     "href": "slides/02-produk-investasi.html#obligasi-sukuk",
     "title": "Mengenal Produk-Produk Investasi",
-    "section": "Obligasi / Sukuk 📜",
-    "text": "Obligasi / Sukuk 📜\n\nSeperti meminjamkan uang ke pemerintah atau perusahaan.\n\n\n\n\nJenis\nPenerbit\nKupon\n\n\n\n\nORI, SBR\nPemerintah\n5–7%\n\n\nSukuk Ritel (SR, ST)\nPemerintah (syariah)\n5–7%\n\n\nKorporasi\nPerusahaan\n7–10%\n\n\n\nCara kerja: Beli → terima kupon berkala → saat jatuh tempo pokok dikembalikan"
+    "section": "2. Obligasi / Sukuk 📜",
+    "text": "2. Obligasi / Sukuk 📜\n\nKamu meminjamkan uang ke pemerintah atau perusahaan → mereka bayar bunga (kupon) berkala.\n\nCara Kerja\n\n🛒 Beli obligasi (misal Rp 1 juta)\n💰 Terima kupon setiap bulan/semester\n🔄 Jatuh tempo → pokok dikembalikan utuh"
   },
   {
     "objectID": "slides/02-produk-investasi.html#saham",
     "href": "slides/02-produk-investasi.html#saham",
     "title": "Mengenal Produk-Produk Investasi",
-    "section": "Saham 📈",
-    "text": "Saham 📈\n\nMembeli saham = menjadi pemilik sebagian perusahaan.\n\n\n\nKeuntungan\n\n💰 Capital gain\n💵 Dividen\n\n\nRisiko\n\n📉 Capital loss\n🏚️ Kebangkrutan\n🎢 Volatilitas tinggi\n\n\n\nContoh: Beli 1 lot BBCA Rp 9.000 → jual Rp 10.000 → untung Rp 100.000"
+    "section": "3. Saham 📈",
+    "text": "3. Saham 📈\n\nMembeli saham = menjadi pemilik sebagian perusahaan.\n\n\n\nKeuntungan\n\n💰 Capital gain — harga naik\n💵 Dividen — bagi laba\n\nRumus Return Saham\n\\[R = \\frac{(P_1 - P_0) + D}{P_0}\\]\n\nRisiko\n\n📉 Capital loss — harga turun\n🎢 Volatilitas — naik-turun tajam\n🏚️ Kebangkrutan (langka untuk blue chip)"
   },
   {
     "objectID": "slides/02-produk-investasi.html#reksadana",
     "href": "slides/02-produk-investasi.html#reksadana",
     "title": "Mengenal Produk-Produk Investasi",
-    "section": "Reksadana 🤝",
-    "text": "Reksadana 🤝\n\nPatungan investasi yang dikelola Manajer Investasi profesional.\n\n\n\n\nJenis\nRisiko\nCocok Untuk\n\n\n\n\nPasar Uang\n⭐\nDana darurat\n\n\nPendapatan Tetap\n⭐⭐\n1–3 tahun\n\n\nCampuran\n⭐⭐⭐\n3–5 tahun\n\n\nSaham\n⭐⭐⭐⭐\n&gt;5 tahun\n\n\n\n\n✅ Mulai dari Rp 10.000 | ✅ Dikelola profesional | ✅ Diversifikasi otomatis"
+    "section": "4. Reksadana 🤝",
+    "text": "4. Reksadana 🤝\n\nPatungan investasi — dikelola Manajer Investasi profesional.\n\nKenapa Cocok untuk Pemula?\n\n✅ Mulai dari Rp 10.000\n✅ Diversifikasi otomatis — dana disebar ke banyak aset\n✅ Tidak perlu analisis sendiri\n✅ Bisa dicairkan kapan saja"
   },
   {
     "objectID": "slides/02-produk-investasi.html#emas-properti",
@@ -438,14 +438,14 @@
     "href": "slides/02-produk-investasi.html#tugas-minggu-ini",
     "title": "Mengenal Produk-Produk Investasi",
     "section": "Tugas Minggu Ini 📝",
-    "text": "Tugas Minggu Ini 📝\nEksplorasi Platform Investasi\n\nDownload & daftar di 2 platform (Bibit, Bareksa, Stockbit, dll.)\nScreenshot dashboard (nama akun terlihat)\nEksplorasi fitur: reksadana, saham, laporan keuangan\nBuat tabel perbandingan platform\nTulis preferensimu dan kenapa"
+    "text": "Tugas Minggu Ini 📝\nTugas Perhitungan: Perbandingan Produk Investasi\n\nPilih 3 produk investasi yang paling menarik buatmu\nTentukan modal awal dan horizon waktu\nCari data return terkini (bunga deposito, kupon ORI/SBR, NAB reksadana, harga emas)\nHitung FV: lump sum \\(FV = PV \\times (1+r)^n\\) atau DCA \\(FV = P \\times \\frac{(1+r)^n - 1}{r}\\)\nBuat tabel perbandingan: return bersih, risiko, likuiditas\nKesimpulan: produk mana yang paling cocok dan kenapa?\n\nSertakan sumber data (link website bank, ORI, platform reksadana, dll.)."
   },
   {
     "objectID": "slides/02-produk-investasi.html#takeaway",
     "href": "slides/02-produk-investasi.html#takeaway",
     "title": "Mengenal Produk-Produk Investasi",
     "section": "Takeaway 🎯",
-    "text": "Takeaway 🎯\n\nAda banyak pilihan instrumen — kenali semuanya\nSetiap instrumen punya trade-off risk-return\nPilih sesuai tujuan dan profil risiko\nMulai dari yang sederhana (reksadana/emas digital)\n\n\nMinggu depan: Pasar Modal Indonesia 🏛️"
+    "text": "Takeaway 🎯\n\nSetiap produk punya trade-off risk-return — tidak ada yang sempurna\nHitung dulu sebelum memutuskan — jangan hanya ikut rekomendasi\nDeposito aman tapi kalah inflasi — obligasi lebih baik untuk dana menganggur\nSaham = return tertinggi, tapi butuh kesabaran & pengetahuan\nReksadana = pintu masuk termudah untuk pemula\n\n\nMinggu depan: Pasar Modal Indonesia — Bagaimana cara beli saham? 🏛️"
   },
   {
     "objectID": "referensi.html",
@@ -1341,7 +1341,7 @@
     "href": "slides/01-kenapa-investasi.html#ice-breaking",
     "title": "Kenapa Harus Investasi?",
     "section": "Ice-Breaking 🧊",
-    "text": "Ice-Breaking 🧊\n\nSurvei cepat:\n\n\nSiapa yang sudah punya rekening tabungan?\nSiapa yang pernah beli reksadana, saham, etc?\nSiapa yang punya celengan? 😄\n\nIsi Google Form!\n\nHari ini kita bahas kenapa menabung saja TIDAK CUKUP."
+    "text": "Ice-Breaking 🧊\n\nSurvei cepat:\n\n\nSiapa yang sudah punya rekening tabungan?\nSiapa yang pernah beli reksadana, saham, etc?\nSiapa yang punya celengan? 😄\n\nIsi Google Form! - &gt; Quick Survey\n\nHari ini kita bahas kenapa menabung saja TIDAK CUKUP."
   },
   {
     "objectID": "slides/01-kenapa-investasi.html#investasi-vs-menabung-vs-spekulasi",
@@ -1390,7 +1390,7 @@
     "href": "slides/01-kenapa-investasi.html#kekuatan-compounding",
     "title": "Kenapa Harus Investasi?",
     "section": "Kekuatan Compounding 📈",
-    "text": "Kekuatan Compounding 📈\n\n“Compound interest is the 8th wonder of the world.” — Albert Einstein\n\n\\[FV = P \\times \\frac{(1 + r)^n - 1}{r}\\]\n\n\\(P\\) = setoran per periode\n\\(r\\) = return per periode\n\\(n\\) = jumlah periode"
+    "text": "Kekuatan Compounding 📈\n\n“Compound interest is the 8th wonder of the world.” — Albert Einstein\n\nFuture Value anuitas biasa (setoran rutin): \\[FV = P \\times \\frac{(1 + r)^n - 1}{r}\\]\n\n\\(P\\) = setoran per periode\n\\(r\\) = return per periode\n\\(n\\) = jumlah periode"
   },
   {
     "objectID": "slides/01-kenapa-investasi.html#rp-500rbbulan-selama-30-tahun",
@@ -1902,5 +1902,411 @@
     "title": "Investasi di Era Digital & Financial Plan",
     "section": "Pesan Penutup 🎯",
     "text": "Pesan Penutup 🎯\n\nInvestasi terbaik adalah investasi pada diri sendiri. Pengetahuan dari kuliah ini = pondasi keuangan seumur hidup.\n\n\n3 Prinsip Abadi:\n\nMulai sedini mungkin — waktu = aset terbesar\nDiversifikasi — jangan taruh telur di satu keranjang\nDisiplin — konsistensi mengalahkan timing\n\n. . .\n\nTerima kasih & sukses selalu! 🙏"
+  },
+  {
+    "objectID": "slides/01-kenapa-investasi.html#return-riil-dan-futre-value-riil",
+    "href": "slides/01-kenapa-investasi.html#return-riil-dan-futre-value-riil",
+    "title": "Kenapa Harus Investasi?",
+    "section": "Return Riil dan Futre Value Riil",
+    "text": "Return Riil dan Futre Value Riil\nThe Fisher real interest rate formula\n\\[\\text{r} = \\frac{1 + i}{1 + \\pi} - 1\\]\n\n\\(i\\) = return nominal\n\\(\\pi\\) = inflasi\n\\(r\\) = return riil\n\nUntuk menghitung nilai masa depan dengan mempertimbangkan inflasi (FV Riil): \\[FV_{\\text{riil}} = PV \\times \\left( \\frac{1 + i}{1 + \\pi} \\right)^n\\]\nFV Rill dengan anuitas: \\[FV_{\\text{riil}} = P \\times \\frac{\\left( \\frac{1 + i}{1 + \\pi} \\right)^n - 1}{\\frac{1 + i}{1 + \\pi} - 1}\\]"
+  },
+  {
+    "objectID": "slides/01-kenapa-investasi.html#return-riil",
+    "href": "slides/01-kenapa-investasi.html#return-riil",
+    "title": "Kenapa Harus Investasi?",
+    "section": "Return Riil",
+    "text": "Return Riil\nThe Fisher real interest rate formula\n\\[\\text{r} = \\frac{1 + i}{1 + \\pi} - 1\\]\n\n\\(i\\) = return nominal\n\\(\\pi\\) = inflasi\n\\(r\\) = return riil"
+  },
+  {
+    "objectID": "slides/01-kenapa-investasi.html#future-value-riil",
+    "href": "slides/01-kenapa-investasi.html#future-value-riil",
+    "title": "Kenapa Harus Investasi?",
+    "section": "Future Value Riil",
+    "text": "Future Value Riil\nUntuk menghitung nilai masa depan dengan mempertimbangkan inflasi (FV Riil): \\[FV_{\\text{riil}} = PV \\times \\left( \\frac{1 + i}{1 + \\pi} \\right)^n\\]\nFV Riil dengan anuitas: \\[FV_{\\text{riil}} = P \\times \\frac{\\left( \\frac{1 + i}{1 + \\pi} \\right)^n - 1}{\\frac{1 + i}{1 + \\pi} - 1}\\]"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#review-minggu-lalu",
+    "href": "slides/02-produk-investasi.html#review-minggu-lalu",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Review Minggu Lalu ⏪",
+    "text": "Review Minggu Lalu ⏪\n\nMenabung ≠ investasi ≠ spekulasi\n\\(FV = PV \\times (1 + r)^n\\) dan \\(FV = P \\times \\frac{(1+r)^n - 1}{r}\\)\nInflasi menggerus daya beli → butuh investasi\nProfil risiko: konservatif / moderat / agresif\n\n\nHari ini: kita kenali produk-produknya — dan hitung return masing-masing."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#istilah-baru-minggu-ini",
+    "href": "slides/02-produk-investasi.html#istilah-baru-minggu-ini",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Istilah Baru Minggu Ini 🧩",
+    "text": "Istilah Baru Minggu Ini 🧩\n\n\n\n\n\n\n\nIstilah\nArti\n\n\n\n\nKupon\nBunga yang dibayar obligasi secara berkala\n\n\nNAB/Unit\nNilai Aktiva Bersih per unit reksadana (harga 1 unit)\n\n\nCapital Gain\nKeuntungan dari selisih harga jual − harga beli\n\n\nDividen\nBagian laba perusahaan yang dibagikan ke pemegang saham\n\n\nDividend Yield\nDividen ÷ harga saham (dalam %)\n\n\nLot\nSatuan jual-beli saham di BEI = 100 lembar\n\n\nLikuiditas\nSeberapa mudah & cepat aset bisa dicairkan jadi uang\n\n\nPasar Sekunder\nTempat jual-beli surat berharga antar investor setelah penawaran perdana\n\n\nSpread\nSelisih antara harga jual dan harga beli suatu aset (biaya tersembunyi)\n\n\nFee Transaksi\nBiaya yang dikenakan broker/platform setiap kali kamu bertransaksi"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-deposito-setelah-pajak",
+    "href": "slides/02-produk-investasi.html#hitung-return-deposito-setelah-pajak",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Deposito Setelah Pajak 🧮",
+    "text": "Hitung: Return Deposito Setelah Pajak 🧮\nKasus: Deposito Rp 10 juta, bunga 4,5%/tahun, tenor 12 bulan.\n\\[\\text{Bunga kotor} = 10.000.000 \\times 4{,}5\\% = \\text{Rp 450.000}\\]\n\\[\\text{Pajak} = 450.000 \\times 20\\% = \\text{Rp 90.000}\\]\n\\[\\text{Bunga bersih} = 450.000 - 90.000 = \\textbf{Rp 360.000}\\]\n\\[\\text{Return bersih} = \\frac{360.000}{10.000.000} = \\textbf{3,6\\%}\\]\n\nInflasi ~5% → return riil deposito = −1,4% 😬 Deposito cocok untuk parkir dana darurat, bukan untuk mengembangkan kekayaan."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#jenis-obligasi-di-indonesia",
+    "href": "slides/02-produk-investasi.html#jenis-obligasi-di-indonesia",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Jenis Obligasi di Indonesia",
+    "text": "Jenis Obligasi di Indonesia\n\n\n\n\n\n\n\n\n\n\nJenis\nPenerbit\nKupon\nPajak\nMin. Beli\n\n\n\n\nORI\nPemerintah\n6,3%\n10%\nRp 1 jt\n\n\nSBR\nPemerintah\n6,4% (floating)\n10%\nRp 1 jt\n\n\nSR (Sukuk Ritel)\nPemerintah (syariah)\n6,4%\n10%\nRp 1 jt\n\n\nST (Sukuk Tabungan)\nPemerintah (syariah)\n6,5% (floating)\n10%\nRp 1 jt\n\n\nKorporasi\nPerusahaan\n7–10%\n10%\nRp 1 jt+\n\n\n\n\nObligasi pemerintah = nyaris tanpa risiko gagal bayar — negara yang jamin."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-kupon-obligasi-bersih",
+    "href": "slides/02-produk-investasi.html#hitung-kupon-obligasi-bersih",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Kupon Obligasi Bersih 🧮",
+    "text": "Hitung: Kupon Obligasi Bersih 🧮\nKasus: Beli ORI Rp 5 juta, kupon 6,3%/tahun, pajak kupon 10%.\n\\[\\text{Kupon kotor/tahun} = 5.000.000 \\times 6{,}3\\% = \\text{Rp 315.000}\\]\n\\[\\text{Pajak} = 315.000 \\times 10\\% = \\text{Rp 31.500}\\]\n\\[\\text{Kupon bersih/tahun} = 315.000 - 31.500 = \\textbf{Rp 283.500}\\]\n\\[\\text{Kupon bersih/bulan} = \\frac{283.500}{12} = \\textbf{Rp 23.625}\\]\n\nReturn bersih = 5,67% → sudah di atas inflasi, dan dijamin negara!"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#deposito-vs-ori-head-to-head",
+    "href": "slides/02-produk-investasi.html#deposito-vs-ori-head-to-head",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Deposito vs ORI — Head to Head 🥊",
+    "text": "Deposito vs ORI — Head to Head 🥊\n\n\n\n\nDeposito\nORI\n\n\n\n\nBunga/kupon\n4,5%\n6,3%\n\n\nPajak\n20%\n10%\n\n\nReturn bersih\n3,6%\n5,67%\n\n\nJaminan\nLPS (≤ Rp 2 M)\nNegara RI\n\n\nFee beli\n0%\n~0,2% (via platform)\n\n\nPencairan dini\nPenalti bunga\nPasar sekunder (harga bisa &lt; 100%)\n\n\n\n\nButuh pasti bisa cair kapan saja? → SBR lebih cocok: kupon floating + early redemption tanpa rugi pokok."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-saham",
+    "href": "slides/02-produk-investasi.html#hitung-return-saham",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Saham 🧮",
+    "text": "Hitung: Return Saham 🧮\nKasus: Beli 1 lot (100 lembar) saham BBRI di Rp 4.500, terima dividen Rp 250/lembar, jual di Rp 5.200.\n\\[\\text{Capital gain} = (5.200 - 4.500) \\times 100 = \\textbf{Rp 70.000}\\]\n\\[\\text{Dividen} = 250 \\times 100 = \\textbf{Rp 25.000}\\]\n\\[\\text{Total return} = \\frac{70.000 + 25.000}{450.000} = \\frac{95.000}{450.000} = \\textbf{21,1\\%}\\]\n\n\nReturn 21% — tapi ingat, harga juga bisa turun! Ini bukan jaminan."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#dividend-yield-passive-income-dari-saham",
+    "href": "slides/02-produk-investasi.html#dividend-yield-passive-income-dari-saham",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Dividend Yield — Passive Income dari Saham 💵",
+    "text": "Dividend Yield — Passive Income dari Saham 💵\n\\[\\text{Dividend Yield} = \\frac{\\text{Dividen per lembar}}{\\text{Harga saham}} \\times 100\\%\\]\nContoh Saham Dividen Tinggi (2024–2025)\n\n\n\nEmiten\nDividen/Lembar\nHarga\nYield\n\n\n\n\nBBRI\nRp 250\nRp 4.500\n5,6%\n\n\nTLKM\nRp 170\nRp 3.000\n5,7%\n\n\nASII\nRp 700\nRp 5.000\n14,0%\n\n\n\n\nBeberapa saham bayar dividen lebih tinggi dari bunga deposito — plus potensi capital gain!"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#kapan-saham-rugi",
+    "href": "slides/02-produk-investasi.html#kapan-saham-rugi",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Kapan Saham Rugi? 📉",
+    "text": "Kapan Saham Rugi? 📉\nKasus: Beli 1 lot GOTO di Rp 400 (IPO), tidak ada dividen, harga saat ini Rp 60.\n\\[\\text{Capital loss} = (60 - 400) \\times 100 = \\textbf{−Rp 34.000}\\]\n\\[\\text{Return} = \\frac{-34.000}{40.000} = \\textbf{−85%}\\]\nModal Rp 40.000 → tersisa Rp 6.000. Ini nyata terjadi.\n\nReturn tinggi selalu datang dengan risiko tinggi — tidak ada shortcut."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#jenis-reksadana",
+    "href": "slides/02-produk-investasi.html#jenis-reksadana",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Jenis Reksadana",
+    "text": "Jenis Reksadana\n\n\n\nJenis\nIsi Portofolio\nRisk\nReturn Tipikal\nCocok Untuk\n\n\n\n\nPasar Uang\nDeposito, SBI\n⭐\n4–5%\nDana darurat, &lt; 1 th\n\n\nPendapatan Tetap\nObligasi ≥80%\n⭐⭐\n5–8%\n1–3 tahun\n\n\nCampuran\nSaham + Obligasi\n⭐⭐⭐\n8–12%\n3–5 tahun\n\n\nSaham\nSaham ≥80%\n⭐⭐⭐⭐\n10–20%\n&gt;5 tahun\n\n\nIndeks\nIkut indeks (LQ45)\n⭐⭐⭐⭐\n~IHSG\nInvestasi pasif"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-reksadana-via-nab",
+    "href": "slides/02-produk-investasi.html#hitung-return-reksadana-via-nab",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Reksadana via NAB 🧮",
+    "text": "Hitung: Return Reksadana via NAB 🧮\n\\[R = \\frac{NAB_{\\text{jual}} - NAB_{\\text{beli}}}{NAB_{\\text{beli}}} \\times 100\\%\\]\nKasus: Beli reksadana saham di NAB Rp 1.200/unit, 6 bulan kemudian NAB Rp 1.380/unit.\n\\[R = \\frac{1.380 - 1.200}{1.200} = \\textbf{15%} \\text{ (6 bulan)}\\]\n\nUnit dari Rp 1.000.000 = \\(\\frac{1.000.000}{1.200} = 833{,}3\\) unit\nNilai sekarang = \\(833{,}3 \\times 1.380 = \\textbf{Rp 1.150.000}\\) → untung Rp 150.000"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#dca-strategi-rutin-tanpa-pusing",
+    "href": "slides/02-produk-investasi.html#dca-strategi-rutin-tanpa-pusing",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "DCA: Strategi Rutin Tanpa Pusing ⏰",
+    "text": "DCA: Strategi Rutin Tanpa Pusing ⏰\nDollar Cost Averaging = setor jumlah tetap secara rutin, berapapun harganya.\n\n\n\nBulan\nNAB/Unit\nSetor\nUnit Dibeli\n\n\n\n\n1\n1.000\n500.000\n500,0\n\n\n2\n900\n500.000\n555,6\n\n\n3\n1.100\n500.000\n454,5\n\n\n4\n950\n500.000\n526,3\n\n\nTotal\n\n2.000.000\n2.036,4\n\n\n\nRata-rata harga beli = \\(\\frac{2.000.000}{2.036{,}4}\\) = Rp 982/unit\nJika NAB bulan ke-5 = 1.100 → nilai = \\(2.036{,}4 \\times 1.100\\) = Rp 2.240.000 ✅\n\nDCA menghilangkan stres timing pasar — konsistensi &gt; prediksi."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#emas",
+    "href": "slides/02-produk-investasi.html#emas",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "5. Emas 🪙",
+    "text": "5. Emas 🪙\n\nSafe haven — cenderung naik saat krisis\nBeli fisik (Antam) atau digital (Tokopedia, Pegadaian, Pluang)\nReturn jangka panjang: ~8–12%/tahun (historis)\n❌ Tidak ada passive income (kupon/dividen)\n\n⚠️ Spread: Harga Beli ≠ Harga Jual!\n\n\n\n\nHarga (per gram)\n\n\n\n\nHarga beli (dari Antam)\nRp 1.500.000\n\n\nHarga buyback (jual ke Antam)\nRp 1.452.000\n\n\nSpread\nRp 48.000 (3,2%)\n\n\n\n\nBeli hari ini, jual hari ini → langsung rugi 3,2%. Emas baru untung jika harga naik melebihi spread."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#properti",
+    "href": "slides/02-produk-investasi.html#properti",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "6. Properti 🏠",
+    "text": "6. Properti 🏠\n\nReturn dari kenaikan harga + pendapatan sewa\nModal besar (puluhan–ratusan juta) — tidak likuid\nButuh manajemen aktif — bukan investasi pasif\n\nHitung Yield Sewa\nBeli kos-kosan Rp 500 juta, sewa per bulan Rp 3 juta.\n\\[\\text{Rental Yield} = \\frac{3.000.000 \\times 12}{500.000.000} = \\textbf{7,2%/tahun (kotor)}\\]"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#simulasi-rp-10-juta-5-tahun",
+    "href": "slides/02-produk-investasi.html#simulasi-rp-10-juta-5-tahun",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Simulasi: Rp 10 Juta, 5 Tahun ⚔️",
+    "text": "Simulasi: Rp 10 Juta, 5 Tahun ⚔️\nMenggunakan \\(FV = PV \\times (1 + r)^n\\):\n\n\n\nInstrumen\nReturn Bersih/th\nFV (5 tahun)\nUntung\n\n\n\n\nTabungan\n1,2%\nRp 10.614.000\nRp 614 rb\n\n\nDeposito\n3,6%\nRp 11.935.000\nRp 1,9 jt\n\n\nORI\n5,7%\nRp 13.191.000\nRp 3,2 jt\n\n\nReksadana campuran\n9%\nRp 15.386.000\nRp 5,4 jt\n\n\nSaham (historis)\n13%\nRp 18.424.000\nRp 8,4 jt\n\n\n\n\nSelisih tabungan vs saham: Rp 7,8 juta — dari modal yang sama persis! Return saham di atas adalah rata-rata historis — bukan jaminan."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#peta-risk-return-semua-produk",
+    "href": "slides/02-produk-investasi.html#peta-risk-return-semua-produk",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Peta Risk-Return Semua Produk 🗺️",
+    "text": "Peta Risk-Return Semua Produk 🗺️\n\n\n\n\nRisiko ← Rendah … Tinggi →\n\n\n\n\nReturn Tinggi\nSaham, RD Saham\n\n\nReturn Sedang\nEmas, RD Campuran, Properti\n\n\nReturn Rendah\nObligasi, RD Pendapatan Tetap\n\n\nReturn Minimal\nDeposito, Tabungan, RD Pasar Uang\n\n\n\n\n🔑 High risk, high return — tidak ada investasi yang untung besar tanpa risiko.\n\n\n🔑 Diversifikasi — jangan taruh semua uang di satu instrumen."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#produk-mana-untuk-siapa",
+    "href": "slides/02-produk-investasi.html#produk-mana-untuk-siapa",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Produk Mana untuk Siapa?",
+    "text": "Produk Mana untuk Siapa?\n\n\n\n\n\n\n\nProfil\nAlokasi yang Masuk Akal\n\n\n\n\n🟢 Konservatif\n60% deposito/obligasi, 30% RD pendapatan tetap, 10% emas\n\n\n🟡 Moderat\n30% obligasi, 40% RD campuran, 20% saham, 10% emas\n\n\n🔴 Agresif\n10% obligasi, 20% RD saham, 60% saham, 10% emas\n\n\n\n\nIni pedoman umum — alokasi ideal tergantung tujuan, horizon, dan kondisi masing-masing."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#beli-di-mana-pasar-primer-vs-sekunder",
+    "href": "slides/02-produk-investasi.html#beli-di-mana-pasar-primer-vs-sekunder",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Beli di Mana? Pasar Primer vs Sekunder 🏪",
+    "text": "Beli di Mana? Pasar Primer vs Sekunder 🏪\nPasar Primer (saat masa penawaran)\n\nBeli langsung dari pemerintah via mitra distribusi\nPlatform: Bibit, Bareksa, BNI, Mandiri, BCA, dll.\nHarga = 100% (par) → Rp 1 juta per unit\n⚠️ Ada fee platform — misal Bibit kenakan ~0,2% untuk pembelian SBN\n\n. . .\nPasar Sekunder (setelah masa penawaran)\n\n\n\n\n\n\n\n\nJenis SBN\nBisa Jual di Pasar Sekunder?\nAlternatif\n\n\n\n\nORI\n✅ Ya\nJual via bank/sekuritas\n\n\nSR (Sukuk Ritel)\n✅ Ya\nJual via bank/sekuritas\n\n\nSBR\n❌ Tidak\nEarly redemption ke pemerintah (maks 50%)\n\n\nST (Sukuk Tabungan)\n❌ Tidak\nEarly redemption ke pemerintah (maks 50%)"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#harga-pasar-sekunder-bisa-untung-bisa-rugi",
+    "href": "slides/02-produk-investasi.html#harga-pasar-sekunder-bisa-untung-bisa-rugi",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Harga Pasar Sekunder — Bisa Untung, Bisa Rugi 📊",
+    "text": "Harga Pasar Sekunder — Bisa Untung, Bisa Rugi 📊\nHarga obligasi di pasar sekunder bergerak terbalik dengan suku bunga:\n\n\n\nKondisi Suku Bunga\nHarga Obligasi\nArti Jika Kamu Jual\n\n\n\n\nBI rate turun\n&gt; 100% (premium)\n✅ Jual untung\n\n\nBI rate tetap\n≈ 100% (par)\n➡️ Balik modal\n\n\nBI rate naik\n&lt; 100% (diskon)\n❌ Jual rugi\n\n\n\n\nContoh: kamu beli ORI di 100%, lalu BI rate naik → harga turun ke 97%. Jual sekarang = rugi 3%. Tapi jika tahan sampai jatuh tempo → pokok kembali 100% + tetap terima kupon selama pegang.\n\n\n\n💡 Cara jual: hubungi bank/sekuritas tempat kamu beli, atau via fitur “jual” di platform (jika tersedia). Proses T+2 (2 hari kerja)."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-saham-dengan-fee-broker",
+    "href": "slides/02-produk-investasi.html#hitung-return-saham-dengan-fee-broker",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Saham (dengan Fee Broker) 🧮",
+    "text": "Hitung: Return Saham (dengan Fee Broker) 🧮\nKasus: Beli 1 lot (100 lembar) BBRI di Rp 4.500, terima dividen Rp 250/lembar, jual di Rp 5.200.\n\n\n\nKomponen\nPerhitungan\nNilai\n\n\n\n\nModal beli\n4.500 × 100\nRp 450.000\n\n\nFee beli (0,15%)\n0,15% × 450.000\nRp 675\n\n\nCapital gain\n(5.200 − 4.500) × 100\nRp 70.000\n\n\nDividen\n250 × 100\nRp 25.000\n\n\nFee jual (0,25%)\n0,25% × 520.000\nRp 1.300\n\n\n\nFee jual 0,25% = 0,15% komisi + 0,1% PPh final (pajak wajib tiap penjualan saham)\n\\[\\text{Return bersih} = \\frac{70.000 + 25.000 - 675 - 1.300}{450.000} = \\textbf{20,7%}\\]"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-emas-yang-realistis",
+    "href": "slides/02-produk-investasi.html#hitung-return-emas-yang-realistis",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Emas yang Realistis 🧮",
+    "text": "Hitung: Return Emas yang Realistis 🧮\nHarga beli 2015: Rp 500.000/gram → harga buyback 2025: Rp 1.452.000/gram\n\\[R_{\\text{10 tahun}} = \\frac{1.452.000 - 500.000}{500.000} = \\textbf{190,4%}\\]\n\\[R_{\\text{tahunan}} \\approx (1 + 1{,}904)^{1/10} - 1 \\approx \\textbf{11,2%/tahun}\\]\n\n\n\nPlatform\nSpread Tipikal\nCatatan\n\n\n\n\nAntam (fisik)\n3–5%\n+ ongkos cetak sertifikat & kirim\n\n\nPegadaian\n2–3%\nBisa titip atau ambil fisik\n\n\nTokopedia Emas\n1–2%\nEmas digital (disimpan di vault)\n\n\nPluang\n1–2%\nHarga ikut pasar global"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#istilah-baru-1",
+    "href": "slides/02-produk-investasi.html#istilah-baru-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Istilah Baru (1) 🧩",
+    "text": "Istilah Baru (1) 🧩\n\n\n\n\n\n\n\nIstilah\nArti\n\n\n\n\nKupon\nBunga yang dibayar obligasi secara berkala\n\n\nNAB/Unit\nNilai Aktiva Bersih per unit reksadana (harga 1 unit)\n\n\nCapital Gain\nKeuntungan dari selisih harga jual − harga beli\n\n\nDividen\nBagian laba perusahaan yang dibagikan ke pemegang saham\n\n\nDividend Yield\nDividen ÷ harga saham (dalam %)"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#istilah-baru-2",
+    "href": "slides/02-produk-investasi.html#istilah-baru-2",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Istilah Baru (2) 🧩",
+    "text": "Istilah Baru (2) 🧩\n\n\n\n\n\n\n\nIstilah\nArti\n\n\n\n\nLot\nSatuan jual-beli saham di BEI = 100 lembar\n\n\nLikuiditas\nSeberapa mudah & cepat aset bisa dicairkan jadi uang\n\n\nPasar Sekunder\nTempat jual-beli surat berharga antar investor setelah penawaran perdana\n\n\nSpread\nSelisih antara harga jual dan harga beli suatu aset (biaya tersembunyi)\n\n\nFee Transaksi\nBiaya yang dikenakan broker/platform setiap kali kamu bertransaksi"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#beli-obligasi-pasar-primer",
+    "href": "slides/02-produk-investasi.html#beli-obligasi-pasar-primer",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Beli Obligasi: Pasar Primer 🏪",
+    "text": "Beli Obligasi: Pasar Primer 🏪\n\nBeli langsung dari pemerintah via mitra distribusi\nPlatform: Bibit, Bareksa, BNI, Mandiri, BCA, dll.\nHarga = 100% (par) → Rp 1 juta per unit\n⚠️ Ada fee platform — misal Bibit kenakan ~0,2% untuk pembelian SBN\n\n\nPasar primer = masa penawaran resmi dari pemerintah. Di luar masa itu, tidak bisa beli langsung."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#jual-sebelum-jatuh-tempo-pasar-sekunder",
+    "href": "slides/02-produk-investasi.html#jual-sebelum-jatuh-tempo-pasar-sekunder",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Jual Sebelum Jatuh Tempo: Pasar Sekunder",
+    "text": "Jual Sebelum Jatuh Tempo: Pasar Sekunder\n\n\n\n\n\n\n\n\nJenis SBN\nBisa Dijual?\nAlternatif\n\n\n\n\nORI\n✅ Ya\nJual via bank/sekuritas\n\n\nSR (Sukuk Ritel)\n✅ Ya\nJual via bank/sekuritas\n\n\nSBR\n❌ Tidak\nEarly redemption ke pemerintah (maks 50%)\n\n\nST (Sukuk Tabungan)\n❌ Tidak\nEarly redemption ke pemerintah (maks 50%)\n\n\n\nCara jual ORI/SR: hubungi bank/sekuritas tempat beli, atau via fitur “jual” di platform. Proses T+2.\n\n⚠️ Harga jual di pasar sekunder bisa di atas atau di bawah 100% — tergantung kondisi suku bunga."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#harga-pasar-sekunder-terbalik-dengan-suku-bunga",
+    "href": "slides/02-produk-investasi.html#harga-pasar-sekunder-terbalik-dengan-suku-bunga",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Harga Pasar Sekunder: Terbalik dengan Suku Bunga 📊",
+    "text": "Harga Pasar Sekunder: Terbalik dengan Suku Bunga 📊\n\n\n\nKondisi BI Rate\nHarga Obligasi\nJika Kamu Jual\n\n\n\n\nBI rate turun\n&gt; 100% (premium)\n✅ Untung\n\n\nBI rate tetap\n≈ 100% (par)\n➡️ Balik modal\n\n\nBI rate naik\n&lt; 100% (diskon)\n❌ Rugi\n\n\n\nContoh: beli ORI di 100%, BI rate naik → harga turun ke 97% → jual sekarang = rugi 3%.\nTapi jika tahan sampai jatuh tempo → pokok kembali 100% + tetap terima kupon selama pegang."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#biaya-reksadana-di-mana-tersembunyi",
+    "href": "slides/02-produk-investasi.html#biaya-reksadana-di-mana-tersembunyi",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Biaya Reksadana — Di Mana “Tersembunyi”?",
+    "text": "Biaya Reksadana — Di Mana “Tersembunyi”?\n\n\n\n\n\n\n\n\nBiaya\nTipikal\nKeterangan\n\n\n\n\nExpense ratio\n1–3%/th\n✅ Sudah di dalam NAB — tidak dibayar terpisah\n\n\nSubscription fee (beli)\n0–2%\nBanyak platform sudah 0% (Bibit, Bareksa)\n\n\nRedemption fee (cairkan)\n0–2%\nSering 0% jika pegang &gt; 1 tahun\n\n\n\nReturn dari perubahan NAB sudah bersih dari expense ratio.\n\nYang perlu dicek: apakah platform kenakan subscription/redemption fee?"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#biaya-tersembunyi-properti",
+    "href": "slides/02-produk-investasi.html#biaya-tersembunyi-properti",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Biaya Tersembunyi Properti 🏚️",
+    "text": "Biaya Tersembunyi Properti 🏚️\n\n\n\nBiaya\nTipikal\n\n\n\n\nBPHTB (pajak pembeli)\n5% dari harga − NPTKP\n\n\nPPh penjual\n2,5% dari harga jual\n\n\nNotaris & AJB\n1–2% dari harga\n\n\nPerawatan/tahun\n1–3% dari nilai properti\n\n\nKekosongan (vacancy)\n1–2 bulan/tahun tanpa penyewa\n\n\n\n\nYield kotor 7,2% → bisa jadi bersih ~4–5% setelah semua biaya."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#review-minggu-lalu-1",
+    "href": "slides/02-produk-investasi.html#review-minggu-lalu-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Review Minggu Lalu ⏪",
+    "text": "Review Minggu Lalu ⏪\n\nMenabung ≠ investasi ≠ spekulasi\n\\(FV = PV \\times (1 + r)^n\\) dan \\(FV = P \\times \\frac{(1+r)^n - 1}{r}\\)\nInflasi menggerus daya beli → butuh investasi\nProfil risiko: konservatif / moderat / agresif\n\n\n\nHari ini: kita kenali produk-produknya — dan hitung return masing-masing."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#deposito-1",
+    "href": "slides/02-produk-investasi.html#deposito-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "1. Deposito 🏦",
+    "text": "1. Deposito 🏦\nSimpanan di bank dengan bunga tetap & jangka waktu tertentu.\n\n\n\nAspek\nDetail\n\n\n\n\nReturn\n3–5% per tahun\n\n\nRisiko\nSangat rendah (dijamin LPS s.d. Rp 2 M)\n\n\nLikuiditas\nRendah — penalti jika dicairkan dini\n\n\nPajak bunga\n20%\n\n\n\n\n\nAman dan pasti — tapi apakah cukup? Mari hitung."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-deposito-setelah-pajak-1",
+    "href": "slides/02-produk-investasi.html#hitung-return-deposito-setelah-pajak-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Deposito Setelah Pajak 🧮",
+    "text": "Hitung: Return Deposito Setelah Pajak 🧮\nKasus: Deposito Rp 10 juta, bunga 4,5%/tahun, tenor 12 bulan.\n\\[\\text{Bunga kotor} = 10.000.000 \\times 4{,}5\\% = \\text{Rp 450.000}\\]\n\\[\\text{Pajak} = 450.000 \\times 20\\% = \\text{Rp 90.000}\\]\n\\[\\text{Bunga bersih} = 450.000 - 90.000 = \\textbf{Rp 360.000}\\]\n\\[\\text{Return bersih} = \\frac{360.000}{10.000.000} = \\textbf{3,6\\%}\\]\n\n\nInflasi ~5% → return riil deposito = −1,4% 😬\n\n\nDeposito cocok untuk parkir dana darurat, bukan untuk mengembangkan kekayaan."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#obligasi-sukuk-1",
+    "href": "slides/02-produk-investasi.html#obligasi-sukuk-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "2. Obligasi / Sukuk 📜",
+    "text": "2. Obligasi / Sukuk 📜\n\nKamu meminjamkan uang ke pemerintah atau perusahaan → mereka bayar bunga (kupon) berkala.\n\nCara Kerja\n\n🛒 Beli obligasi (misal Rp 1 juta)\n💰 Terima kupon setiap bulan/semester\n🔄 Jatuh tempo → pokok dikembalikan utuh"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#jenis-obligasi-di-indonesia-1",
+    "href": "slides/02-produk-investasi.html#jenis-obligasi-di-indonesia-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Jenis Obligasi di Indonesia",
+    "text": "Jenis Obligasi di Indonesia\n\n\n\n\n\n\n\n\n\n\nJenis\nPenerbit\nKupon\nPajak\nMin. Beli\n\n\n\n\nORI\nPemerintah\n6,3%\n10%\nRp 1 jt\n\n\nSBR\nPemerintah\n6,4% (floating)\n10%\nRp 1 jt\n\n\nSR (Sukuk Ritel)\nPemerintah (syariah)\n6,4%\n10%\nRp 1 jt\n\n\nST (Sukuk Tabungan)\nPemerintah (syariah)\n6,5% (floating)\n10%\nRp 1 jt\n\n\nKorporasi\nPerusahaan\n7–10%\n10%\nRp 1 jt+\n\n\n\n\n\nObligasi pemerintah = nyaris tanpa risiko gagal bayar — negara yang jamin."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-kupon-obligasi-bersih-1",
+    "href": "slides/02-produk-investasi.html#hitung-kupon-obligasi-bersih-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Kupon Obligasi Bersih 🧮",
+    "text": "Hitung: Kupon Obligasi Bersih 🧮\nKasus: Beli ORI Rp 5 juta, kupon 6,3%/tahun, pajak kupon 10%.\n\\[\\text{Kupon kotor/tahun} = 5.000.000 \\times 6{,}3\\% = \\text{Rp 315.000}\\]\n\\[\\text{Pajak} = 315.000 \\times 10\\% = \\text{Rp 31.500}\\]\n\\[\\text{Kupon bersih/tahun} = 315.000 - 31.500 = \\textbf{Rp 283.500}\\]\n\\[\\text{Kupon bersih/bulan} = \\frac{283.500}{12} = \\textbf{Rp 23.625}\\]\n\n\nReturn bersih = 5,67% → sudah di atas inflasi, dan dijamin negara!"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#deposito-vs-ori-head-to-head-1",
+    "href": "slides/02-produk-investasi.html#deposito-vs-ori-head-to-head-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Deposito vs ORI — Head to Head 🥊",
+    "text": "Deposito vs ORI — Head to Head 🥊\n\n\n\n\n\n\n\n\n\nDeposito\nORI\n\n\n\n\nBunga/kupon\n4,5%\n6,3%\n\n\nPajak\n20%\n10%\n\n\nReturn bersih\n3,6%\n5,67%\n\n\nJaminan\nLPS (≤ Rp 2 M)\nNegara RI\n\n\nFee beli\n0%\n~0,2% (via platform)\n\n\nPencairan dini\nPenalti bunga\nJual di pasar sekunder (harga bisa &lt; 100%)\n\n\n\n\n\nORI unggul dari deposito — tapi jual di pasar sekunder belum tentu untung jika suku bunga naik.\n\n\nButuh pasti bisa cair? Pertimbangkan SBR — kupon floating mengikuti BI rate + bisa early redemption tanpa rugi pokok."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#saham-1",
+    "href": "slides/02-produk-investasi.html#saham-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "3. Saham 📈",
+    "text": "3. Saham 📈\n\nMembeli saham = menjadi pemilik sebagian perusahaan.\n\n\n\nKeuntungan\n\n💰 Capital gain — harga naik\n💵 Dividen — bagi laba\n\nRumus Return Saham\n\\[R = \\frac{(P_1 - P_0) + D}{P_0}\\]\n\nRisiko\n\n📉 Capital loss — harga turun\n🎢 Volatilitas — naik-turun tajam\n🏚️ Kebangkrutan (langka untuk blue chip)"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-saham-dengan-fee-broker-1",
+    "href": "slides/02-produk-investasi.html#hitung-return-saham-dengan-fee-broker-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Saham (dengan Fee Broker) 🧮",
+    "text": "Hitung: Return Saham (dengan Fee Broker) 🧮\nKasus: Beli 1 lot (100 lembar) saham BBRI di Rp 4.500, terima dividen Rp 250/lembar, jual di Rp 5.200.\n\n\n\nKomponen\nPerhitungan\nNilai\n\n\n\n\nModal beli\n4.500 × 100\nRp 450.000\n\n\nFee beli (0,15%)\n0,15% × 450.000\nRp 675\n\n\nCapital gain\n(5.200 − 4.500) × 100\nRp 70.000\n\n\nDividen\n250 × 100\nRp 25.000\n\n\nFee jual (0,25%)\n0,25% × 520.000\nRp 1.300\n\n\n\n\nFee jual 0,25% = 0,15% komisi broker + 0,1% PPh final (pajak wajib atas setiap penjualan saham)\n\n\\[\\text{Return bersih} = \\frac{70.000 + 25.000 - 675 - 1.300}{450.000} = \\frac{93.025}{450.000} = \\textbf{20,7\\%}\\]\n\n\nFee terlihat kecil — tapi berlaku setiap transaksi. Trader yang sering jual-beli, fee-nya menumpuk."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#dividend-yield-passive-income-dari-saham-1",
+    "href": "slides/02-produk-investasi.html#dividend-yield-passive-income-dari-saham-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Dividend Yield — Passive Income dari Saham 💵",
+    "text": "Dividend Yield — Passive Income dari Saham 💵\n\\[\\text{Dividend Yield} = \\frac{\\text{Dividen per lembar}}{\\text{Harga saham}} \\times 100\\%\\]\nContoh Saham Dividen Tinggi (2024–2025)\n\n\n\nEmiten\nDividen/Lembar\nHarga\nYield\n\n\n\n\nBBRI\nRp 250\nRp 4.500\n5,6%\n\n\nTLKM\nRp 170\nRp 3.000\n5,7%\n\n\nASII\nRp 700\nRp 5.000\n14,0%\n\n\n\n. . .\n\nBeberapa saham bayar dividen lebih tinggi dari bunga deposito — plus potensi capital gain!"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#kapan-saham-rugi-1",
+    "href": "slides/02-produk-investasi.html#kapan-saham-rugi-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Kapan Saham Rugi? 📉",
+    "text": "Kapan Saham Rugi? 📉\nKasus: Beli 1 lot GOTO di Rp 400 (IPO), tidak ada dividen, harga saat ini Rp 60.\n\\[\\text{Capital loss} = (60 - 400) \\times 100 = \\textbf{−Rp 34.000}\\]\n\\[\\text{Return} = \\frac{-34.000}{40.000} = \\textbf{−85\\%}\\]\n\n\nModal Rp 40.000 → tersisa Rp 6.000. Ini nyata terjadi.\n\n\nReturn tinggi selalu datang dengan risiko tinggi — tidak ada shortcut."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#reksadana-1",
+    "href": "slides/02-produk-investasi.html#reksadana-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "4. Reksadana 🤝",
+    "text": "4. Reksadana 🤝\n\nPatungan investasi — dikelola Manajer Investasi profesional.\n\nKenapa Cocok untuk Pemula?\n\n✅ Mulai dari Rp 10.000\n✅ Diversifikasi otomatis — dana disebar ke banyak aset\n✅ Tidak perlu analisis sendiri\n✅ Bisa dicairkan kapan saja"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#jenis-reksadana-1",
+    "href": "slides/02-produk-investasi.html#jenis-reksadana-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Jenis Reksadana",
+    "text": "Jenis Reksadana\n\n\n\nJenis\nIsi Portofolio\nRisk\nReturn Tipikal\nCocok Untuk\n\n\n\n\nPasar Uang\nDeposito, SBI\n⭐\n4–5%\nDana darurat, &lt; 1 th\n\n\nPendapatan Tetap\nObligasi ≥80%\n⭐⭐\n5–8%\n1–3 tahun\n\n\nCampuran\nSaham + Obligasi\n⭐⭐⭐\n8–12%\n3–5 tahun\n\n\nSaham\nSaham ≥80%\n⭐⭐⭐⭐\n10–20%\n&gt;5 tahun\n\n\nIndeks\nIkut indeks (LQ45)\n⭐⭐⭐⭐\n~IHSG\nInvestasi pasif"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-reksadana-via-nab-1",
+    "href": "slides/02-produk-investasi.html#hitung-return-reksadana-via-nab-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Reksadana via NAB 🧮",
+    "text": "Hitung: Return Reksadana via NAB 🧮\nNAB/Unit = harga 1 unit reksadana. Return dihitung dari perubahan NAB.\n\\[R = \\frac{NAB_{\\text{jual}} - NAB_{\\text{beli}}}{NAB_{\\text{beli}}} \\times 100\\%\\]\nKasus: Beli reksadana saham di NAB Rp 1.200/unit, 6 bulan kemudian NAB Rp 1.380/unit.\n\\[R = \\frac{1.380 - 1.200}{1.200} = \\frac{180}{1.200} = \\textbf{15\\%} \\text{ (6 bulan)}\\]\n\n\nJika investasi Rp 1.000.000 → unit yang dimiliki = \\(\\frac{1.000.000}{1.200} = 833{,}3\\) unit\n\n\nNilai sekarang = \\(833{,}3 \\times 1.380 = \\textbf{Rp 1.150.000}\\) → untung Rp 150.000\n\n\n\nBiaya Reksadana — Di Mana “Tersembunyi”?\n\n\n\n\n\n\n\n\nBiaya\nTipikal\nKeterangan\n\n\n\n\nExpense ratio (biaya kelola MI)\n1–3%/th\n✅ Sudah tercermin di dalam NAB — kamu tidak bayar terpisah\n\n\nSubscription fee (beli)\n0–2%\nBanyak platform yang sudah 0% (Bibit, Bareksa)\n\n\nRedemption fee (cairkan)\n0–2%\nSering 0% jika sudah pegang &gt; 1 tahun\n\n\n\n\nReturn yang kamu hitung dari NAB sudah bersih dari biaya pengelolaan. Yang perlu dicek: apakah platform mengenakan fee beli/jual?"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#dca-strategi-rutin-tanpa-pusing-1",
+    "href": "slides/02-produk-investasi.html#dca-strategi-rutin-tanpa-pusing-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "DCA: Strategi Rutin Tanpa Pusing ⏰",
+    "text": "DCA: Strategi Rutin Tanpa Pusing ⏰\nDollar Cost Averaging = setor jumlah tetap secara rutin, berapapun harganya.\n\n\n\nBulan\nNAB/Unit\nSetor\nUnit Dibeli\n\n\n\n\n1\n1.000\n500.000\n500,0\n\n\n2\n900\n500.000\n555,6\n\n\n3\n1.100\n500.000\n454,5\n\n\n4\n950\n500.000\n526,3\n\n\nTotal\n\n2.000.000\n2.036,4\n\n\n\n\nRata-rata harga beli = \\(\\frac{2.000.000}{2.036{,}4}\\) = Rp 982/unit\nJika NAB bulan ke-5 = 1.100 → nilai = \\(2.036{,}4 \\times 1.100\\) = Rp 2.240.000 ✅\n\nDCA menghilangkan stres timing pasar — konsistensi &gt; prediksi."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#emas-1",
+    "href": "slides/02-produk-investasi.html#emas-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "5. Emas 🪙",
+    "text": "5. Emas 🪙\n\nSafe haven — cenderung naik saat krisis\nBisa beli fisik (Antam) atau digital (Tokopedia, Pegadaian, Pluang)\nReturn jangka panjang: ~8–12%/tahun (historis)\n❌ Tidak ada passive income (kupon/dividen)\n\n⚠️ Spread: Harga Beli ≠ Harga Jual!\n\n\n\n\nHarga (contoh per gram)\n\n\n\n\nHarga beli (dari Antam)\nRp 1.500.000\n\n\nHarga buyback (jual ke Antam)\nRp 1.452.000\n\n\nSpread\nRp 48.000 (3,2%)\n\n\n\n\nBeli hari ini, jual hari ini → langsung rugi 3,2%. Emas baru untung jika harga naik melebihi spread."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#hitung-return-emas-yang-realistis-1",
+    "href": "slides/02-produk-investasi.html#hitung-return-emas-yang-realistis-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Hitung: Return Emas yang Realistis 🧮",
+    "text": "Hitung: Return Emas yang Realistis 🧮\nHarga beli 2015: Rp 500.000/gram → harga buyback 2025: Rp 1.452.000/gram\n\\[R_{\\text{10 tahun}} = \\frac{1.452.000 - 500.000}{500.000} = \\textbf{190,4\\%}\\]\n\\[R_{\\text{tahunan}} \\approx (1 + 1{,}904)^{1/10} - 1 \\approx \\textbf{11,2\\%/tahun}\\]\n\nSpread per Platform\n\n\n\n\n\n\n\n\nPlatform\nSpread Tipikal\nCatatan\n\n\n\n\nAntam (fisik)\n3–5%\n+ ongkos cetak sertifikat & kirim\n\n\nPegadaian\n2–3%\nBisa titip atau ambil fisik\n\n\nTokopedia Emas\n1–2%\nMudah, tapi emas digital (disimpan di vault)\n\n\nPluang\n1–2%\nHarga ikut pasar global\n\n\n\n\nPlatform digital spread lebih kecil — tapi tetap ada. Selalu cek harga buyback, bukan harga beli, saat menghitung return."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#properti-1",
+    "href": "slides/02-produk-investasi.html#properti-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "6. Properti 🏠",
+    "text": "6. Properti 🏠\n\nReturn dari kenaikan harga + pendapatan sewa\nModal besar (puluhan–ratusan juta)\nTidak likuid — butuh waktu untuk jual\nCocok untuk dana besar & horizon panjang\n\n\nHitung Yield Sewa\nBeli kos-kosan Rp 500 juta, sewa per bulan Rp 3 juta (12 kamar × Rp 250rb = asumsi sederhana).\n\\[\\text{Rental Yield} = \\frac{3.000.000 \\times 12}{500.000.000} = \\frac{36.000.000}{500.000.000} = \\textbf{7,2\\%/tahun}\\]\nBiaya Tersembunyi Properti\n\n\n\nBiaya\nTipikal\n\n\n\n\nBPHTB (pajak pembeli)\n5% dari harga − NPTKP\n\n\nPPh penjual\n2,5% dari harga jual\n\n\nNotaris & AJB\n1–2% dari harga\n\n\nPerawatan/tahun\n1–3% dari nilai properti\n\n\nKekosongan (vacancy)\n1–2 bulan/tahun tanpa penyewa\n\n\n\n\nYield kotor 7,2% → bisa jadi bersih ~4–5% setelah semua biaya. Properti butuh manajemen aktif — bukan investasi pasif!"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#simulasi-rp-10-juta-5-tahun-1",
+    "href": "slides/02-produk-investasi.html#simulasi-rp-10-juta-5-tahun-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Simulasi: Rp 10 Juta, 5 Tahun ⚔️",
+    "text": "Simulasi: Rp 10 Juta, 5 Tahun ⚔️\n\nBagaimana jika Rp 10 juta diinvestasikan di masing-masing produk selama 5 tahun?\n\nMenggunakan \\(FV = PV \\times (1 + r)^n\\):\n\n\n\nInstrumen\nReturn Bersih/th\nFV (5 tahun)\nUntung\n\n\n\n\nTabungan\n1,2%\nRp 10.614.000\nRp 614 rb\n\n\nDeposito\n3,6%\nRp 11.935.000\nRp 1,9 jt\n\n\nORI\n5,7%\nRp 13.191.000\nRp 3,2 jt\n\n\nReksadana campuran\n9%\nRp 15.386.000\nRp 5,4 jt\n\n\nSaham (historis)\n13%\nRp 18.424.000\nRp 8,4 jt\n\n\n\n\n\nSelisih tabungan vs saham: Rp 7,8 juta — dari modal yang sama persis!\n\n\nTapi ingat: saham bisa juga turun — return di atas bukan jaminan."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#peta-risk-return-semua-produk-1",
+    "href": "slides/02-produk-investasi.html#peta-risk-return-semua-produk-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Peta Risk-Return Semua Produk 🗺️",
+    "text": "Peta Risk-Return Semua Produk 🗺️\n\n\n\n\nRisiko ← Rendah … Tinggi →\n\n\n\n\nReturn Tinggi\nSaham, RD Saham\n\n\nReturn Sedang\nEmas, RD Campuran, Properti\n\n\nReturn Rendah\nObligasi, RD Pendapatan Tetap\n\n\nReturn Minimal\nDeposito, Tabungan, RD Pasar Uang\n\n\n\n\nPrinsip yang Tidak Pernah Berubah\n\n🔑 High risk, high return — tidak ada investasi yang untung besar tanpa risiko.\n\n\n🔑 Diversifikasi — jangan taruh semua uang di satu instrumen."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#produk-mana-untuk-siapa-1",
+    "href": "slides/02-produk-investasi.html#produk-mana-untuk-siapa-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Produk Mana untuk Siapa?",
+    "text": "Produk Mana untuk Siapa?\n\n\n\n\n\n\n\nProfil (dari Minggu 1)\nAlokasi yang Masuk Akal\n\n\n\n\n🟢 Konservatif\n60% deposito/obligasi, 30% RD pendapatan tetap, 10% emas\n\n\n🟡 Moderat\n30% obligasi, 40% RD campuran, 20% saham, 10% emas\n\n\n🔴 Agresif\n10% obligasi, 20% RD saham, 60% saham, 10% emas\n\n\n\n\n\nIni pedoman umum — alokasi ideal tergantung tujuan, horizon, dan kondisi masing-masing."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#tugas-minggu-ini-1",
+    "href": "slides/02-produk-investasi.html#tugas-minggu-ini-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Tugas Minggu Ini 📝",
+    "text": "Tugas Minggu Ini 📝\nTugas Perhitungan: Perbandingan Produk Investasi\n\nPilih 3 produk investasi yang paling menarik buatmu\nTentukan modal awal dan horizon waktu\nCari data return terkini (bunga deposito bank tertentu, kupon ORI/SBR terbaru, NAB reksadana pilihan, harga emas terkini)\nHitung FV untuk masing-masing produk:\n\nSkenario lump sum: \\(FV = PV \\times (1+r)^n\\)\nSkenario DCA (jika rutin): \\(FV = P \\times \\frac{(1+r)^n - 1}{r}\\)\n\nBuat tabel perbandingan: return bersih (setelah pajak), risiko, dan likuiditas\nKesimpulan: produk mana yang paling cocok untuk tujuanmu dan kenapa?\n\n\n\nSertakan sumber data (link website bank, ORI, reksadana, dll.)."
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#takeaway-1",
+    "href": "slides/02-produk-investasi.html#takeaway-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Takeaway 🎯",
+    "text": "Takeaway 🎯\n\nSetiap produk punya trade-off risk-return — tidak ada yang sempurna\nHitung dulu sebelum memutuskan — jangan hanya ikut rekomendasi\nDeposito aman tapi kalah inflasi — obligasi lebih baik untuk dana menganggur\nSaham = return tertinggi, tapi butuh kesabaran & pengetahuan\nReksadana = pintu masuk termudah untuk pemula\n\n\n\nMinggu depan: Pasar Modal Indonesia — Bagaimana cara beli saham? 🏛️"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#appendix-1",
+    "href": "slides/02-produk-investasi.html#appendix-1",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Appendix 1",
+    "text": "Appendix 1"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#appendix-2",
+    "href": "slides/02-produk-investasi.html#appendix-2",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Appendix 2",
+    "text": "Appendix 2"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#appendix-3",
+    "href": "slides/02-produk-investasi.html#appendix-3",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Appendix 3",
+    "text": "Appendix 3"
+  },
+  {
+    "objectID": "slides/02-produk-investasi.html#appendix-4",
+    "href": "slides/02-produk-investasi.html#appendix-4",
+    "title": "Mengenal Produk-Produk Investasi",
+    "section": "Appendix 4",
+    "text": "Appendix 4\n\n\n\n  \n    Deposito\n    Obligasi\n    Saham\n    Reksadana\n    Emas & Properti\n  \n\n  \n  \n    \n      Deposito — yang tidak diceritakan brosur\n      Simulasi deposito Rp100 juta, tenor 12 bulan\n      \n        Bunga nominal4.25%Rata-rata bank besar 2024\n        Pajak bunga 20%−0.85%PPh final, tidak bisa dikreditkan\n        Inflasi ~3%−3.00%Daya beli tergerus\n      \n      \n        Nominal: Rp100jt × 4.25% = Rp4.250.000\n        Setelah pajak: Rp4.250.000 × 0.80 = Rp3.400.000\n        Real return (setelah inflasi): 4.25% × 0.80 − 3% = +0.40%\n        → Nyaris nol. Deposito = penyimpan nilai, bukan penumbuh kekayaan.\n      \n      Jebakan 1: Penalty breakCairkan sebelum jatuh tempo? Bunga hangus atau dipotong 50%. Likuiditas ≠ seperti tabungan.\n      Jebakan 2: LPS ceilingDijamin hanya sampai Rp2 miliar per bank per nasabah. Di atas itu? Risiko penuh di tangan Anda.\n      Jebakan 3: Opportunity costUang terkunci 6-12 bulan. Kalau ada peluang investasi lebih baik muncul, Anda tidak bisa pindah tanpa penalti.\n    \n  \n\n  \n  \n    \n      Obligasi — bukan sekadar \"meminjamkan uang\"\n      Dua realitas berbeda: hold vs trade\n      \n        Kupon SBN Ritel6.4%ORI/SR series 2024\n        Pajak kupon 10%−0.64%PPh final atas kupon\n        Harga bisa turun~5-8%Jika yield naik 100bps\n      \n      Inverse relationship: yield naik → harga turun\n      \n        Yield turun 1%Harga +7%\n        Yield tetapHarga ±0\n        Yield naik 1%Harga −7%\n      \n      Jebakan 1: Capital loss di secondary marketSBN Ritel bisa dijual sebelum jatuh tempo, tapi di harga pasar. Kalau BI Rate naik setelah Anda beli, harga obligasi Anda turun — capital loss bisa lebih besar dari kupon yang sudah diterima.\n      Jebakan 2: Durasi = sensitivitasObligasi tenor panjang (10-30 tahun) jauh lebih sensitif terhadap perubahan yield. FR seri panjang bisa swing ±15% dalam setahun.\n      Yang jarang dibahasKalau hold to maturity, Anda memang aman dari capital loss. Tapi Anda kehilangan opportunity cost jika yield naik — uang Anda terkunci di kupon lama yang lebih rendah.\n    \n  \n\n  \n  \n    \n      Saham — realitas return yang sebenarnya\n      Bukan cuma \"beli murah jual mahal\"\n      \n        IHSG avg return~11%CAGR 20 tahun (nominal IDR)\n        Max drawdown−60%Krisis 2008\n        Biaya tersembunyi1-3%Fee + spread + pajak/tahun\n      \n      Anatomi biaya transaksi saham\n      \n        Fee beli0.15-0.25%\n        Fee jual0.25-0.35%\n        Pajak jual (PPh)0.1%\n        Pajak dividen10% final\n        Bid-ask spread0.5-2% (saham kecil)\n      \n      Jebakan 1: Survivorship bias di IHSGIHSG \"selalu naik\" karena saham yang bangkrut dikeluarkan dari indeks. Saham individu bisa ke nol — dan banyak yang memang ke nol.\n      Jebakan 2: Dividend yield trapDividen yield tinggi bisa berarti harga sudah jatuh drastis. Perusahaan yang bagi dividen besar tahun ini belum tentu bertahan tahun depan.\n      Jebakan 3: \"Rata-rata turun\" (averaging down)Beli saham turun untuk menurunkan average cost? Ini hanya masuk akal kalau fundamental masih bagus. Kalau fundamental memburuk, Anda menambah uang di kapal yang tenggelam.\n      Realitas return retail investorStudi menunjukkan median retail investor underperform indeks 3-5% per tahun karena timing yang salah, overtrading, dan bias perilaku. Return \"11% CAGR\" itu milik indeks, bukan milik Anda secara otomatis.\n    \n  \n\n  \n  \n    \n      Reksadana — biaya yang memakan return\n      Simulasi: investasi Rp10 juta selama 10 tahun\n      \n        Return kotor10%Asumsi reksadana saham\n        Expense ratio2-3%Rata-rata RD saham Indo\n        Return bersih7-8%Setelah management fee\n      \n      Dampak expense ratio terhadap hasil akhir (10 tahun)\n      \n        ER 0.5% (ETF)Rp24.8 jt\n        ER 1.5%Rp22.6 jt\n        ER 2.5%Rp20.6 jt\n        ER 3.5%Rp18.8 jt\n      \n      \n        Selisih ER 0.5% vs 3.5% dalam 10 tahun:\n        Rp24.8jt − Rp18.8jt = Rp6 juta hilang ke fee manager\n        → 60% dari modal awal Anda dimakan biaya.\n      \n      Jebakan 1: \"Tidak ada biaya\" di platform digitalAplikasi bilang gratis? Fee subscription dan fee redemption mungkin 0, tapi expense ratio tetap berjalan setiap hari di dalam NAB. Anda tidak melihatnya, tapi Anda membayarnya.\n      Jebakan 2: Benchmark yang kaburBanyak RD saham underperform IHSG secara konsisten setelah fee. Tanyakan: apakah return RD ini mengalahkan ETF indeks sederhana?\n      Jebakan 3: Churning oleh MIManager yang terlalu sering trading menaikkan biaya transaksi yang ditanggung NAB (dan Anda). Turnover ratio tinggi = biaya tersembunyi tinggi.\n    \n  \n\n  \n  \n    \n      Emas — bukan \"selalu naik\"\n      Dan properti bukan \"investasi pasti untung\"\n      Emas\n      \n        Return nominal 20th~8%Dalam IDR, termasuk depresiasi rupiah\n        Spread beli-jual3-5%Antam, toko emas\n        Flat period20 thn1980-2000 emas stagnan (USD)\n      \n      Jebakan 1: Spread = break-even lamaBeli emas Antam spread ~3-5%. Artinya harga harus naik 3-5% dulu sebelum Anda balik modal. Untuk emas toko, spread bisa 10%+.\n      Jebakan 2: Emas tidak menghasilkan cashflowTidak ada dividen, tidak ada kupon. Return murni dari capital gain. Selama menunggu, uang Anda tidak bekerja.\n      Jebakan 3: Storage & asuransiEmas fisik butuh brankas atau safe deposit box. Biaya Rp300rb-1jt/tahun yang jarang dihitung sebagai pengurang return.\n      Properti\n      \n        Kenaikan harga5-8%Rata-rata tahunan, lokasi premium\n        Biaya tersembunyi5-10%Notaris, BPHTB, PPN, broker\n        Maintenance1-3%Per tahun dari nilai properti\n      \n      \n        Biaya saat beli properti Rp1 miliar:\n        BPHTBRp25-50 jt\n        Notaris/AJBRp10-15 jt\n        PPN (jika baru)Rp110 jt (11%)\n        KPR interestTotal bunga 1.5-2× harga\n      \n      Jebakan terbesar: Ilusi \"harga selalu naik\"Harga properti nominal naik, tapi setelah dikurangi inflasi, biaya transaksi (5-10% masuk+keluar), maintenance tahunan (1-3%), PBB, dan biaya KPR — real return properti sering hanya 1-3% per tahun. Lebih rendah dari yang orang kira.\n      Properti vs saham: likuiditasMenjual rumah butuh 3-12 bulan. Saham bisa dijual dalam detik. Ini \"biaya\" yang tidak pernah muncul di perhitungan return."
   }
 ]

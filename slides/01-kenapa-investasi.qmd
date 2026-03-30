@@ -36,7 +36,7 @@ format:
 - Siapa yang pernah beli reksadana, saham, etc?
 - Siapa yang punya celengan? 😄
 
-**Isi Google Form!**
+**Isi Google Form!** - > [Quick Survey](https://docs.google.com/forms/d/1LCmSFxL8KB8tJCvFmcaA7h-GUwFFFzYtYxU2mF3QjeM/preview)
 
 . . .
 
@@ -162,6 +162,7 @@ Berapa nilainya dalam **10 tahun** di skenario berbeda?
 
 > *"Compound interest is the 8th wonder of the world."* — Albert Einstein
 
+Future Value anuitas biasa (setoran rutin):
 $$FV = P \times \frac{(1 + r)^n - 1}{r}$$
 
 - $P$ = setoran per periode
@@ -239,6 +240,25 @@ $$\text{Nilai Riil} = \frac{PV}{(1 + \text{inflasi})^n}$$
 > Uang Rp 10 juta yang **disimpan di bawah kasur** → daya belinya tinggal **Rp 3,7 juta** dalam 20 tahun!
 
 ---
+
+## Return Riil
+
+### *The Fisher real interest rate formula*
+$$\text{r} = \frac{1 + i}{1 + \pi} - 1$$
+
+- $i$ = return nominal 
+- $\pi$ = inflasi 
+- $r$ = return riil
+
+## Future Value Riil
+
+Untuk menghitung nilai masa depan dengan mempertimbangkan inflasi (FV Riil):
+$$FV_{\text{riil}} = PV \times \left( \frac{1 + i}{1 + \pi} \right)^n$$
+
+FV Riil dengan anuitas:
+$$FV_{\text{riil}} = P \times \frac{\left( \frac{1 + i}{1 + \pi} \right)^n - 1}{\frac{1 + i}{1 + \pi} - 1}$$
+
+
 
 ## Return Riil = Return − Inflasi 🧮
 

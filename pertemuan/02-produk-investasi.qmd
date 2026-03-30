@@ -1,61 +1,152 @@
 ---
 title: "Mengenal Produk-Produk Investasi"
 subtitle: "Pertemuan 02"
-description: "Mengenal berbagai instrumen investasi: deposito, obligasi, saham, reksadana, emas, properti, dan perbandingan risk-return."
+description: "Mengenal instrumen investasi: deposito, obligasi, saham, reksadana, emas, properti — lengkap dengan perhitungan return masing-masing."
 ---
+
+## Review & Istilah Baru {#review}
+
+### Review Minggu Lalu
+
+- Menabung ≠ investasi ≠ spekulasi
+- Future Value: $FV = PV \times (1 + r)^n$
+- Future Value anuitas: $FV = P \times \frac{(1+r)^n - 1}{r}$
+- Inflasi menggerus daya beli → butuh investasi
+- Profil risiko: konservatif / moderat / agresif
+
+### Istilah Baru Minggu Ini
+
+| Istilah | Definisi |
+|---------|----------|
+| **Kupon** | Bunga yang dibayar obligasi secara berkala kepada pemegangnya |
+| **NAB/Unit** | Nilai Aktiva Bersih per unit reksadana — harga 1 unit reksadana |
+| **Capital Gain** | Keuntungan dari selisih harga jual dikurangi harga beli |
+| **Dividen** | Bagian laba perusahaan yang dibagikan kepada pemegang saham |
+| **Dividend Yield** | Dividen per lembar ÷ harga saham (dalam %) — ukuran passive income dari saham |
+| **Lot** | Satuan jual-beli saham di BEI, 1 lot = 100 lembar |
+| **Likuiditas** | Seberapa mudah dan cepat suatu aset bisa dicairkan menjadi uang tunai |
+| **Pasar Sekunder** | Tempat jual-beli surat berharga antar investor setelah penawaran perdana |
+| **Spread** | Selisih antara harga jual dan harga beli suatu aset — biaya tersembunyi yang mengurangi return |
+| **Fee Transaksi** | Biaya yang dikenakan broker atau platform setiap kali kamu bertransaksi |
 
 ## Peta Produk Investasi {#peta-produk}
 
-Di Indonesia, tersedia beragam produk investasi yang bisa dipilih sesuai profil risiko dan tujuan keuangan. Mari kenali satu per satu.
+Di Indonesia, tersedia beragam produk investasi yang bisa dipilih sesuai profil risiko dan tujuan keuangan. Di pertemuan ini, kita tidak hanya *mengenal* produk-produknya, tetapi juga **menghitung** return masing-masing agar bisa membandingkan secara objektif.
 
-## Deposito dan Tabungan Berjangka {#deposito}
+## 1. Deposito {#deposito}
 
 Deposito adalah simpanan di bank dengan jangka waktu dan bunga yang telah disepakati di awal.
 
 ### Karakteristik
 
-- **Return:** 3–5% per tahun (tergantung bank dan tenor)
-- **Risiko:** Sangat rendah — dijamin LPS hingga Rp 2 miliar
-- **Likuiditas:** Rendah — ada penalti jika dicairkan sebelum jatuh tempo
-- **Minimal investasi:** Rp 1–10 juta (tergantung bank)
+| Aspek | Detail |
+|-------|--------|
+| Return | 3–5% per tahun |
+| Risiko | Sangat rendah — dijamin LPS hingga Rp 2 miliar |
+| Likuiditas | Rendah — ada penalti jika dicairkan sebelum jatuh tempo |
+| Pajak bunga | **20%** |
+| Minimal investasi | Rp 1–10 juta (tergantung bank) |
 
-### Kelebihan & Kekurangan
+### Perhitungan: Return Deposito Setelah Pajak
 
-| Kelebihan | Kekurangan |
-|-----------|------------|
-| Aman, dijamin LPS | Return rendah, sering kalah inflasi |
-| Bunga pasti (fixed) | Kena pajak bunga 20% |
-| Mudah dibuka di bank mana saja | Dana terkunci selama tenor |
+**Kasus:** Deposito Rp 10 juta, bunga 4,5%/tahun, tenor 12 bulan.
 
-::: {.callout-note}
-## Analogi
-Deposito itu seperti "menitipkan uang ke bank dengan kontrak". Bank bayar kamu bunga sebagai imbalan atas pinjaman dana.
+$$\text{Bunga kotor} = 10.000.000 \times 4{,}5\% = \text{Rp 450.000}$$
+
+$$\text{Pajak} = 450.000 \times 20\% = \text{Rp 90.000}$$
+
+$$\text{Bunga bersih} = 450.000 - 90.000 = \textbf{Rp 360.000}$$
+
+$$\text{Return bersih} = \frac{360.000}{10.000.000} = \textbf{3,6\% per tahun}$$
+
+::: {.callout-warning}
+## Return Riil Negatif!
+Dengan inflasi ~5%, return riil deposito = 3,6% − 5% = **−1,4%**. Artinya daya beli uangmu tetap menyusut. Deposito cocok untuk **parkir dana darurat**, bukan untuk mengembangkan kekayaan jangka panjang.
 :::
 
-## Obligasi / Sukuk {#obligasi}
+## 2. Obligasi / Sukuk {#obligasi}
 
 Obligasi adalah **surat utang** — kamu meminjamkan uang ke pemerintah atau perusahaan, dan mereka membayar bunga (kupon) secara berkala.
 
-### Jenis Obligasi di Indonesia
-
-| Jenis | Penerbit | Contoh | Kupon |
-|-------|----------|--------|:-----:|
-| Obligasi Pemerintah | Negara RI | ORI, SBR, SUN | 5–7% |
-| Sukuk Ritel | Negara RI (syariah) | SR, ST | 5–7% |
-| Obligasi Korporasi | Perusahaan | Obligasi ADMF, BBTN | 7–10% |
-
 ### Cara Kerja
 
-1. Kamu **membeli obligasi** (meminjamkan uang)
-2. Penerbit **membayar kupon** setiap periode (bulanan/semesteran)
-3. Saat **jatuh tempo**, pokok uangmu dikembalikan
+1. 🛒 **Beli** obligasi (misal Rp 1 juta)
+2. 💰 **Terima kupon** setiap bulan/semester
+3. 🔄 **Jatuh tempo** → pokok dikembalikan utuh
 
-::: {.callout-tip}
-## Analogi
-Obligasi itu seperti **meminjamkan uang ke teman**, tapi temannya pemerintah atau perusahaan besar. Mereka membayar bunga rutin sampai tanggal yang dijanjikan.
+### Jenis Obligasi di Indonesia
+
+| Jenis | Penerbit | Kupon | Pajak | Min. Beli |
+|-------|----------|:-----:|:-----:|:---------:|
+| **ORI** | Pemerintah | ~6,3% | 10% | Rp 1 jt |
+| **SBR** | Pemerintah | ~6,4% (floating) | 10% | Rp 1 jt |
+| **SR** (Sukuk Ritel) | Pemerintah (syariah) | ~6,4% | 10% | Rp 1 jt |
+| **ST** (Sukuk Tabungan) | Pemerintah (syariah) | ~6,5% (floating) | 10% | Rp 1 jt |
+| Korporasi | Perusahaan | 7–10% | 10% | Rp 1 jt+ |
+
+### Beli di Mana? Pasar Primer vs Sekunder
+
+**Pasar Primer** adalah saat kamu membeli obligasi langsung dari pemerintah pada masa penawaran, melalui **mitra distribusi** (bank, sekuritas, atau fintech seperti Bibit, Bareksa, BNI, Mandiri, dll.). Harga di pasar primer selalu **100% (par)** — artinya Rp 1 juta per unit.
+
+::: {.callout-warning}
+## Fee Platform
+Platform seperti Bibit mengenakan **fee ~0,2%** untuk pembelian SBN. Fee ini kecil, tapi perlu diketahui — bukan 100% gratis.
 :::
 
-## Saham {#saham}
+**Pasar Sekunder** adalah tempat jual-beli obligasi **antar investor** setelah masa penawaran selesai. Penting untuk diketahui: **tidak semua SBN bisa dijual di pasar sekunder.**
+
+| Jenis SBN | Bisa Dijual di Pasar Sekunder? | Alternatif |
+|-----------|:---:|---|
+| **ORI** | ✅ Ya | Jual via bank/sekuritas |
+| **SR** (Sukuk Ritel) | ✅ Ya | Jual via bank/sekuritas |
+| **SBR** | ❌ Tidak | *Early redemption* ke pemerintah (maks 50% kepemilikan) |
+| **ST** (Sukuk Tabungan) | ❌ Tidak | *Early redemption* ke pemerintah (maks 50% kepemilikan) |
+
+**Cara jual di pasar sekunder:** hubungi bank/sekuritas tempat kamu membeli, atau gunakan fitur "jual" di platform (jika tersedia). Proses penyelesaian T+2 (2 hari kerja).
+
+### Harga di Pasar Sekunder — Bisa Untung, Bisa Rugi
+
+Harga obligasi di pasar sekunder **bergerak terbalik** dengan suku bunga:
+
+| Kondisi Suku Bunga | Harga Obligasi | Arti Jika Kamu Jual |
+|---------------------|:--------------:|----------------------|
+| BI rate **turun** | > 100% (**premium**) | ✅ Jual untung |
+| BI rate **tetap** | ≈ 100% (**par**) | ➡️ Balik modal |
+| BI rate **naik** | < 100% (**diskon**) | ❌ Jual rugi |
+
+Contoh: kamu beli ORI di 100%, lalu BI rate naik → harga turun ke 97%. Jual sekarang = **rugi 3%**. Tapi jika **tahan sampai jatuh tempo** → pokok kembali 100% dan kamu tetap terima kupon selama memegang.
+
+### Perhitungan: Kupon Obligasi Bersih
+
+**Kasus:** Beli ORI Rp 5 juta, kupon 6,3%/tahun, pajak kupon 10%.
+
+$$\text{Kupon kotor/tahun} = 5.000.000 \times 6{,}3\% = \text{Rp 315.000}$$
+
+$$\text{Pajak} = 315.000 \times 10\% = \text{Rp 31.500}$$
+
+$$\text{Kupon bersih/tahun} = 315.000 - 31.500 = \textbf{Rp 283.500}$$
+
+$$\text{Kupon bersih/bulan} = \frac{283.500}{12} = \textbf{Rp 23.625}$$
+
+Return bersih = **5,67% per tahun** — sudah di atas inflasi, dan dijamin negara!
+
+### Head to Head: Deposito vs ORI
+
+| Aspek | Deposito | ORI |
+|---|:---:|:---:|
+| Bunga/kupon | 4,5% | 6,3% |
+| Pajak | 20% | 10% |
+| **Return bersih** | **3,6%** | **5,67%** |
+| Jaminan | LPS (≤ Rp 2 M) | Negara RI |
+| Fee beli | 0% | ~0,2% (via platform) |
+| Pencairan dini | Penalti bunga | Jual di pasar sekunder (harga bisa < 100%) |
+
+::: {.callout-tip}
+## Kesimpulan
+ORI lebih unggul dari deposito untuk dana yang tidak akan dipakai 1–3 tahun. Tapi ingat: jual di pasar sekunder **belum tentu untung** jika suku bunga naik. Butuh kepastian bisa cair? Pertimbangkan **SBR** — kupon floating mengikuti BI rate + bisa early redemption tanpa rugi pokok.
+:::
+
+## 3. Saham {#saham}
 
 Saham adalah **bukti kepemilikan** atas suatu perusahaan. Membeli saham = menjadi pemilik sebagian perusahaan.
 
@@ -64,108 +155,240 @@ Saham adalah **bukti kepemilikan** atas suatu perusahaan. Membeli saham = menjad
 1. **Capital gain** — harga saham naik dari harga beli
 2. **Dividen** — pembagian keuntungan perusahaan ke pemegang saham
 
-### Contoh
+### Rumus Return Saham
 
-- Beli 1 lot (100 lembar) saham **BBCA** seharga Rp 9.000/lembar = Rp 900.000
-- Artinya kamu memiliki sebagian kecil dari **Bank Central Asia**
-- Jika harga naik ke Rp 10.000 dan kamu jual → capital gain Rp 100.000
+$$R = \frac{(P_1 - P_0) + D}{P_0}$$
 
-### Risiko
+Di mana $P_0$ = harga beli, $P_1$ = harga jual, $D$ = dividen yang diterima.
+
+### Perhitungan: Return Saham (dengan Fee Broker)
+
+**Kasus:** Beli 1 lot (100 lembar) saham BBRI di Rp 4.500, terima dividen Rp 250/lembar, jual di Rp 5.200.
+
+| Komponen | Perhitungan | Nilai |
+|---|---|---:|
+| Modal beli | 4.500 × 100 | Rp 450.000 |
+| **Fee beli** (0,15%) | 0,15% × 450.000 | Rp 675 |
+| Capital gain | (5.200 − 4.500) × 100 | Rp 70.000 |
+| Dividen | 250 × 100 | Rp 25.000 |
+| **Fee jual** (0,25%) | 0,25% × 520.000 | Rp 1.300 |
+
+Fee jual **0,25%** terdiri dari 0,15% komisi broker + **0,1% PPh final** (pajak wajib atas setiap penjualan saham).
+
+$$\text{Return bersih} = \frac{70.000 + 25.000 - 675 - 1.300}{450.000} = \frac{93.025}{450.000} = \textbf{20,7\%}$$
+
+Fee terlihat kecil, tapi berlaku **setiap transaksi**. Trader yang sering jual-beli akan merasakan fee-nya menumpuk signifikan.
+
+### Dividend Yield — Passive Income dari Saham
+
+$$\text{Dividend Yield} = \frac{\text{Dividen per lembar}}{\text{Harga saham}} \times 100\%$$
+
+**Contoh saham dengan dividen tinggi (2024–2025):**
+
+| Emiten | Dividen/Lembar | Harga | **Yield** |
+|--------|:--------------:|:-----:|:---------:|
+| BBRI | Rp 250 | Rp 4.500 | 5,6% |
+| TLKM | Rp 170 | Rp 3.000 | 5,7% |
+| ASII | Rp 700 | Rp 5.000 | 14,0% |
+
+### Ketika Saham Rugi
+
+**Kasus:** Beli 1 lot GOTO di Rp 400 (saat IPO), tidak ada dividen, harga saat ini Rp 60.
+
+$$\text{Capital loss} = (60 - 400) \times 100 = \textbf{−Rp 34.000}$$
+
+$$\text{Return} = \frac{-34.000}{40.000} = \textbf{−85\%}$$
+
+Modal Rp 40.000 → tersisa Rp 6.000. Ini nyata terjadi. **Return tinggi selalu datang dengan risiko tinggi.**
+
+### Risiko Saham
 
 - **Capital loss** — harga saham turun
-- **Likuidasi** — perusahaan bangkrut (kasus langka untuk emiten besar)
 - **Volatilitas** — harga bisa naik-turun tajam dalam jangka pendek
+- **Likuidasi** — perusahaan bangkrut (kasus langka untuk emiten blue chip)
 
-| Karakteristik | Detail |
-|---------------|--------|
-| Return potensial | Tinggi (bisa 10–30%+ per tahun) |
-| Risiko | Tinggi |
-| Likuiditas | Tinggi (bisa jual kapan saja di jam bursa) |
-| Minimal investasi | ~Rp 100.000 (1 lot saham murah) |
-
-## Reksadana {#reksadana}
+## 4. Reksadana {#reksadana}
 
 Reksadana adalah **wadah** yang menghimpun dana dari banyak investor, lalu dikelola oleh **Manajer Investasi** profesional.
 
+### Kenapa Cocok untuk Pemula?
+
+- ✅ Mulai dari **Rp 10.000**
+- ✅ **Diversifikasi otomatis** — dana disebar ke banyak aset
+- ✅ Tidak perlu analisis sendiri — dikelola profesional
+- ✅ Bisa dicairkan kapan saja (likuid)
+
 ### Jenis Reksadana
 
-| Jenis | Isi Portofolio | Risk-Return | Cocok Untuk |
-|-------|----------------|:-----------:|-------------|
-| Pasar Uang | Deposito, SBI | Rendah | Dana darurat |
-| Pendapatan Tetap | Obligasi ≥80% | Rendah–Sedang | 1–3 tahun |
-| Campuran | Saham + Obligasi | Sedang | 3–5 tahun |
-| Saham | Saham ≥80% | Tinggi | >5 tahun |
-| Indeks | Mengikuti indeks (LQ45, IDX30) | Tinggi | Investasi pasif |
+| Jenis | Isi Portofolio | Risk | Return Tipikal | Cocok Untuk |
+|-------|----------------|:----:|:--------------:|-------------|
+| Pasar Uang | Deposito, SBI | ⭐ | 4–5% | Dana darurat, < 1 th |
+| Pendapatan Tetap | Obligasi ≥80% | ⭐⭐ | 5–8% | 1–3 tahun |
+| Campuran | Saham + Obligasi | ⭐⭐⭐ | 8–12% | 3–5 tahun |
+| Saham | Saham ≥80% | ⭐⭐⭐⭐ | 10–20% | >5 tahun |
+| Indeks | Mengikuti indeks (LQ45, IDX30) | ⭐⭐⭐⭐ | ~IHSG | Investasi pasif |
 
-### Keuntungan Reksadana
+### Perhitungan: Return Reksadana via NAB
 
-- **Dikelola profesional** — tidak perlu analisis sendiri
-- **Diversifikasi otomatis** — dana disebar ke banyak aset
-- **Terjangkau** — mulai dari Rp 10.000
-- **Likuid** — bisa dicairkan kapan saja (T+1 s.d. T+7)
+**NAB/Unit** (Nilai Aktiva Bersih per unit) adalah harga 1 unit reksadana. Return dihitung dari perubahan NAB:
+
+$$R = \frac{NAB_{\text{jual}} - NAB_{\text{beli}}}{NAB_{\text{beli}}} \times 100\%$$
+
+**Kasus:** Beli reksadana saham di NAB Rp 1.200/unit dengan investasi Rp 1.000.000. Enam bulan kemudian NAB menjadi Rp 1.380/unit.
+
+$$\text{Unit yang dimiliki} = \frac{1.000.000}{1.200} = 833{,}3 \text{ unit}$$
+
+$$\text{Return} = \frac{1.380 - 1.200}{1.200} = \frac{180}{1.200} = \textbf{15\%} \text{ (6 bulan)}$$
+
+$$\text{Nilai sekarang} = 833{,}3 \times 1.380 = \textbf{Rp 1.150.000} \text{ → untung Rp 150.000}$$
+
+### Biaya Reksadana — Di Mana "Tersembunyi"?
+
+| Biaya | Tipikal | Keterangan |
+|-------|:-------:|------------|
+| **Expense ratio** (biaya kelola MI) | 1–3%/th | ✅ Sudah tercermin **di dalam NAB** — kamu tidak bayar terpisah |
+| **Subscription fee** (biaya beli) | 0–2% | Banyak platform yang sudah **0%** (Bibit, Bareksa) |
+| **Redemption fee** (biaya cairkan) | 0–2% | Sering **0%** jika sudah pegang > 1 tahun |
+
+Return yang kamu hitung dari perubahan NAB **sudah bersih** dari biaya pengelolaan (expense ratio). Yang perlu kamu cek: apakah platform mengenakan **subscription fee** saat beli dan **redemption fee** saat cairkan.
+
+### DCA: Strategi Rutin Tanpa Pusing
+
+**Dollar Cost Averaging** = setor jumlah tetap secara rutin, berapapun harganya.
+
+| Bulan | NAB/Unit | Setor | Unit Dibeli |
+|:-----:|:--------:|:-----:|:-----------:|
+| 1 | 1.000 | 500.000 | 500,0 |
+| 2 | 900 | 500.000 | 555,6 |
+| 3 | 1.100 | 500.000 | 454,5 |
+| 4 | 950 | 500.000 | 526,3 |
+| **Total** | | **2.000.000** | **2.036,4** |
+
+Rata-rata harga beli = $\frac{2.000.000}{2.036{,}4}$ = **Rp 982/unit** (lebih rendah dari rata-rata aritmatik NAB!)
+
+Jika NAB bulan ke-5 = 1.100 → nilai portofolio = $2.036{,}4 \times 1.100$ = **Rp 2.240.000** ✅
 
 ::: {.callout-tip}
-## Analogi
-Reksadana itu seperti **patungan investasi**. Kamu dan ratusan investor lain mengumpulkan uang, lalu diserahkan ke manajer investasi yang ahli untuk dikelola.
+## Keunggulan DCA
+DCA menghilangkan stres *timing* pasar. Saat harga turun, kamu justru dapat lebih banyak unit. **Konsistensi > prediksi.**
 :::
 
-## Emas dan Properti {#emas-properti}
-
-### Emas
+## 5. Emas {#emas}
 
 - Investasi **safe haven** — nilainya cenderung naik saat krisis
-- Bisa beli fisik (logam mulia Antam) atau digital (Tokopedia Emas, Pegadaian)
-- Return jangka panjang: **8–12% per tahun** (historis)
-- Tidak memberikan pendapatan rutin (passive income)
+- Bisa beli fisik (Antam) atau digital (Tokopedia, Pegadaian, Pluang)
+- Return jangka panjang: ~8–12% per tahun (historis)
+- ❌ Tidak memberikan passive income (kupon/dividen)
 
-### Properti
+### ⚠️ Spread: Harga Beli ≠ Harga Jual
 
-- Investasi berwujud nyata (tanah, rumah, apartemen)
+Berbeda dengan deposito atau obligasi, harga emas memiliki **spread** — selisih antara harga beli dan harga jual kembali (buyback).
+
+| | Harga (contoh per gram) |
+|---|---:|
+| Harga **beli** (dari Antam/platform) | Rp 1.500.000 |
+| Harga **buyback** (jual kembali ke Antam) | Rp 1.452.000 |
+| **Spread** | **Rp 48.000 (3,2%)** |
+
+Artinya, jika kamu beli emas hari ini dan jual hari ini juga, kamu **langsung rugi 3,2%**. Emas baru menghasilkan keuntungan jika harganya naik **melebihi spread**.
+
+| Platform | Spread Tipikal | Catatan |
+|----------|:--------------:|---------|
+| **Antam** (fisik) | 3–5% | + ongkos cetak sertifikat & kirim |
+| **Pegadaian** | 2–3% | Bisa titip atau ambil fisik |
+| **Tokopedia Emas** | 1–2% | Mudah, tapi emas digital (disimpan di vault) |
+| **Pluang** | 1–2% | Harga mengikuti pasar global |
+
+### Perhitungan: Return Emas yang Realistis
+
+Harga **beli** 2015: Rp 500.000/gram → harga **buyback** 2025: Rp 1.452.000/gram.
+
+$$R_{\text{10 tahun}} = \frac{1.452.000 - 500.000}{500.000} = \textbf{190,4\%}$$
+
+$$R_{\text{tahunan}} \approx (1 + 1{,}904)^{1/10} - 1 \approx \textbf{11,2\%/tahun}$$
+
+Platform digital memiliki spread lebih kecil, tapi **tetap ada**. Selalu cek **harga buyback**, bukan harga beli, saat menghitung return.
+
+## 6. Properti {#properti}
+
+- Investasi berwujud nyata (tanah, rumah, apartemen, kos-kosan)
 - Return dari **kenaikan harga** + **pendapatan sewa**
-- Butuh modal besar dan tidak likuid
+- Butuh modal besar dan **tidak likuid**
 - Cocok untuk investor dengan dana besar dan horizon jangka panjang
 
-## Perbandingan Risk-Return {#perbandingan}
+### Perhitungan: Rental Yield
+
+**Kasus:** Beli kos-kosan Rp 500 juta, pendapatan sewa Rp 3 juta per bulan.
+
+$$\text{Rental Yield} = \frac{3.000.000 \times 12}{500.000.000} = \frac{36.000.000}{500.000.000} = \textbf{7,2\%/tahun}$$
+
+### Biaya Tersembunyi Properti
+
+| Biaya | Tipikal |
+|-------|--------:|
+| BPHTB (pajak pembeli) | 5% dari harga − NPTKP |
+| PPh penjual | 2,5% dari harga jual |
+| Notaris & AJB | 1–2% dari harga |
+| Perawatan/tahun | 1–3% dari nilai properti |
+| Kekosongan (*vacancy*) | 1–2 bulan/tahun tanpa penyewa |
+
+Yield **kotor** 7,2% bisa menjadi **bersih ~4–5%** setelah semua biaya. Properti butuh **manajemen aktif** — bukan investasi pasif.
+
+## Simulasi: Rp 10 Juta, 5 Tahun {#simulasi}
+
+Bagaimana jika Rp 10 juta diinvestasikan di masing-masing produk selama 5 tahun? Menggunakan $FV = PV \times (1 + r)^n$:
+
+| Instrumen | Return Bersih/th | FV (5 tahun) | Untung |
+|-----------|:----------------:|:------------:|:------:|
+| Tabungan | 1,2% | Rp 10.614.000 | Rp 614 rb |
+| Deposito | 3,6% | Rp 11.935.000 | Rp 1,9 jt |
+| ORI | 5,7% | Rp 13.191.000 | Rp 3,2 jt |
+| Reksadana campuran | 9% | Rp 15.386.000 | Rp 5,4 jt |
+| Saham (historis) | 13% | Rp 18.424.000 | Rp 8,4 jt |
+
+Selisih tabungan vs saham: **Rp 7,8 juta** — dari modal yang sama! Tapi ingat: return saham di atas adalah rata-rata historis, bukan jaminan.
+
+## Produk Mana untuk Siapa? {#alokasi}
 
 ::: {.callout-important}
 ## Prinsip Utama: High Risk, High Return
-Semakin tinggi potensi keuntungan suatu instrumen, semakin tinggi pula risikonya. Tidak ada investasi yang memberikan return tinggi tanpa risiko.
+Semakin tinggi potensi keuntungan suatu instrumen, semakin tinggi pula risikonya. Tidak ada investasi yang untung besar tanpa risiko. **Diversifikasi** — sebar ke beberapa instrumen — adalah cara terbaik mengelola risiko.
 :::
 
-| Instrumen | Return per Tahun | Risiko | Likuiditas | Modal Awal |
-|-----------|:----------------:|:------:|:----------:|:----------:|
-| Tabungan | 1–2% | Sangat Rendah | Sangat Tinggi | Rp 0 |
-| Deposito | 3–5% | Rendah | Rendah | Rp 1 juta |
-| Emas | 8–12% | Sedang | Sedang | Rp 50.000 |
-| Obligasi Pemerintah | 5–7% | Rendah | Sedang | Rp 1 juta |
-| Reksadana | 5–20% | Bervariasi | Tinggi | Rp 10.000 |
-| Saham | 10–30%+ | Tinggi | Tinggi | Rp 100.000 |
-| Properti | 5–15% | Sedang | Rendah | Rp 50+ juta |
+| Profil (dari Minggu 1) | Alokasi yang Masuk Akal |
+|---|---|
+| 🟢 **Konservatif** | 60% deposito/obligasi, 30% RD pendapatan tetap, 10% emas |
+| 🟡 **Moderat** | 30% obligasi, 40% RD campuran, 20% saham, 10% emas |
+| 🔴 **Agresif** | 10% obligasi, 20% RD saham, 60% saham, 10% emas |
 
-## Aktivitas Minggu Ini {#aktivitas}
+Ini pedoman umum — alokasi ideal tergantung tujuan, horizon, dan kondisi masing-masing.
 
-### Eksplorasi Platform Investasi
+## Tugas Minggu Ini {#tugas}
 
 ::: {.callout-important}
-## Tugas Individu
-Daftar dan eksplorasi minimal 2 platform investasi digital, lalu buat review perbandingan.
+## Tugas Perhitungan: Perbandingan Produk Investasi
 
 **Instruksi:**
 
-1. Download dan daftar di 2 platform investasi (Bibit, Bareksa, Stockbit, IPOT, Ajaib, dll.)
-2. Screenshot halaman utama dashboard (harus terlihat nama akunmu)
-3. Eksplorasi fitur: cari reksadana, lihat saham, baca laporan keuangan
-4. Buat tabel perbandingan: kemudahan penggunaan, fitur edukasi, biaya, produk yang tersedia
-5. Tulis 1 paragraf: platform mana yang kamu lebih suka dan kenapa?
+1. Pilih **3 produk investasi** yang paling menarik buatmu
+2. Tentukan modal awal dan horizon waktu
+3. Cari data return **terkini** (bunga deposito bank tertentu, kupon ORI/SBR terbaru, NAB reksadana pilihan, harga emas terkini)
+4. **Hitung** FV untuk masing-masing produk:
+   - Skenario lump sum: $FV = PV \times (1+r)^n$
+   - Skenario DCA (jika rutin setor): $FV = P \times \frac{(1+r)^n - 1}{r}$
+5. Buat **tabel perbandingan**: return bersih (setelah pajak jika relevan), risiko, dan likuiditas
+6. **Kesimpulan:** produk mana yang paling cocok untuk tujuanmu dan kenapa?
 
-**Format:** Dokumen Word/PDF dengan screenshot berlabel + tabel perbandingan. Maks 3 halaman.
+**Sertakan sumber data** (link website bank, ORI, platform reksadana, dll.).
+
+**Format:** 1–3 halaman, fokus pada logika asumsi + ketepatan perhitungan.
 :::
 
 ### Rubrik Penilaian
 
 | Aspek | Bobot |
 |-------|:-----:|
-| Bukti pendaftaran dan eksplorasi (screenshot) | 30% |
-| Kualitas tabel perbandingan | 30% |
-| Refleksi personal tentang preferensi | 25% |
-| Ketepatan waktu pengumpulan | 15% |
+| Ketepatan perhitungan (rumus & angka benar) | 35% |
+| Kualitas data & sumber (return terkini, bukan asal tebak) | 25% |
+| Tabel perbandingan yang jelas & informatif | 20% |
+| Kesimpulan logis berdasarkan data | 20% |
